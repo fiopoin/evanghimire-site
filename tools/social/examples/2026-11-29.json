@@ -1,0 +1,20 @@
+{
+ "day": "2026-11-29",
+ "bg": "#FFE3A8",
+ "accent": "#D9622B",
+ "season": "Meet the crew",
+ "ep": "Aama, Evan&#39;s robot grandma",
+ "q": "What is Aama&#39;s favorite snack?",
+ "a": "Micro-chips!",
+ "cap": "What is Aama's favorite snack?\n\nMicro-chips! \ud83e\udd16\n\nAama is Evan's robot grandma. She scans, she beeps, and she helps Evan fix almost anything. Meet her in every episode at evanaama.com.\n\n#EvanAndAama #KidsJokes #RobotJokes",
+ "dark": false,
+ "art": "\n  <g transform=\"translate(330 770)\">\n   <path d=\"M-230 0 h460 a230 150 0 0 1 -460 0 Z\" fill=\"#E04848\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <rect x=\"-245\" y=\"-18\" width=\"490\" height=\"36\" rx=\"18\" fill=\"#FFB23F\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <g transform=\"translate(-140 -40) rotate(-12)\"><path d=\"M-60 0 q60 -50 120 0 q-60 30 -120 0Z\" fill=\"#FFD36B\" stroke=\"#1F2A44\" stroke-width=\"6\"/><path d=\"M-30 -8 h20 v-12 M10 -8 h18 v10\" stroke=\"#2C9C7A\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"-10\" cy=\"-20\" r=\"5\" fill=\"#2C9C7A\"/><circle cx=\"28\" cy=\"2\" r=\"5\" fill=\"#2C9C7A\"/></g><g transform=\"translate(-20 -70) rotate(8)\"><path d=\"M-60 0 q60 -50 120 0 q-60 30 -120 0Z\" fill=\"#FFD36B\" stroke=\"#1F2A44\" stroke-width=\"6\"/><path d=\"M-30 -8 h20 v-12 M10 -8 h18 v10\" stroke=\"#2C9C7A\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"-10\" cy=\"-20\" r=\"5\" fill=\"#2C9C7A\"/><circle cx=\"28\" cy=\"2\" r=\"5\" fill=\"#2C9C7A\"/></g><g transform=\"translate(110 -38) rotate(18)\"><path d=\"M-60 0 q60 -50 120 0 q-60 30 -120 0Z\" fill=\"#FFD36B\" stroke=\"#1F2A44\" stroke-width=\"6\"/><path d=\"M-30 -8 h20 v-12 M10 -8 h18 v10\" stroke=\"#2C9C7A\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"-10\" cy=\"-20\" r=\"5\" fill=\"#2C9C7A\"/><circle cx=\"28\" cy=\"2\" r=\"5\" fill=\"#2C9C7A\"/></g><g transform=\"translate(30 -20) rotate(-4)\"><path d=\"M-60 0 q60 -50 120 0 q-60 30 -120 0Z\" fill=\"#FFD36B\" stroke=\"#1F2A44\" stroke-width=\"6\"/><path d=\"M-30 -8 h20 v-12 M10 -8 h18 v10\" stroke=\"#2C9C7A\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"-10\" cy=\"-20\" r=\"5\" fill=\"#2C9C7A\"/><circle cx=\"28\" cy=\"2\" r=\"5\" fill=\"#2C9C7A\"/></g><g transform=\"translate(-90 -15) rotate(6)\"><path d=\"M-60 0 q60 -50 120 0 q-60 30 -120 0Z\" fill=\"#FFD36B\" stroke=\"#1F2A44\" stroke-width=\"6\"/><path d=\"M-30 -8 h20 v-12 M10 -8 h18 v10\" stroke=\"#2C9C7A\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"-10\" cy=\"-20\" r=\"5\" fill=\"#2C9C7A\"/><circle cx=\"28\" cy=\"2\" r=\"5\" fill=\"#2C9C7A\"/></g>\n   <g transform=\"translate(150 -190) rotate(14)\"><path d=\"M-60 0 q60 -50 120 0 q-60 30 -120 0Z\" fill=\"#FFD36B\" stroke=\"#1F2A44\" stroke-width=\"6\"/><path d=\"M-30 -8 h20 v-12 M10 -8 h18 v10\" stroke=\"#2C9C7A\" stroke-width=\"5\" fill=\"none\"/></g>\n   <path d=\"M90 -230 l-14 -22 M130 -240 l0 -26 M170 -228 l14 -22\" stroke=\"#1F2A44\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  </g>",
+ "imgs": [
+  [
+   "aama",
+   560,
+   430,
+   470
+  ]
+ ]
+}

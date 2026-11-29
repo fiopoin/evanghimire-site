@@ -1,0 +1,26 @@
+{
+ "day": "2026-11-28",
+ "bg": "#BDE6FF",
+ "accent": "#1E6FD9",
+ "season": "Season 1",
+ "ep": "Drip, Drip, Stop!",
+ "q": "Knock knock! Who&#39;s there? <span>Drip.</span> Drip who?",
+ "a": "Drip, drip, DRIP! Evan, help!",
+ "cap": "Knock knock! Who's there? Drip. Drip who?\n\nDrip, drip, DRIP! Evan, help! \ud83d\udca7\n\nIn Season 1, Episode 1, \"Drip, Drip, Stop!\", little hands learn to turn off a leaky tap. Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #KidsJokes #STEMforKids",
+ "dark": false,
+ "art": "\n  <g transform=\"translate(560 600)\">\n   <rect x=\"-260\" y=\"-220\" width=\"300\" height=\"70\" rx=\"30\" fill=\"#B8C2CC\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <rect x=\"-10\" y=\"-200\" width=\"90\" height=\"140\" rx=\"30\" fill=\"#B8C2CC\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <rect x=\"-150\" y=\"-290\" width=\"60\" height=\"80\" rx=\"12\" fill=\"#E04848\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <path d=\"M-40 -140 q20 30 0 40\" stroke=\"#1F2A44\" stroke-width=\"7\" fill=\"none\"/>\n   <circle cx=\"-143.0\" cy=\"-185\" r=\"16\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"5\"/><circle cx=\"-147.0\" cy=\"-181\" r=\"7.2\" fill=\"#1F2A44\"/><circle cx=\"-151.0\" cy=\"-186\" r=\"2.08\" fill=\"#fff\"/><circle cx=\"-97.0\" cy=\"-185\" r=\"16\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"5\"/><circle cx=\"-101.0\" cy=\"-181\" r=\"7.2\" fill=\"#1F2A44\"/><circle cx=\"-105.0\" cy=\"-186\" r=\"2.08\" fill=\"#fff\"/>\n   <path d=\"M-150 -150 q30 -14 60 0\" stroke=\"#1F2A44\" stroke-width=\"7\" fill=\"none\"/>\n   <path d=\"M35 -40 C35 -40 -50 70 -50 130 a85 85 0 0 0 170 0 C120 70 35 -40 35 -40 Z\" fill=\"#4FB3FF\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <circle cx=\"2.0\" cy=\"110\" r=\"28\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"5\"/><circle cx=\"2.0\" cy=\"104\" r=\"12.6\" fill=\"#1F2A44\"/><circle cx=\"-2.0\" cy=\"99\" r=\"3.64\" fill=\"#fff\"/><circle cx=\"68.0\" cy=\"110\" r=\"28\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"5\"/><circle cx=\"68.0\" cy=\"104\" r=\"12.6\" fill=\"#1F2A44\"/><circle cx=\"64.0\" cy=\"99\" r=\"3.64\" fill=\"#fff\"/>\n   <ellipse cx=\"35\" cy=\"185\" rx=\"26\" ry=\"20\" fill=\"#1F2A44\"/>\n   <ellipse cx=\"35\" cy=\"193\" rx=\"13\" ry=\"8\" fill=\"#FF7C93\"/>\n   <path d=\"M-75 60 l-30 -40 M-95 95 l-45 -10\" stroke=\"#1F2A44\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  </g>",
+ "imgs": [
+  [
+   "evan",
+   90,
+   470,
+   330
+  ],
+  [
+   "aama",
+   760,
+   700,
+   270
+  ]
+ ]
+}

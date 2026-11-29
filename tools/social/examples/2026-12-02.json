@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-02",
+ "bg": "#2A2550",
+ "accent": "#9FE3FF",
+ "season": "Season 4 \u00b7 Frosty Moon",
+ "ep": "Too Cold for Rubber",
+ "q": "Why did the moon skip dinner?",
+ "a": "It was already full!",
+ "cap": "Why did the moon skip dinner?\n\nIt was already full! \ud83c\udf15\n\nOn the Frosty Moon, Evan learns why rubber gets stiff in the cold and how engineers fix it. Play Season 4 free at evanaama.com.\n\n#EvanAndAama #MoonJokes #KidsScience",
+ "dark": true,
+ "art": "\n  <g transform=\"translate(560 650)\">\n   <circle cx=\"0\" cy=\"0\" r=\"250\" fill=\"#FFE58A\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n   <circle cx=\"-120\" cy=\"-110\" r=\"34\" fill=\"#F2CB5C\"/><circle cx=\"130\" cy=\"-140\" r=\"22\" fill=\"#F2CB5C\"/><circle cx=\"150\" cy=\"120\" r=\"40\" fill=\"#F2CB5C\"/>\n   <path d=\"M-110 -40 q30 -30 60 0 M50 -40 q30 -30 60 0\" stroke=\"#1F2A44\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/>\n   <path d=\"M-90 40 q90 80 180 0\" stroke=\"#1F2A44\" stroke-width=\"10\" fill=\"#FF7C93\"/>\n   <path d=\"M-120 110 L0 260 L120 110 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <circle cx=\"-150\" cy=\"30\" r=\"28\" fill=\"#FFB0A0\" opacity=\".8\"/><circle cx=\"150\" cy=\"30\" r=\"28\" fill=\"#FFB0A0\" opacity=\".8\"/>\n   \n   <text x=\"-330\" y=\"-230\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"58\" fill=\"#9FE3FF\" transform=\"rotate(-10 -330 -230)\">BURP!</text>\n  </g>",
+ "imgs": [
+  [
+   "evan_space",
+   40,
+   660,
+   320
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-03",
+ "bg": "#AEEBE0",
+ "accent": "#0F7C8C",
+ "season": "Season 6 \u00b7 Lake House",
+ "ep": "Life Jackets On",
+ "q": "Why are fish so smart?",
+ "a": "They live in schools!",
+ "cap": "Why are fish so smart?\n\nThey live in schools! \ud83d\udc1f\n\nAt the lake house, Evan and his cousins learn why life jackets go on before anyone gets in the water. Play Season 6 free at evanaama.com.\n\n#EvanAndAama #FishJokes #WaterSafety",
+ "dark": false,
+ "art": "\n  <g transform=\"translate(520 660)\">\n   <path d=\"M160 0 l140 -110 v220 Z\" fill=\"#FF8A3D\" stroke=\"#1F2A44\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n   <ellipse cx=\"0\" cy=\"0\" rx=\"220\" ry=\"150\" fill=\"#FFA24D\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n   <path d=\"M40 -60 q20 60 0 120 M90 -50 q16 50 0 100\" stroke=\"#E07A2A\" stroke-width=\"10\" fill=\"none\"/>\n   <circle cx=\"-110\" cy=\"-30\" r=\"46\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/><circle cx=\"-20\" cy=\"-30\" r=\"46\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <path d=\"M-64 -34 h-2\" stroke=\"#1F2A44\" stroke-width=\"8\"/><circle cx=\"-100\" cy=\"-24\" r=\"16\" fill=\"#1F2A44\"/><circle cx=\"-10\" cy=\"-24\" r=\"16\" fill=\"#1F2A44\"/>\n   <path d=\"M-170 60 q30 20 60 0\" stroke=\"#1F2A44\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/>\n   <path d=\"M-180 -170 L-60 -230 L60 -170 L-60 -110 Z\" fill=\"#1F2A44\"/>\n   <rect x=\"-100\" y=\"-160\" width=\"80\" height=\"40\" fill=\"#1F2A44\"/>\n   <path d=\"M40 -175 v70\" stroke=\"#FFC93C\" stroke-width=\"8\"/><circle cx=\"40\" cy=\"-100\" r=\"12\" fill=\"#FFC93C\"/>\n   <g fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"6\"><circle cx=\"-280\" cy=\"-80\" r=\"22\"/><circle cx=\"-320\" cy=\"-160\" r=\"14\"/><circle cx=\"-290\" cy=\"-230\" r=\"9\"/></g>\n  </g>",
+ "imgs": [
+  [
+   "anvi",
+   770,
+   470,
+   290
+  ]
+ ]
+}

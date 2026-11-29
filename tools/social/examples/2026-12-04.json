@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-04",
+ "bg": "#2B2F4A",
+ "accent": "#FFD95A",
+ "season": "Season 1",
+ "ep": "Lights Out!",
+ "q": "Why did the flashlight go to bed early?",
+ "a": "It was feeling a little dim!",
+ "cap": "Why did the flashlight go to bed early?\n\nIt was feeling a little dim! \ud83d\udd26\n\nIn \"Lights Out!\", Evan's bedroom light goes out at night and he learns a big rule: always ask a grown-up before touching a light bulb. Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #KidsJokes #STEMforKids",
+ "dark": true,
+ "art": "\n  <g transform=\"translate(540 660) rotate(-12)\">\n   <path d=\"M150 -120 L450 -230 L450 230 L150 120 Z\" fill=\"#FFE58A\" opacity=\".35\"/>\n   <rect x=\"-260\" y=\"-110\" width=\"330\" height=\"220\" rx=\"40\" fill=\"#3E7CF0\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n   <path d=\"M70 -150 L170 -120 L170 120 L70 150 Z\" fill=\"#B8C2CC\" stroke=\"#1F2A44\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n   <rect x=\"-110\" y=\"-140\" width=\"60\" height=\"34\" rx=\"10\" fill=\"#E04848\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n   <path d=\"M-180 -10 q25 20 50 0 M-60 -10 q25 20 50 0\" stroke=\"#1F2A44\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/>\n   <ellipse cx=\"-95\" cy=\"55\" rx=\"22\" ry=\"16\" fill=\"#1F2A44\"/>\n   <path d=\"M-280 -100 Q-150 -330 40 -120 Z\" fill=\"#E04848\" stroke=\"#1F2A44\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n   <circle cx=\"-300\" cy=\"-80\" r=\"30\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"6\"/>\n   <path d=\"M-240 -110 Q-120 -150 30 -115\" stroke=\"#fff\" stroke-width=\"22\" fill=\"none\"/>\n  </g>\n  <text x=\"760\" y=\"470\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"70\" fill=\"#FFD95A\">Z</text>\n  <text x=\"840\" y=\"400\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"56\" fill=\"#FFD95A\">z</text>\n  <text x=\"900\" y=\"345\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"42\" fill=\"#FFD95A\">z</text>",
+ "imgs": [
+  [
+   "aama",
+   60,
+   760,
+   250
+  ]
+ ]
+}
