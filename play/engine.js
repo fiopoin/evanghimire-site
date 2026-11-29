@@ -1,6 +1,21 @@
 /* Evan & Aama game engine */
 (function(){
   const $ = id => document.getElementById(id);
+  /* anonymous health counts: no cookies, no IDs, no personal data. Event names only. */
+  const T = (() => {
+    const q = [], sent = {}; let errs = 0;
+    function flush(){ if(!window.goatcounter || !window.goatcounter.count) return false; while(q.length){ const p = q.shift(); try{ window.goatcounter.count({ path: p, title: p, event: true }); }catch(e){} } return true; }
+    let tries = 0; const iv = window.setInterval(() => { if(flush() || ++tries > 30) window.clearInterval(iv); }, 1000);
+    function hit(p){ if(window.__noCount || /^(localhost|127\.|file)/.test(location.hostname || 'file')) return; q.push(p); flush(); }
+    return {
+      hit,
+      once(p){ if(sent[p]) return; sent[p] = 1; hit(p); },
+      err(p){ if(errs >= 5) return; errs++; this.once(p); }
+    };
+  })();
+  const clean = m => String(m || 'unknown').replace(/https?:\/\/\S+/g, '').replace(/[^\w .:()-]/g, '').trim().slice(0, 60);
+  window.addEventListener('error', ev => T.err('error-' + (S && S.ep || 'menu') + '-' + clean(ev.message)));
+  window.addEventListener('unhandledrejection', ev => { const r = ev.reason; if(r && r.name === 'AbortError') return; T.err('error-' + (S && S.ep || 'menu') + '-' + clean(r && r.message || r)); });
   /* pausable timers: every wait, line and tap timer in the game runs on this clock */
   const PT = (() => {
     const _st = window.setTimeout.bind(window), _ct = window.clearTimeout.bind(window);
@@ -128,10 +143,10 @@
     await Promise.all(keys.map(async ([e,k]) => {
       const id = e + '/' + k; if(S.buffers[id]) return;
       try{
-        const r = await fetch('audio/' + id + '.mp3'); if(!r.ok) return;
+        const r = await fetch('audio/' + id + '.mp3'); if(!r.ok){ T.once('audio-missing-' + ep); return; }
         const ab = await r.arrayBuffer();
         S.buffers[id] = await new Promise((res, rej) => a.decodeAudioData(ab, res, rej));
-      }catch(e){}
+      }catch(e){ T.once('audio-failed-' + ep); }
     }));
   }
 
@@ -514,6 +529,7 @@
   async function begin(){
     const e = S.cur; const t = S.token;
     show('start', false);
+    if(!S.auto) T.hit(S.ep + '-start');
     $('playBtn').textContent = 'Loading…';
     await Promise.race([loadAudio(S.ep), new Promise(r => setTimeout(r, 8000))]);
     $('playBtn').textContent = '▶ Play';
@@ -528,9 +544,10 @@
       $('nextBtn').style.display = episode(e.n + 1) ? '' : 'none';
       show('end', true);
       try{ localStorage.setItem('ea_done_' + e.n, '1'); }catch(err){}
+      if(!S.auto) T.hit(S.ep + '-finish');
       await say(e.tipKey || 'a_tip');
       if(window.__onEnd) window.__onEnd(e.n);
-    }catch(err){ if(err !== Abort) console.error(err); }
+    }catch(err){ if(err !== Abort){ console.error(err); T.err('error-' + S.ep + '-' + clean(err && err.message || err)); } }
   }
   function goHome(){
     resetStage();
