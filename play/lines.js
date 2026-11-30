@@ -138,7 +138,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super fixing, Evan and Kestrel! And you too!"
+"Super fixing, Evan and Kes! And you too!"
 ],
 "a_tip": [
 "aama",
@@ -348,7 +348,7 @@ window.LINES={
 ],
 "a_tapme": [
 "aama",
-"Great question, Kestrel! Evan, tap me, and I'll show you with my x-ray scanner."
+"Great question, Kes! Evan, tap me, and I'll show you with my x-ray scanner."
 ],
 "a_xray": [
 "aama",
@@ -376,7 +376,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super fixing, Evan and Kestrel! And you too!"
+"Super fixing, Evan and Kes! And you too!"
 ],
 "a_tip": [
 "aama",
@@ -390,7 +390,7 @@ window.LINES={
 ],
 "a_stop": [
 "aama",
-"Stop, Kestrel! Beep beep beep! That's a socket."
+"Stop, Kes! Beep beep beep! That's a socket."
 ],
 "k_what": [
 "kestrel",
@@ -440,7 +440,7 @@ window.LINES={
 ],
 "e_wobbly": [
 "evan",
-"Orion, my bike feels wobbly and slow."
+"Ori, my bike feels wobbly and slow."
 ],
 "o_squeeze": [
 "orion",
@@ -602,7 +602,7 @@ window.LINES={
 ],
 "a_which": [
 "aama",
-"Let's see if Kestrel knows. The plunger, the pump, or the screwdriver? Tap the right tool!"
+"Let's see if Kes knows. The plunger, the pump, or the screwdriver? Tap the right tool!"
 ],
 "a_turn": [
 "aama",
@@ -618,7 +618,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"You did! Evan and Kestrel, super fixers! Beep boop!"
+"You did! Evan and Kes, super fixers! Beep boop!"
 ],
 "e_little": [
 "evan",
@@ -1002,7 +1002,7 @@ window.LINES={
 ],
 "bu_who": [
 "buwa",
-"Who wants to come pick up Orion and Kestrel at the airport?"
+"Who wants to come pick up Ori and Kes at the airport?"
 ],
 "e_me": [
 "evan",
@@ -1046,11 +1046,11 @@ window.LINES={
 ],
 "a_tag": [
 "aama",
-"Read the name tag, Evan. Tap Orion's bag!"
+"Read the name tag, Evan. Tap Ori's bag!"
 ],
 "e_found": [
 "evan",
-"This one says Orion!"
+"This one says Ori!"
 ],
 "ki_cart": [
 "kaki",
@@ -1116,7 +1116,7 @@ window.LINES={
 ],
 "a_turns": [
 "aama",
-"Now let's take turns. The littlest cousin goes first. Tap Kestrel!"
+"Now let's take turns. The littlest cousin goes first. Tap Kes!"
 ],
 "k_whee": [
 "kestrel",
@@ -1244,7 +1244,7 @@ window.LINES={
 ],
 "a_tapme": [
 "aama",
-"Careful, Kestrel! Evan, tap me to scan!"
+"Careful, Kes! Evan, tap me to scan!"
 ],
 "a_scan": [
 "aama",
@@ -1298,7 +1298,7 @@ window.LINES={
 ],
 "a_sort": [
 "aama",
-"Tap the beans to help Evan and Kestrel sort them by color!"
+"Tap the beans to help Evan and Kes sort them by color!"
 ],
 "g_good": [
 "gaama",
@@ -1326,7 +1326,7 @@ window.LINES={
 ],
 "a_leaves": [
 "aama",
-"Evan and Orion, tap the leaves to scoop them into the bucket!"
+"Evan and Ori, tap the leaves to scoop them into the bucket!"
 ],
 "o_done": [
 "orion",
@@ -1338,7 +1338,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super fixing, Evan and Orion! And you too! Beep boop!"
+"Super fixing, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -1360,7 +1360,7 @@ window.LINES={
 ],
 "e_okay": [
 "evan",
-"It's okay, Kestrel. Aama, can you light up?"
+"It's okay, Kes. Aama, can you light up?"
 ],
 "a_light": [
 "aama",
@@ -1934,7 +1934,7 @@ window.LINES={
 ],
 "e_call": [
 "evan",
-"So sparkly, Kestrel! I'll tell you everything!"
+"So sparkly, Kes! I'll tell you everything!"
 ],
 "a_super": [
 "aama",
@@ -2562,7 +2562,7 @@ window.LINES={
 ],
 "e_yes": [
 "evan",
-"Orion and Kestrel! Yay! Come quick!"
+"Ori and Kes! Yay! Come quick!"
 ],
 "a_truth": [
 "aama",
@@ -2596,7 +2596,7 @@ window.LINES={
 ],
 "s_snacks": [
 "shivu",
-"Kestrel and I will pack the snacks. You two build the sled!"
+"Kes and I will pack the snacks. You two build the sled!"
 ],
 "o_tip": [
 "orion",
@@ -2640,7 +2640,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super building, Evan and Orion! And you too! Beep boop!"
+"Super building, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -2702,7 +2702,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super finding, Evan and Kestrel! And you too! Beep boop!"
+"Super finding, Evan and Kes! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -2776,7 +2776,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super talking, Evan and Orion! And you too! Beep boop!"
+"Super talking, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -2838,7 +2838,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super patching, Evan and Orion! And you too! Beep boop!"
+"Super patching, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -2896,7 +2896,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super driving, Evan and Kestrel! And you too! Beep boop!"
+"Super driving, Evan and Kes! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3066,7 +3066,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super spinning, Evan and Orion! And you too! Beep boop!"
+"Super spinning, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3116,7 +3116,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super shining, Evan and Kestrel! And you too! Beep boop!"
+"Super shining, Evan and Kes! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3236,7 +3236,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super braking, Evan and Orion! And you too! Beep boop!"
+"Super braking, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3290,7 +3290,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super gardening, Evan and Kestrel! And you too! Beep boop!"
+"Super gardening, Evan and Kes! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3386,7 +3386,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super planting, Evan and Orion! And you too! Beep boop!"
+"Super planting, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3486,7 +3486,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super flying, Evan and Kestrel! And you too! Beep boop!"
+"Super flying, Evan and Kes! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3552,7 +3552,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super checking, Evan and Orion! And you too! Beep boop!"
+"Super checking, Evan and Ori! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3800,7 +3800,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super floating, Evan and Sanvi! And you too! Beep boop!"
+"Super floating, Evan and San! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3810,7 +3810,7 @@ window.LINES={
 "ep64": {
 "title": [
 "aama",
-"Evan and Aama! Episode sixty four. Sand volleyball with Sanvi!"
+"Evan and Aama! Episode sixty four. Sand volleyball with San!"
 ],
 "s_play": [
 "sanvi",
@@ -3846,7 +3846,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super pumping, Evan and Sanvi! And you too! Beep boop!"
+"Super pumping, Evan and San! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -3976,7 +3976,7 @@ window.LINES={
 "ep67": {
 "title": [
 "aama",
-"Evan and Aama! Episode sixty seven. Anvi's block world!"
+"Evan and Aama! Episode sixty seven. Aan's block world!"
 ],
 "an_level": [
 "anvi",
@@ -4020,7 +4020,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super coding, Evan and Anvi! And you too! Beep boop!"
+"Super coding, Evan and Aan! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -4074,7 +4074,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super shadow spotting, Evan and Sanvi! And you too! Beep boop!"
+"Super shadow spotting, Evan and San! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -4240,7 +4240,7 @@ window.LINES={
 ],
 "a_super": [
 "aama",
-"Super roasting, Evan and Sanvi! And you too! Beep boop!"
+"Super roasting, Evan and San! And you too! Beep boop!"
 ],
 "a_tip": [
 "aama",
@@ -4270,7 +4270,7 @@ window.LINES={
 ],
 "a_tapsanvi": [
 "aama",
-"Tap Sanvi to pass her the ball!"
+"Tap San to pass her the ball!"
 ],
 "s_set": [
 "sanvi",
@@ -4319,6 +4319,846 @@ window.LINES={
 "a_tip": [
 "aama",
 "Safety tip! Never look at the Sun through a telescope or binoculars."
+]
+},
+"ep73": {
+"title": [
+"aama",
+"Evan and Aama! Season seven, episode seventy three. The Spy Club begins!"
+],
+"case": [
+"veena",
+"Case file number one. Our street needs a spy club, and every spy club needs a secret headquarters."
+],
+"m_hi": [
+"myra",
+"Hi Evan! I'm Myra, from next door. Can I be a spy too?"
+],
+"e_yes": [
+"evan",
+"Yes! Let's all be spies!"
+],
+"a_gadget": [
+"aama",
+"Every spy needs a gadget. Here is your Spy Scanner. Beep boop!"
+],
+"v_box": [
+"veena",
+"Clue one. Tap the big box."
+],
+"e_box": [
+"evan",
+"A giant box! It could be our headquarters!"
+],
+"v_win": [
+"veena",
+"Clue two. Tap the kitchen window."
+],
+"m_win": [
+"myra",
+"Evan's mom can see the whole backyard from that window."
+],
+"v_gate": [
+"veena",
+"Clue three. Tap the gate."
+],
+"e_gate": [
+"evan",
+"The gate goes out to the street. Cars drive there."
+],
+"v_where": [
+"veena",
+"Spy thinking time! Where should our headquarters go? Tap it!"
+],
+"v_right": [
+"veena",
+"By the window! It's secret from the street, and a grown-up can see us. Smart spies!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. The best hideout is one where a grown-up can still see you."
+],
+"a_badge": [
+"aama",
+"You earned your first spy badge. The Headquarters Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super spying, Evan, Veena and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Always play where a grown-up can see you, and never go out the gate alone."
+]
+},
+"ep74": {
+"title": [
+"aama",
+"Evan and Aama! Episode seventy four. The case of the missing cookies!"
+],
+"case": [
+"myra",
+"Case file number two. We left cookies on the picnic table, and now they're gone!"
+],
+"an_sad": [
+"anvi",
+"Who took them? I wanted one!"
+],
+"a_gadget": [
+"aama",
+"New gadget! The Super Magnifier. It makes tiny clues look big. Beep boop!"
+],
+"m_crumbs": [
+"myra",
+"Clue one. Tap the crumbs."
+],
+"e_crumbs": [
+"evan",
+"The crumbs go from the table toward the big tree!"
+],
+"m_prints": [
+"myra",
+"Clue two. Tap the muddy footprints."
+],
+"e_prints": [
+"evan",
+"Tiny footprints with little toes. Too small for a person!"
+],
+"m_tree": [
+"myra",
+"Clue three. Tap the tree."
+],
+"an_tail": [
+"anvi",
+"I see a fluffy gray tail up there!"
+],
+"m_who": [
+"myra",
+"Spy thinking time! Who took the cookies? Tap it!"
+],
+"m_squirrel": [
+"myra",
+"A squirrel! Squirrels climb trees and love snacks. Mystery solved!"
+],
+"e_laugh": [
+"evan",
+"Silly squirrel! Next time we'll put a lid on the cookies."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Follow the clues, not a guess. The clues tell the truth."
+],
+"a_badge": [
+"aama",
+"You earned the Clue Finder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super detecting, Evan, Myra and Aan! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never eat food you find outside, and never touch wild animals. Just watch them."
+]
+},
+"ep75": {
+"title": [
+"aama",
+"Evan and Aama! Episode seventy five. Veena's secret code!"
+],
+"case": [
+"veena",
+"Case file number three. I'm the club codebreaker. My secret message tells us where we go next."
+],
+"e_what": [
+"evan",
+"It says Q, B, S, L. That's not a word!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Code Wheel. It turns letters around the alphabet. Beep boop!"
+],
+"v_rule": [
+"veena",
+"Here's my rule. I moved every letter one step forward. To read it, move each letter one step back."
+],
+"v_q": [
+"veena",
+"Tap the Q. One step back from Q is..."
+],
+"e_p": [
+"evan",
+"P!"
+],
+"v_b": [
+"veena",
+"Now tap the B."
+],
+"e_a": [
+"evan",
+"A!"
+],
+"v_s": [
+"veena",
+"Now tap the S."
+],
+"e_r": [
+"evan",
+"R!"
+],
+"v_l": [
+"veena",
+"Last one. Tap the L."
+],
+"e_k": [
+"evan",
+"K! P, A, R, K. Park!"
+],
+"v_where": [
+"veena",
+"Spy thinking time! Where is the Spy Club going? Tap the picture!"
+],
+"v_yes": [
+"veena",
+"The park! You cracked the code, Evan!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A code is just a rule. If you know the rule, you can undo it."
+],
+"a_badge": [
+"aama",
+"You earned the Codebreaker Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super codebreaking, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Secret codes are fun, but real passwords stay secret. Only share them with your grown-ups."
+]
+},
+"ep76": {
+"title": [
+"aama",
+"Evan and Aama! Episode seventy six. The tailgate truck mystery!"
+],
+"case": [
+"sanvi",
+"Case file number four. A big truck is parked on our street with its back door open. What's going on?"
+],
+"e_peek": [
+"evan",
+"Can we run over and look inside?"
+],
+"a_gadget": [
+"aama",
+"Spies look from a safe place first. Here's the Spy Periscope. It sees far away from the porch. Beep boop!"
+],
+"s_tail": [
+"sanvi",
+"Clue one. Tap the open tailgate."
+],
+"e_chairs": [
+"evan",
+"Folding chairs, a cooler, and a football!"
+],
+"s_mirror": [
+"sanvi",
+"Clue two. Tap the side mirror."
+],
+"m_mirror": [
+"myra",
+"The driver uses mirrors, but mirrors can't see everything. Small kids can hide in the blind spot."
+],
+"s_flag": [
+"sanvi",
+"Clue three. Tap the flag."
+],
+"e_flag": [
+"evan",
+"Go team! It's a tailgate party for the big game!"
+],
+"s_where": [
+"sanvi",
+"Spy thinking time! Where is the safe place for spies while the truck is here? Tap it!"
+],
+"s_porch": [
+"sanvi",
+"The porch, with a grown-up! If you can't see the driver's eyes, the driver can't see you."
+],
+"m_wave": [
+"myra",
+"Let's wave from the porch. Go team!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Behind a truck is a blind spot. Drivers can't see small people there."
+],
+"a_badge": [
+"aama",
+"You earned the Blind Spot Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super safe spying, Evan, San and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never play behind, under or near parked cars and trucks. Stay on the porch or sidewalk with a grown-up."
+]
+},
+"ep77": {
+"title": [
+"aama",
+"Evan and Aama! Episode seventy seven. The shadow on the grass!"
+],
+"case": [
+"myra",
+"Case file number five. There's a long dark shape on the grass. This morning it was long. Now it's short. Is it moving by itself?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Shadow Tracker. It shows where the light comes from. Beep boop!"
+],
+"m_shadow": [
+"myra",
+"Clue one. Tap the dark shape."
+],
+"e_shape": [
+"evan",
+"It's long and skinny, like a pole!"
+],
+"an_pole": [
+"anvi",
+"Clue two. Tap the flag pole."
+],
+"e_same": [
+"evan",
+"Same shape! The pole makes the shadow."
+],
+"m_sun": [
+"myra",
+"Clue three. Tap the sun."
+],
+"e_sun": [
+"evan",
+"The sun is on this side, and the shadow points the other way!"
+],
+"m_where": [
+"myra",
+"Spy thinking time! If a shadow points left, where is the sun? Tap it!"
+],
+"m_yes": [
+"myra",
+"On the right! Shadows always point away from the light."
+],
+"an_bunny": [
+"anvi",
+"And when the sun climbs high at lunch, the shadow gets short. No mystery!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. When something blocks the light, it makes a shadow. Shadows point away from the light."
+],
+"a_badge": [
+"aama",
+"You earned the Shadow Spy Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super shadow spying, Evan, Myra and Aan! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never look straight at the sun. Wear a hat and sunscreen when you play outside."
+]
+},
+"ep78": {
+"title": [
+"aama",
+"Evan and Aama! Episode seventy eight. Invisible ink!"
+],
+"case": [
+"veena",
+"Case file number six. This paper looks blank. But a spy wrote on it with lemon juice!"
+],
+"e_blank": [
+"evan",
+"I can't see anything at all!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Spy Lamp. It gets warm, so only grown-ups hold it. Beep boop!"
+],
+"v_lemon": [
+"veena",
+"Clue one. Tap the lemon."
+],
+"e_lemon": [
+"evan",
+"Lemon juice is clear, like water. But it's sticky."
+],
+"v_paper": [
+"veena",
+"Clue two. Tap the paper."
+],
+"e_dry": [
+"evan",
+"The juice dried up. Now it's invisible!"
+],
+"v_lamp": [
+"veena",
+"Clue three. Tap the lamp, so Mom can help."
+],
+"d_warm": [
+"dallu",
+"I'll hold the warm lamp near the paper. You stay back and watch."
+],
+"v_what": [
+"veena",
+"Spy thinking time! What made the words appear? Tap it!"
+],
+"v_yes": [
+"veena",
+"Warmth! Heat turns the dried lemon juice brown, so we can read it."
+],
+"e_read": [
+"evan",
+"It says, Hi spies! So cool!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Heat can change things. The lemon juice turned brown when it got warm."
+],
+"a_badge": [
+"aama",
+"You earned the Secret Message Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science spying, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Lamps, stoves and irons get hot. Only grown-ups use heat. Kids watch from a safe spot."
+]
+},
+"ep79": {
+"title": [
+"aama",
+"Evan and Aama! Episode seventy nine. The ant parade!"
+],
+"case": [
+"anvi",
+"Case file number seven. There's a long line of ants on the sidewalk! Where are they going?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! Bug Binoculars. Spies watch bugs, but they don't touch. Beep boop!"
+],
+"s_juice": [
+"sanvi",
+"Clue one. Tap the sticky spot."
+],
+"e_juice": [
+"evan",
+"Spilled juice! Ants love sweet things."
+],
+"s_line": [
+"sanvi",
+"Clue two. Tap the ant line."
+],
+"e_line": [
+"evan",
+"They walk in a line, one after another!"
+],
+"s_leader": [
+"sanvi",
+"Clue three. Tap the leader ant."
+],
+"a_scent": [
+"aama",
+"The first ant leaves a smell path. The other ants follow the smell, like a map made of scent."
+],
+"s_where": [
+"sanvi",
+"Spy thinking time! Follow the trail. Where do the ants live? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"The ant hill! The trail goes from the juice back to their home."
+],
+"e_clean": [
+"evan",
+"Let's wash away the juice, so the ants can go home."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Ants talk with smell. They follow a scent trail home."
+],
+"a_badge": [
+"aama",
+"You earned the Nature Spy Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super bug spying, Evan, San and Aan! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Look at bugs, but don't touch them. Some bugs bite or sting."
+]
+},
+"ep80": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty. The paper bridge!"
+],
+"case": [
+"myra",
+"Case file number eight. Our toy car needs to cross the garden stream. Can we build a bridge from just paper?"
+],
+"e_flat": [
+"evan",
+"I put a flat paper across. Uh oh, it bends right down!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Builder Ruler. Spies measure and test. Beep boop!"
+],
+"v_flat": [
+"veena",
+"Clue one. Tap the flat paper."
+],
+"e_sag": [
+"evan",
+"Flat paper is floppy. It sags in the middle."
+],
+"v_fan": [
+"veena",
+"Clue two. Tap the paper fan."
+],
+"m_stiff": [
+"myra",
+"When I fold paper back and forth, it gets stiff!"
+],
+"v_box": [
+"veena",
+"Clue three. Tap the cardboard box."
+],
+"e_ridges": [
+"evan",
+"Inside the cardboard, there are zigzag folds too!"
+],
+"v_which": [
+"veena",
+"Spy thinking time! Which paper bridge will hold the toy car? Tap it!"
+],
+"v_yes": [
+"veena",
+"The zigzag! Folds make thin paper strong."
+],
+"e_cross": [
+"evan",
+"Vroom! The car made it across!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Shape makes things strong. Folds help thin paper carry a load."
+],
+"a_badge": [
+"aama",
+"You earned the Engineer Spy Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super building, Evan, Myra and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Ask a grown-up before using scissors or tools, and stay back from the water."
+]
+},
+"ep81": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty one. The pattern lock!"
+],
+"case": [
+"veena",
+"Case file number nine. I locked our club box with a pattern lock. To open it, finish the patterns."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Pattern Finder. Look for what repeats. Beep boop!"
+],
+"v_row1": [
+"veena",
+"Clue one. Tap the color row."
+],
+"e_rep": [
+"evan",
+"Red, blue, red, blue. It repeats!"
+],
+"v_next1": [
+"veena",
+"What color comes next? Tap it!"
+],
+"e_red": [
+"evan",
+"Red!"
+],
+"s_row2": [
+"sanvi",
+"Clue two. Tap the number row."
+],
+"e_jump": [
+"evan",
+"Two, four, six. It jumps by two each time!"
+],
+"s_next2": [
+"sanvi",
+"Spy thinking time! What number comes next? Tap it!"
+],
+"e_eight": [
+"evan",
+"Eight!"
+],
+"v_open": [
+"veena",
+"Click! The box is open. Spy stickers for everyone!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A pattern is a rule that repeats. Find the rule, and you know what comes next."
+],
+"a_badge": [
+"aama",
+"You earned the Pattern Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super pattern spying, Evan, Veena and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Only open boxes and packages that belong to you. If you're not sure, ask a grown-up."
+]
+},
+"ep82": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty two. The doorbell rule!"
+],
+"case": [
+"myra",
+"Case file number ten. We're playing spies inside, and the doorbell just rang! Who is it?"
+],
+"e_open": [
+"evan",
+"I'll open the door!"
+],
+"a_stop": [
+"aama",
+"Wait, Evan! Spies think first. Here's the Window Spy gadget. Look, but keep the door closed. Beep boop!"
+],
+"m_bell": [
+"myra",
+"Clue one. Tap the doorbell."
+],
+"e_ding": [
+"evan",
+"Ding dong! Someone is outside."
+],
+"m_window": [
+"myra",
+"Clue two. Tap the window."
+],
+"e_shape": [
+"evan",
+"I see a big hat and a basket. I can't tell who it is!"
+],
+"m_mom": [
+"myra",
+"Clue three. Tap the kitchen door to get a grown-up."
+],
+"d_here": [
+"dallu",
+"Thank you for getting me. I'll answer the door."
+],
+"m_what": [
+"myra",
+"Spy thinking time! When the doorbell rings, what do spies do? Tap it!"
+],
+"d_open": [
+"dallu",
+"It's Myra's mom, with lemonade! You did exactly the right thing."
+],
+"m_lemon": [
+"myra",
+"My mom! Lemonade for the Spy Club!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Grown-ups answer the door. Kids go get a grown-up."
+],
+"a_badge": [
+"aama",
+"You earned the Door Safety Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super safe spying, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never open the door for anyone, even someone you think you know. Always get a grown-up first."
+]
+},
+"ep83": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty three. The backyard treasure map!"
+],
+"case": [
+"veena",
+"Case file number eleven. I found a treasure map of our backyard. X marks the spot!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Spy Compass. Its needle always points north. Beep boop!"
+],
+"v_tree": [
+"veena",
+"Clue one. Tap the big tree. The map starts here."
+],
+"e_tree": [
+"evan",
+"The tree is our starting place. A landmark!"
+],
+"v_swing": [
+"veena",
+"Clue two. Tap the swing. The map says, walk three steps from the tree to the swing."
+],
+"e_count": [
+"evan",
+"One, two, three! I'm at the swing."
+],
+"v_rock": [
+"veena",
+"Clue three. Tap the flat rock by the swing."
+],
+"an_arrow": [
+"anvi",
+"There's an arrow painted on the rock. It points to the flowers!"
+],
+"v_where": [
+"veena",
+"Spy thinking time! The arrow points to the flowers. Where is the treasure? Tap it!"
+],
+"v_found": [
+"veena",
+"In the flower pot! A treasure jar!"
+],
+"e_letter": [
+"evan",
+"There's a letter inside. It's from my friend Himu in California!"
+],
+"a_read": [
+"aama",
+"Himu says, come visit! My dad Guru has a real treasure map of the West. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A map is a small picture of a big place. Start at a landmark, then count your steps."
+],
+"a_badge": [
+"aama",
+"You earned the Map Reader Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super treasure hunting, Evan, Veena and Aan! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! On a treasure hunt, stay with your buddy and stay where your grown-ups can find you."
+]
+},
+"ep84": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty four. The case of the moving gnome!"
+],
+"case": [
+"veena",
+"Case file number twelve. Our garden gnome keeps moving! Yesterday it was by the fence. Today it's by the tree."
+],
+"e_magic": [
+"evan",
+"Is it a magic gnome?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! Every gadget at once. Let's think like real spies. Beep boop!"
+],
+"m_grass": [
+"myra",
+"Clue one. Tap the grass."
+],
+"e_cut": [
+"evan",
+"The grass is short and has stripes. Somebody mowed it!"
+],
+"s_spot": [
+"sanvi",
+"Clue two. Tap the old spot by the fence."
+],
+"e_mark": [
+"evan",
+"There's a round mark where the gnome used to sit."
+],
+"an_shed": [
+"anvi",
+"Clue three. Tap the shed."
+],
+"e_mower": [
+"evan",
+"The lawn mower is inside, with fresh grass on its wheels!"
+],
+"v_who": [
+"veena",
+"Spy thinking time! What moved the gnome? Tap it!"
+],
+"b_me": [
+"baba",
+"It was me! I moved the gnome to mow the grass, and I forgot to put it back."
+],
+"e_ask": [
+"evan",
+"We could have just asked you, Baba!"
+],
+"v_grad": [
+"veena",
+"That was our last case. The Spy Club graduates!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. When you're not sure, ask. Asking is a spy superpower."
+],
+"a_badge": [
+"aama",
+"You earned the Spy Club Graduate Badge! Next stop, Treasure Map West! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super spying, Spy Club! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! If something seems strange, don't guess and don't go alone. Ask a grown-up."
 ]
 }
 };

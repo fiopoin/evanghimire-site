@@ -125,7 +125,7 @@
     `<path d="M136 556 L146 522 H784 L794 556Z" fill="#EDE8DE"/><rect x="132" y="552" width="666" height="16" rx="3" fill="#D3CCBE"/>` +
     `<ellipse cx="480" cy="537" rx="92" ry="12" fill="#C9D6DE" stroke="#AFBEC9" stroke-width="3"/>` + (extra || '') +
     `<rect x="468" y="456" width="22" height="80" rx="6" fill="#C9D3E2" stroke="#8A9AB5" stroke-width="3"/><path d="M479 460 Q479 420 520 420 Q545 420 545 450 V468" fill="none" stroke="#8A9AB5" stroke-width="16" stroke-linecap="round"/><path d="M479 460 Q479 420 520 420 Q545 420 545 450 V468" fill="none" stroke="#F1F5FA" stroke-width="9" stroke-linecap="round"/>`;
-  EPISODES.push({ n:2, title:'The Grumpy Sink', icon:'🚰', setting:"Kestrel's kitchen",
+  EPISODES.push({ n:2, title:'The Grumpy Sink', icon:'🚰', setting:"Kes's kitchen",
     tip:'Food goes in the bin, not down the sink.',
     scene: () => kitchen(`<ellipse id="water" cx="480" cy="535" rx="84" ry="9" fill="#93AFA6"/><g fill="#C7A36A"><circle cx="455" cy="534" r="5"/><circle cx="500" cy="536" r="4"/><circle cx="478" cy="532" r="3"/></g>`) +
       H.stool(330, 'stool') +
@@ -328,7 +328,7 @@
   });
 
   /* ================= EPISODE 7 ================= */
-  EPISODES.push({ n:7, title:'Click Goes the Switch', icon:'🔌', setting:"Orion and Kestrel's hallway",
+  EPISODES.push({ n:7, title:'Click Goes the Switch', icon:'🔌', setting:"Ori and Kes's hallway",
     tip:'Switch lights off when you leave the room.', outro:['a_super'],
     scene: () => H.wall('#EFE6D6', '#E2D6C1', 'w7') +
       `<rect x="0" y="0" width="900" height="70" fill="#F7F2E8"/>` +
@@ -400,7 +400,7 @@
   });
 
   /* ================= EPISODE 9 ================= */
-  EPISODES.push({ n:9, title:'The Flat Bike Tire', icon:'🚲', setting:"Orion's driveway",
+  EPISODES.push({ n:9, title:'The Flat Bike Tire', icon:'🚲', setting:"Ori's driveway",
     tip:'Check your tires and wear a helmet every ride.',
     scene: () => H.sky() + H.clouds() +
       `<rect x="40" y="200" width="620" height="600" fill="#F1E3CC"/><path d="M20 210 L350 70 L680 210Z" fill="#9C5B43"/><rect x="120" y="420" width="420" height="380" fill="#E7E3DA" stroke="#C9C3B7" stroke-width="6"/><g stroke="#C9C3B7" stroke-width="5">${[480,540,600,660,720].map(y=>`<path d="M120 ${y}H540"/>`).join('')}</g>` +

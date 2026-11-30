@@ -105,7 +105,7 @@
   "n": 18,
   "season": 2,
   "title": "The Cousins Land!",
-  "tip": "In a busy place, hold a grown-up\u2019s hand. If you get lost, stay where you are and ask someone in a uniform."
+  "tip": "In a busy place, hold a grown-up’s hand. If you get lost, stay where you are and ask someone in a uniform."
  },
  {
   "n": 19,
@@ -116,19 +116,19 @@
  {
   "n": 20,
   "season": 2,
-  "title": "Shivu\u2019s New Home",
+  "title": "Shivu’s New Home",
   "tip": "If the ground shakes: drop, cover and hold on."
  },
  {
   "n": 21,
   "season": 2,
   "title": "The Monkey Temple",
-  "tip": "Don\u2019t feed or stare at monkeys, and keep snacks zipped away."
+  "tip": "Don’t feed or stare at monkeys, and keep snacks zipped away."
  },
  {
   "n": 22,
   "season": 2,
-  "title": "Buwa\u2019s House",
+  "title": "Buwa’s House",
   "tip": "Stay back from the stove, and let grown-ups do ladders."
  },
  {
@@ -303,7 +303,7 @@
   "n": 51,
   "season": 5,
   "title": "The Shiny Bowl",
-  "tip": "Never shine a flashlight or any light into someone\u2019s eyes."
+  "tip": "Never shine a flashlight or any light into someone’s eyes."
  },
  {
   "n": 52,
@@ -380,7 +380,7 @@
  {
   "n": 64,
   "season": 6,
-  "title": "Sand Volleyball with Sanvi",
+  "title": "Sand Volleyball with San",
   "tip": "Drink water when you play in the sun, before you feel thirsty."
  },
  {
@@ -398,7 +398,7 @@
  {
   "n": 67,
   "season": 6,
-  "title": "Anvi's Block World",
+  "title": "Aan's Block World",
   "tip": "Take breaks from screens, and play outside too."
  },
  {
@@ -430,5 +430,77 @@
   "season": 6,
   "title": "The Cousin Cup",
   "tip": "Never look at the Sun through a telescope or binoculars."
+ },
+ {
+  "n": 73,
+  "season": 7,
+  "title": "The Spy Club Begins",
+  "tip": "Always play where a grown-up can see you, and never go out the gate alone."
+ },
+ {
+  "n": 74,
+  "season": 7,
+  "title": "The Case of the Missing Cookies",
+  "tip": "Never eat food you find outside, and never touch wild animals. Just watch them."
+ },
+ {
+  "n": 75,
+  "season": 7,
+  "title": "Veena's Secret Code",
+  "tip": "Secret codes are fun, but real passwords stay secret. Only share them with your grown-ups."
+ },
+ {
+  "n": 76,
+  "season": 7,
+  "title": "The Tailgate Truck Mystery",
+  "tip": "Never play behind, under or near parked cars and trucks. Stay on the porch or sidewalk with a grown-up."
+ },
+ {
+  "n": 77,
+  "season": 7,
+  "title": "The Shadow on the Grass",
+  "tip": "Never look straight at the sun. Wear a hat and sunscreen when you play outside."
+ },
+ {
+  "n": 78,
+  "season": 7,
+  "title": "Invisible Ink",
+  "tip": "Lamps, stoves and irons get hot. Only grown-ups use heat. Kids watch from a safe spot."
+ },
+ {
+  "n": 79,
+  "season": 7,
+  "title": "The Ant Parade",
+  "tip": "Look at bugs, but don't touch them. Some bugs bite or sting."
+ },
+ {
+  "n": 80,
+  "season": 7,
+  "title": "The Paper Bridge",
+  "tip": "Ask a grown-up before using scissors or tools, and stay back from the water."
+ },
+ {
+  "n": 81,
+  "season": 7,
+  "title": "The Pattern Lock",
+  "tip": "Only open boxes and packages that belong to you. If you're not sure, ask a grown-up."
+ },
+ {
+  "n": 82,
+  "season": 7,
+  "title": "The Doorbell Rule",
+  "tip": "Never open the door for anyone, even someone you think you know. Always get a grown-up first."
+ },
+ {
+  "n": 83,
+  "season": 7,
+  "title": "The Backyard Treasure Map",
+  "tip": "On a treasure hunt, stay with your buddy and stay where your grown-ups can find you."
+ },
+ {
+  "n": 84,
+  "season": 7,
+  "title": "The Case of the Moving Gnome",
+  "tip": "If something seems strange, don't guess and don't go alone. Ask a grown-up."
  }
 ]

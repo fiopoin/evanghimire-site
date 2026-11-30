@@ -4,7 +4,7 @@ One kids joke graphic a day, every day of the year, on the Evan & Aama Instagram
 
 - `make_post.py spec.json out.png` renders a 1080x1350 post and prints `LAYOUT WARNING` lines if text or characters overlap or leave the canvas.
 - `examples/` holds the first week's specs (Nov 28 to Dec 4, 2026). Copy their structure.
-- `cast/` holds character cutouts (evan, aama, evan_space, shivu, shivu_space, orion, orion_space, kestrel, kestrel_space, habba, buwa, gaama, baba, maa, papa, kaka, kaki, ruby, arjun, sanvi, anvi, fupu, fupa).
+- `cast/` holds character cutouts (evan, aama, evan_space, shivu, shivu_space, orion, orion_space, kestrel, kestrel_space, habba, buwa, gaama, baba, maa, papa, kaka, kaki, ruby, arjun, sanvi, anvi, fupu, fupa, himu, guru, myra, veena). Display names: orion is Ori, kestrel is Kes, sanvi is San, anvi is Aan (file names keep the old keys). Every badge shows the display name.
 - `episodes.json` lists all episodes with season, title and tip. Seasons: 1 home fixes, 2 The Trip to Nepal, 3 space, 4 Frosty Moon, 5 Big Ideas, 6 Cousin Week at the Lake.
 - `log.json` records every joke already posted. Never repeat a joke or punchline.
 

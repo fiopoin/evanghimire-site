@@ -130,7 +130,7 @@
   /* ================= 64 ================= */
   const beach = (extra) => lake(`<g id="net"><path d="M480 470 V760 M760 470 V760" stroke="#5D6B80" stroke-width="8"/><rect x="480" y="480" width="280" height="70" fill="none" stroke="#24324A" stroke-width="3"/><g stroke="#24324A" stroke-width="2" opacity=".6">${Array.from({length:9}, (_, i) => `<path d="M${508 + i*28} 480 v70"/>`).join('')}<path d="M480 515 h280"/></g></g>` + (extra || ''), { ground:'sand' });
   const vbScene = () => beach(`<g id="vball"><ellipse id="vb" cx="440" cy="730" rx="34" ry="18" fill="#FFFFFF" stroke="#2F6FD6" stroke-width="4"/></g><g id="pump"><rect x="640" y="660" width="26" height="100" rx="6" fill="#E53935"/><rect x="620" y="650" width="66" height="14" rx="6" fill="#5D6B80"/></g>`);
-  EPISODES.push({ n:64, season:6, title:'Sand Volleyball with Sanvi', icon:'🏐', setting:'The lake beach',
+  EPISODES.push({ n:64, season:6, title:'Sand Volleyball with San', icon:'🏐', setting:'The lake beach',
     tip:'Drink water when you play in the sun, before you feel thirsty.',
     grown:'Pumping squeezes more air into the ball. Packed air pushes outward on every part of the skin, so the ball keeps its round shape and springs back when hit. A volleyball is pumped to about 4.3 to 4.6 pounds per square inch.',
     scene: vbScene,
@@ -230,7 +230,7 @@
     `<text x="${gridX + 3*cell + 33}" y="${gridY + 45}" font-size="38" text-anchor="middle">💎</text>` +
     `<g id="boat"><text x="${gridX + 33}" y="${gridY + 3*cell + 46}" font-size="40" text-anchor="middle">⛵</text></g></g>`);
   const arrows = (s) => `${txt(38, 64, s, 22, '#24324A', 700)}`;
-  EPISODES.push({ n:67, season:6, title:"Anvi's Block World", icon:'🧱', setting:'The lake house living room',
+  EPISODES.push({ n:67, season:6, title:"Aan's Block World", icon:'🧱', setting:'The lake house living room',
     tip:'Take breaks from screens, and play outside too.',
     grown:'An algorithm is a list of exact steps done in order. Computers do only what the steps say, so programmers plan the path, test it, and fix (debug) any step that goes the wrong way. Arrow cards like these are how many kids start coding without a screen.',
     scene: blockScene,
