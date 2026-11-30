@@ -17,7 +17,7 @@ from playwright.async_api import async_playwright
 VPS = {'phone': (390, 844), 'full': (1920, 1080), 'small': (820, 560)}
 import os
 URL = os.environ.get('UICHECK_URL', 'http://localhost:8766/index.html')
-LAST = 72
+LAST = 96
 
 GEOM = """() => {
   const R = e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; };
@@ -202,4 +202,5 @@ async def main():
         print(f'{vp} {mode}: {len(eps) - bad}/{len(eps)} clean')
         await b.close()
 
-asyncio.run(main())
+if __name__ == '__main__':
+    asyncio.run(main())

@@ -5160,5 +5160,849 @@ window.LINES={
 "aama",
 "Spy safety rule! If something seems strange, don't guess and don't go alone. Ask a grown-up."
 ]
+},
+"ep85": {
+"title": [
+"aama",
+"Evan and Aama! Season eight, episode eighty five. Welcome to California!"
+],
+"case": [
+"himu",
+"Case file number one. Evan, you made it! My dad has a real treasure map of the West."
+],
+"g_map": [
+"guru",
+"Hi Evan, I'm Guru, Himu's dad. This map has ten stops, and a treasure at the end. But first, you have to read it."
+],
+"e_wow": [
+"evan",
+"A real treasure map! Hi Himu!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Map Light. It makes map symbols glow. Beep boop!"
+],
+"h_wave": [
+"himu",
+"Clue one. Tap the wavy blue lines."
+],
+"e_wave": [
+"evan",
+"Wavy blue lines look like water. That must be the ocean!"
+],
+"h_tree": [
+"himu",
+"Clue two. Tap the little green triangles."
+],
+"e_tree": [
+"evan",
+"Green triangles look like pointy trees. A forest!"
+],
+"h_key": [
+"himu",
+"Clue three. Tap the box in the corner."
+],
+"g_key": [
+"guru",
+"That's the map key. It tells you what every symbol means."
+],
+"h_what": [
+"himu",
+"Spy thinking time! Which symbol means mountains? Tap it!"
+],
+"h_yes": [
+"himu",
+"The bumpy brown peaks! Mountains, just like the real ones."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Maps use symbols. The map key tells you what each symbol means."
+],
+"a_badge": [
+"aama",
+"You earned the Map Key Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super map reading, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! In a busy place, stay close to your grown-up. If you get lost, stay where you are and ask a worker for help."
+]
+},
+"ep86": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty six. The tide pool clue!"
+],
+"case": [
+"kestrel",
+"Case file number two. The map's first stop is the beach. The clue is hidden in a tide pool!"
+],
+"e_where": [
+"evan",
+"This morning, all of this was under water. Where did the ocean go?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Tide Clock. It shows when the ocean comes in and goes out. Beep boop!"
+],
+"k_pool": [
+"kestrel",
+"Clue one. Tap the tide pool."
+],
+"e_star": [
+"evan",
+"A starfish, and a crab! The water stayed behind in the rocks."
+],
+"k_line": [
+"kestrel",
+"Clue two. Tap the wet line on the rocks."
+],
+"o_line": [
+"orion",
+"The ocean was up that high this morning. Now it's low."
+],
+"k_moon": [
+"kestrel",
+"Clue three. Tap the moon in the sky."
+],
+"a_moon": [
+"aama",
+"The moon gently pulls on the ocean. Twice a day the water comes in, and twice a day it goes out. Those are the tides."
+],
+"k_when": [
+"kestrel",
+"Spy thinking time! When can we see tide pools? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Low tide! When the water goes out, the pools are left behind."
+],
+"e_shell": [
+"evan",
+"And here's the next clue, inside a shell. Go north to the giant trees!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. The moon pulls on the ocean. That makes high tide and low tide."
+],
+"a_badge": [
+"aama",
+"You earned the Tide Pool Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super ocean spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never turn your back on the ocean, and only go near the water with a grown-up right beside you."
+]
+},
+"ep87": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty seven. The redwood riddle!"
+],
+"case": [
+"orion",
+"Case file number three. We're in the redwood forest. The riddle says, how old is the little tree stump?"
+],
+"e_tall": [
+"evan",
+"These trees are so tall, they touch the clouds!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Tree Scanner. It looks inside wood. Beep boop!"
+],
+"o_stump": [
+"orion",
+"Clue one. Tap the stump."
+],
+"e_rings": [
+"evan",
+"Circles inside circles! Like a target."
+],
+"o_ring": [
+"orion",
+"Clue two. Tap one ring."
+],
+"g_ring": [
+"guru",
+"Every year, a tree grows one new ring. One ring means one year."
+],
+"o_bark": [
+"orion",
+"Clue three. Tap the thick bark."
+],
+"e_bark": [
+"evan",
+"The bark is soft and thick, like a fuzzy coat for the tree."
+],
+"o_count": [
+"orion",
+"Spy thinking time! Count the rings. How old was this tree? Tap it!"
+],
+"o_yes": [
+"orion",
+"Five rings, so five years old. Almost as old as you, Evan!"
+],
+"e_five": [
+"evan",
+"I'm almost five too! The next clue says, go east to the river of gold."
+],
+"a_truth": [
+"aama",
+"Remember, spies. A tree grows one ring every year. Count the rings to know its age."
+],
+"a_badge": [
+"aama",
+"You earned the Forest Ranger Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super forest spying, Evan, Ori and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Stay on the trail and stay with your group. If you can't see your grown-up, stop and call out."
+]
+},
+"ep88": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty eight. Panning for gold!"
+],
+"case": [
+"himu",
+"Case file number four. A long time ago, people found gold in this river. The map says the next clue is gold!"
+],
+"e_shiny": [
+"evan",
+"How do we find tiny gold in all this sand?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Gold Pan. Swish, swish! Beep boop!"
+],
+"h_pan": [
+"himu",
+"Clue one. Tap the gold pan."
+],
+"g_swish": [
+"guru",
+"Scoop sand and water, then swish it gently in a circle. The light sand washes away."
+],
+"h_sand": [
+"himu",
+"Clue two. Tap the sand washing out."
+],
+"e_light": [
+"evan",
+"The light sand floats out over the edge!"
+],
+"h_bottom": [
+"himu",
+"Clue three. Tap the bottom of the pan."
+],
+"e_heavy": [
+"evan",
+"Shiny flakes stayed at the bottom!"
+],
+"h_why": [
+"himu",
+"Spy thinking time! Why does gold stay in the pan? Tap it!"
+],
+"h_yes": [
+"himu",
+"Because gold is heavy! Heavy things sink. Light sand washes away."
+],
+"e_note": [
+"evan",
+"There's a tiny note under the flakes. Follow the wind to the big white windmills!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Heavy things sink, and light things wash away. That's how panning works."
+],
+"a_badge": [
+"aama",
+"You earned the Gold Panner Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super gold spying, Evan, Himu and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Play by the river only with a grown-up, and never put rocks or sand in your mouth. Wash your hands after."
+]
+},
+"ep89": {
+"title": [
+"aama",
+"Evan and Aama! Episode eighty nine. The windmill hill!"
+],
+"case": [
+"kestrel",
+"Case file number five. Giant white windmills cover the hills. The clue says, which one is making the most power?"
+],
+"e_big": [
+"evan",
+"They're as tall as a building! And they spin so slowly."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Wind Meter. Its little cups spin in the wind. Beep boop!"
+],
+"k_blade": [
+"kestrel",
+"Clue one. Tap the long blades."
+],
+"o_blade": [
+"orion",
+"The wind pushes the blades, and the blades spin."
+],
+"k_box": [
+"kestrel",
+"Clue two. Tap the box at the top."
+],
+"a_gen": [
+"aama",
+"Inside is a generator. When it spins, it makes electricity for houses."
+],
+"k_wire": [
+"kestrel",
+"Clue three. Tap the wires."
+],
+"e_wire": [
+"evan",
+"The wires carry the electricity far away, to lights and fridges!"
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Which windmill makes the most power? Tap the one with the most wind!"
+],
+"k_yes": [
+"kestrel",
+"The one on the windy hilltop! More wind, faster spin, more power."
+],
+"e_fly": [
+"evan",
+"A kite clue just flew by! It says, cross the big red bridge."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Moving air can spin a machine, and a spinning machine can make electricity."
+],
+"a_badge": [
+"aama",
+"You earned the Wind Power Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super energy spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Stay far away from power lines and electric boxes, and never fly a kite near wires."
+]
+},
+"ep90": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety. The big red bridge!"
+],
+"case": [
+"himu",
+"Case file number six. This is the Golden Gate Bridge! The clue asks, what holds up the road?"
+],
+"e_red": [
+"evan",
+"It's so long, and it's not even gold. It's orange red!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Bridge Binoculars. Beep boop!"
+],
+"h_tower": [
+"himu",
+"Clue one. Tap the tall tower."
+],
+"e_tower": [
+"evan",
+"Two giant towers stand in the water."
+],
+"h_cable": [
+"himu",
+"Clue two. Tap the big swoopy cable."
+],
+"g_cable": [
+"guru",
+"The big cables hang from tower to tower, like a jump rope."
+],
+"h_thin": [
+"himu",
+"Clue three. Tap the thin cables."
+],
+"e_thin": [
+"evan",
+"Lots of thin cables hang down and hold the road!"
+],
+"h_hold": [
+"himu",
+"Spy thinking time! What holds up the road? Tap it!"
+],
+"h_yes": [
+"himu",
+"The cables! They hang from the towers and pull the road up. It's called a suspension bridge."
+],
+"e_next": [
+"evan",
+"The next clue is under the bridge sign. Go to the desert, and look up at night!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A suspension bridge hangs its road from strong cables, held up by tall towers."
+],
+"a_badge": [
+"aama",
+"You earned the Bridge Builder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super bridge spying, Evan, Himu and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Near cars, hold a grown-up's hand, and always buckle your seat belt."
+]
+},
+"ep91": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety one. Desert stars!"
+],
+"case": [
+"orion",
+"Case file number seven. We're camping in the desert. The clue says, find the big spoon in the sky."
+],
+"e_dark": [
+"evan",
+"It's so dark here, and there are millions of stars!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Star Finder. It draws lines between stars. Beep boop!"
+],
+"o_cactus": [
+"orion",
+"Clue one. Tap the funny desert tree."
+],
+"g_joshua": [
+"guru",
+"That's a Joshua tree. It only grows in deserts like this one."
+],
+"o_stars": [
+"orion",
+"Clue two. Tap the seven bright stars."
+],
+"e_dots": [
+"evan",
+"Four stars make a box, and three make a handle!"
+],
+"o_north": [
+"orion",
+"Clue three. Tap the lonely bright star."
+],
+"a_north": [
+"aama",
+"That's the North Star. It stays in the same spot all night, so travelers use it to find north."
+],
+"o_which": [
+"orion",
+"Spy thinking time! Which picture is the big spoon, the Big Dipper? Tap it!"
+],
+"o_yes": [
+"orion",
+"The Big Dipper! A box and a handle, like a giant spoon."
+],
+"e_next": [
+"evan",
+"The stars point north. The next clue is at a school, for a special practice!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Groups of stars make pictures called constellations. They help us find our way."
+],
+"a_badge": [
+"aama",
+"You earned the Star Spy Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super star spying, Evan, Ori and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! In the desert, drink lots of water, and at night stay right by your grown-up and the campsite."
+]
+},
+"ep92": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety two. The shake drill!"
+],
+"case": [
+"himu",
+"Case file number eight. In California, kids practice a special drill at school. Today we practice too!"
+],
+"e_what": [
+"evan",
+"A drill? Like a tool?"
+],
+"h_shake": [
+"himu",
+"No, silly! A practice. Sometimes the ground here shakes a little. It's called an earthquake. Spies are ready."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Ready Kit. Beep boop!"
+],
+"h_table": [
+"himu",
+"Clue one. Tap the strong table."
+],
+"e_table": [
+"evan",
+"A strong table is like a little roof!"
+],
+"h_window": [
+"himu",
+"Clue two. Tap the window."
+],
+"g_window": [
+"guru",
+"During shaking, stay away from windows and shelves. Things can fall."
+],
+"h_hold": [
+"himu",
+"Clue three. Tap the table leg."
+],
+"e_hold": [
+"evan",
+"I hold on to the leg, so the table stays over me!"
+],
+"h_do": [
+"himu",
+"Spy thinking time! When the ground shakes, what do spies do? Tap it!"
+],
+"h_yes": [
+"himu",
+"Drop, cover, and hold on! Drop to the ground, cover under a table, and hold on until it stops."
+],
+"e_done": [
+"evan",
+"Drop, cover, hold on! We did it! And the next clue was taped under the table. Find the tiny flying jewels!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Practice makes you ready. Drop, cover, and hold on."
+],
+"a_badge": [
+"aama",
+"You earned the Ready Spy Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super practicing, Evan, Himu and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! If the ground shakes, drop, cover, and hold on. Stay put until a grown-up says it's safe."
+]
+},
+"ep93": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety three. The tiny flying jewels!"
+],
+"case": [
+"kestrel",
+"Case file number nine. Tiny flying jewels zoom around this garden. The clue is on the flower they like best!"
+],
+"e_buzz": [
+"evan",
+"Something is buzzing like a bee, but it's a bird!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Slow Motion Lens. Beep boop!"
+],
+"k_bird": [
+"kestrel",
+"Clue one. Tap the tiny bird."
+],
+"e_wings": [
+"evan",
+"A hummingbird! Its wings flap so fast they look blurry."
+],
+"k_beak": [
+"kestrel",
+"Clue two. Tap its long beak."
+],
+"o_beak": [
+"orion",
+"Its beak is long and skinny, like a straw."
+],
+"k_flower": [
+"kestrel",
+"Clue three. Tap the long red flower."
+],
+"a_nectar": [
+"aama",
+"Long flowers hold sweet nectar deep inside. Only a long, skinny beak can reach it."
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Which flower fits the hummingbird's beak? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"The long red tube flower! The beak fits right inside, like a key in a lock."
+],
+"e_next": [
+"evan",
+"The clue in the flower says, follow the water up the mountain!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Animals' bodies fit the food they eat. A long beak fits a long flower."
+],
+"a_badge": [
+"aama",
+"You earned the Bird Watcher Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super bird spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Watch birds quietly from far away, and never touch a nest or an egg."
+]
+},
+"ep94": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety four. Where does the water start?"
+],
+"case": [
+"orion",
+"Case file number ten. The clue says, find where this river begins."
+],
+"e_up": [
+"evan",
+"We have to walk up the mountain to find the start!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Water Tracker. It follows every drop. Beep boop!"
+],
+"o_snow": [
+"orion",
+"Clue one. Tap the snow on the mountain top."
+],
+"e_melt": [
+"evan",
+"The sun is melting the snow into little drips!"
+],
+"o_stream": [
+"orion",
+"Clue two. Tap the little stream."
+],
+"e_join": [
+"evan",
+"The drips join together and make a stream that runs downhill."
+],
+"o_lake": [
+"orion",
+"Clue three. Tap the lake at the bottom."
+],
+"g_lake": [
+"guru",
+"The streams fill the lake. Then the sun warms the water, it floats up as clouds, and snows on the mountain again."
+],
+"o_order": [
+"orion",
+"Spy thinking time! Where does the river start? Tap it!"
+],
+"o_yes": [
+"orion",
+"The snowy mountain! Snow melts into streams, streams make rivers, and rivers fill lakes."
+],
+"e_next": [
+"evan",
+"The next clue is at the lighthouse by the sea. Look for blinking lights!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Water goes round and round. Snow melts, rivers flow, the sun lifts water into clouds, and it falls again."
+],
+"a_badge": [
+"aama",
+"You earned the Water Cycle Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super water spying, Evan, Ori and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never drink water from a stream or lake. Even clear water can have germs. Drink from your bottle."
+]
+},
+"ep95": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety five. The lighthouse signal!"
+],
+"case": [
+"kestrel",
+"Case file number eleven. The lighthouse is blinking a secret message. I'm the club light reader!"
+],
+"e_blink": [
+"evan",
+"Blink, blink, blink! What is it saying?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Signal Card. It turns blinks into pictures. Beep boop!"
+],
+"k_light": [
+"kestrel",
+"Clue one. Tap the lighthouse light."
+],
+"o_ships": [
+"orion",
+"The light helps ships find their way at night, so they don't bump the rocks."
+],
+"k_card": [
+"kestrel",
+"Clue two. Tap the signal card."
+],
+"e_card": [
+"evan",
+"One blink means shell. Two blinks means boat. Three blinks means star!"
+],
+"k_count": [
+"kestrel",
+"Clue three. Tap the light again, and count the blinks."
+],
+"e_three": [
+"evan",
+"One, two, three! Three blinks!"
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Three blinks means which picture? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"The star! The treasure is under the big star painted on the beach steps."
+],
+"a_truth": [
+"aama",
+"Remember, spies. A signal is a message made of light or sound. If you know the code, you can read it from far away."
+],
+"a_badge": [
+"aama",
+"You earned the Signal Reader Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super signal spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Learn your grown-up's phone number by heart. Call nine one one only for a real emergency."
+]
+},
+"ep96": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety six. X marks the spot!"
+],
+"case": [
+"himu",
+"Case file number twelve, the last stop! The star on the beach steps. Let's find the treasure!"
+],
+"e_ready": [
+"evan",
+"Spy Club West, are you ready?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Treasure Detector. Beep, beep, beep! Beep boop!"
+],
+"h_star": [
+"himu",
+"Clue one. Tap the painted star."
+],
+"e_star": [
+"evan",
+"There's an arrow on the star pointing to the sand!"
+],
+"h_steps": [
+"himu",
+"Clue two. Tap the steps and count them."
+],
+"k_steps": [
+"kestrel",
+"Four steps down, then dig right at the bottom!"
+],
+"h_sand": [
+"himu",
+"Clue three. Tap the bump in the sand."
+],
+"g_dig": [
+"guru",
+"Let's dig together, gently, with the little shovels."
+],
+"h_what": [
+"himu",
+"Spy thinking time! The map pieces go in order. Which piece comes first? Tap the start!"
+],
+"h_yes": [
+"himu",
+"The beach with the tide pool! That's where our hunt began."
+],
+"e_chest": [
+"evan",
+"A treasure chest! There's an old coin with a face on it, and a glowing key!"
+],
+"a_coin": [
+"aama",
+"That coin is from ancient Rome. And this key has a note. It says, Time Gate, open me. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Big jobs are made of small steps. Ten stops, one at a time, led us to the treasure."
+],
+"a_badge": [
+"aama",
+"You earned the Treasure Map West Badge! Next stop, the Time Gate! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super treasure hunting, Spy Club West! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! If you find something old or special outside, don't keep it or touch sharp things. Show a grown-up."
+]
 }
 };

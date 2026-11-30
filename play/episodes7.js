@@ -9,8 +9,8 @@
     `<rect x="282" y="352" width="336" height="128" rx="10" fill="#FFF8E6"/>` +
     txt(450, 396, 'CASE FILE ' + n, 30, '#B3261E', 700) + txt(450, 446, title, 26, '#24324A', 600) + `</g>`;
   const GADGET = { scanner:'📡', magnifier:'🔍', wheel:'🔐', periscope:'🔭', tracker:'☀️', lamp:'💡', binoculars:'🔎', ruler:'📏', pattern:'🧩', window:'🪟', compass:'🧭', all:'🎒' };
-  const gadget = (kind, label) => `<g id="gadgetCard"><circle cx="640" cy="420" r="92" fill="#FFFFFF" stroke="#2E9C8A" stroke-width="8"/>` +
-    `<text x="640" y="452" font-size="88" text-anchor="middle">${GADGET[kind]}</text>` +
+  const gadget = (kind, label) => (kind = GADGET[kind] || kind, 0) || `<g id="gadgetCard"><circle cx="640" cy="420" r="92" fill="#FFFFFF" stroke="#2E9C8A" stroke-width="8"/>` +
+    `<text x="640" y="452" font-size="88" text-anchor="middle">${kind}</text>` +
     `<rect x="530" y="522" width="220" height="44" rx="22" fill="#2E9C8A"/>${txt(640, 553, label, 22, '#FFFFFF', 700)}</g>`;
   const badge = (label) => `<g id="spyBadge"><circle cx="450" cy="420" r="150" fill="#2E9C8A" opacity=".18"/>` +
     `<path d="M450 290 l38 78 l86 12 l-62 60 l15 86 l-77 -41 l-77 41 l15 -86 l-62 -60 l86 -12z" fill="#FFD43B" stroke="#B8860B" stroke-width="6"/>` +
@@ -37,6 +37,7 @@
     E.evanSuit(false); E.evanSet(275, 955); E.aamaHide(false); E.aamaSet(800, 945);
     if(helper) E.person(helper, 95, 945, { scale: hs || .85 });
   };
+  window.SPY = null;
   /* bring a second friend in at the front, or take them out before a puzzle tray */
   const join = (E, k, x, s) => E.person(k, x || 560, 945, { scale: s || .85, fade:true });
   const leave = (E, k) => E.personOut(k, 400);
@@ -564,4 +565,5 @@
       await finish(E, 'Graduate');
     }
   });
+  window.SPY = { caseFile, gadget, badge, opener, gadgetLine, finish, crew, join, leave, trade, yard, indoor, tree, label };
 })();
