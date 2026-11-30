@@ -6004,5 +6004,817 @@ window.LINES={
 "aama",
 "Spy safety rule! If you find something old or special outside, don't keep it or touch sharp things. Show a grown-up."
 ]
+},
+"ep97": {
+"title": [
+"aama",
+"Evan and Aama! Season nine, episode ninety seven. Through the Time Gate!"
+],
+"case": [
+"himu",
+"Case file number one. The glowing key fits this old stone gate in my backyard. Where will it take us?"
+],
+"e_key": [
+"evan",
+"The key is warm and sparkly! Let's be brave spies together."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Time Compass. It shows when and where we are. Beep boop!"
+],
+"h_dial": [
+"himu",
+"Clue one. Tap the stone dial."
+],
+"e_dial": [
+"evan",
+"It has funny letters. I, I I, I I I!"
+],
+"h_sign": [
+"himu",
+"Clue two. Tap the little sign."
+],
+"a_sign": [
+"aama",
+"Those are Roman numbers. One line is one, two lines are two, three lines are three."
+],
+"h_door": [
+"himu",
+"Clue three. Tap the gate door."
+],
+"e_door": [
+"evan",
+"It says, turn me to three!"
+],
+"h_which": [
+"himu",
+"Spy thinking time! Which one is the Roman number three? Tap it!"
+],
+"h_yes": [
+"himu",
+"Three lines! Whoosh! The gate is opening!"
+],
+"e_rome": [
+"evan",
+"Wow! Stone streets, tall columns, and a big market. We're in ancient Rome!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Romans wrote numbers with letters. I is one. Lines add up."
+],
+"a_badge": [
+"aama",
+"You earned the Time Traveler Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super time spying, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! In a crowded place, stay together, and pick a meeting spot in case you get split up."
+]
+},
+"ep98": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety eight. The water bridge!"
+],
+"case": [
+"kestrel",
+"Case file number two. Rome has fountains everywhere. But where does all the water come from?"
+],
+"e_drink": [
+"evan",
+"There's no tap, and no pipe in the wall!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Water Tracker. It follows the water back to its start. Beep boop!"
+],
+"k_arch": [
+"kestrel",
+"Clue one. Tap the tall arches."
+],
+"e_arch": [
+"evan",
+"A long bridge made of arches, way up high!"
+],
+"k_top": [
+"kestrel",
+"Clue two. Tap the channel on top."
+],
+"o_top": [
+"orion",
+"There's water running on top of the bridge, like a river in the sky!"
+],
+"k_hill": [
+"kestrel",
+"Clue three. Tap the hills far away."
+],
+"a_hill": [
+"aama",
+"This is an aqueduct. It carries water from springs in the hills, all the way to the city."
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Which way must the aqueduct go so water flows to the city? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Gently downhill! Water always flows down. The Romans made it slope just a tiny bit, the whole way."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Water flows downhill. A gentle slope can carry water a very long way."
+],
+"a_badge": [
+"aama",
+"You earned the Aqueduct Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super water spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Stay away from drains, canals and fast water. Moving water is stronger than it looks."
+]
+},
+"ep99": {
+"title": [
+"aama",
+"Evan and Aama! Episode ninety nine. The Roman market!"
+],
+"case": [
+"himu",
+"Case file number three. The baker's stand has bread with Roman number prices. Which bread costs five coins?"
+],
+"e_smell": [
+"evan",
+"Mmm! Warm bread, olives, and grapes!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Number Lens. Beep boop!"
+],
+"h_v": [
+"himu",
+"Clue one. Tap the V sign."
+],
+"a_v": [
+"aama",
+"V looks like a hand with the thumb out. It means five."
+],
+"h_vi": [
+"himu",
+"Clue two. Tap the V I sign."
+],
+"e_vi": [
+"evan",
+"V and one more line. Five and one more is six!"
+],
+"h_iv": [
+"himu",
+"Clue three. Tap the I V sign."
+],
+"a_iv": [
+"aama",
+"When the small line comes first, take one away. I V is one less than five. Four!"
+],
+"h_which": [
+"himu",
+"Spy thinking time! Which bread costs five coins? Tap it!"
+],
+"h_yes": [
+"himu",
+"The round bread, with the V! Five coins."
+],
+"e_pay": [
+"evan",
+"Aama pays the baker, and we share the bread. Yum!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. V is five. A line after adds one. A line before takes one away."
+],
+"a_badge": [
+"aama",
+"You earned the Roman Numbers Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super number spying, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! At a market, stay with your grown-up, and only take things after a grown-up pays."
+]
+},
+"ep100": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred! The magic stone!"
+],
+"case": [
+"orion",
+"Case file number four. Workers are building a stone arch. They say one stone holds up all the others. Which one?"
+],
+"e_hundred": [
+"evan",
+"Episode one hundred! And the Romans write it with just one letter, C!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Builder Scanner. It shows how stones push. Beep boop!"
+],
+"o_left": [
+"orion",
+"Clue one. Tap the stones on the left side."
+],
+"e_lean": [
+"evan",
+"They lean in toward the middle!"
+],
+"o_right": [
+"orion",
+"Clue two. Tap the stones on the right side."
+],
+"k_lean": [
+"kestrel",
+"They lean in too. Both sides push against each other!"
+],
+"o_gap": [
+"orion",
+"Clue three. Tap the gap at the very top."
+],
+"e_gap": [
+"evan",
+"There's one empty space, right in the middle of the top."
+],
+"o_which": [
+"orion",
+"Spy thinking time! Which stone goes in the top? Tap it!"
+],
+"o_yes": [
+"orion",
+"The wedge stone! It's called the keystone. It locks the arch together."
+],
+"e_strong": [
+"evan",
+"Now the arch is so strong, a cart can roll right over it!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. In an arch, every stone pushes on its neighbor. The keystone locks them all in place."
+],
+"a_badge": [
+"aama",
+"You earned the Keystone Badge! Happy episode one hundred! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super building, Evan, Ori and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never climb on old walls, ruins or building sites. Look with your eyes, and keep your feet on the ground."
+]
+},
+"ep101": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred one. All roads lead to Rome!"
+],
+"case": [
+"kestrel",
+"Case file number five. Roman roads are so straight and strong, some are still here today. What's their secret?"
+],
+"e_bumpy": [
+"evan",
+"It's bumpy, but it's not muddy at all!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Layer Scanner. It sees under the road. Beep boop!"
+],
+"k_bottom": [
+"kestrel",
+"Clue one. Tap the big rocks at the bottom."
+],
+"e_bottom": [
+"evan",
+"Big rocks first, packed down hard."
+],
+"k_middle": [
+"kestrel",
+"Clue two. Tap the middle layer."
+],
+"o_middle": [
+"orion",
+"Small stones and gravel, so the rain can drain away."
+],
+"k_curve": [
+"kestrel",
+"Clue three. Tap the top of the road."
+],
+"e_curve": [
+"evan",
+"It's a little bit round, like a hill, so rain runs off to the sides!"
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Which stones go on the very top? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Big flat stones fit together! They make a hard, smooth top for carts and feet."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Build in layers. Strong bottom, draining middle, smooth top."
+],
+"a_badge": [
+"aama",
+"You earned the Road Builder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super road spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Walk on the side of the road, and stop, look and listen before you cross. Carts and cars can't stop fast."
+]
+},
+"ep102": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred two. The giant sun shade!"
+],
+"case": [
+"himu",
+"Case file number six. This is the Colosseum. It's huge and so sunny. How did thousands of people stay cool?"
+],
+"e_big": [
+"evan",
+"It's round like a giant bowl, with so many arches!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Heat Spotter. Hot spots glow red, cool spots glow blue. Beep boop!"
+],
+"h_seats": [
+"himu",
+"Clue one. Tap the sunny seats."
+],
+"e_hot": [
+"evan",
+"They glow red. Hot, hot, hot!"
+],
+"h_poles": [
+"himu",
+"Clue two. Tap the tall poles on top."
+],
+"a_poles": [
+"aama",
+"Sailors pulled big cloth sails from those poles, right over the seats."
+],
+"h_shade": [
+"himu",
+"Clue three. Tap the shady seats."
+],
+"e_cool": [
+"evan",
+"They glow blue. Under the cloth, it's cool!"
+],
+"h_which": [
+"himu",
+"Spy thinking time! What kept the people cool? Tap it!"
+],
+"h_yes": [
+"himu",
+"Shade! The giant cloth blocked the sun, like a huge umbrella."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Shade blocks the sun's light, and that keeps you cooler."
+],
+"a_badge": [
+"aama",
+"You earned the Shade Maker Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cool spying, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! On hot days, rest in the shade, wear a hat, and drink water often."
+]
+},
+"ep103": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred three. The missing tile!"
+],
+"case": [
+"kestrel",
+"Case file number seven. This floor is made of tiny tiles, called a mosaic. One tile is missing!"
+],
+"e_tiny": [
+"evan",
+"Little square stones make a big picture!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Pattern Finder. Beep boop!"
+],
+"k_row1": [
+"kestrel",
+"Clue one. Tap the top row."
+],
+"e_row1": [
+"evan",
+"Blue, white, blue, white. It repeats!"
+],
+"k_row2": [
+"kestrel",
+"Clue two. Tap the bottom row."
+],
+"o_row2": [
+"orion",
+"White, blue, white, blue. It's the opposite, like a checkerboard!"
+],
+"k_gap": [
+"kestrel",
+"Clue three. Tap the gap."
+],
+"e_gap": [
+"evan",
+"The gap is in the bottom row, under a white tile."
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Which tile goes in the gap? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Blue! Under white comes blue, like a checkerboard. The mosaic is fixed!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Find the rule in the pattern, and the missing piece shows itself."
+],
+"a_badge": [
+"aama",
+"You earned the Mosaic Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super pattern spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Broken tiles, pottery and glass can be sharp. Don't touch them. Tell a grown-up."
+]
+},
+"ep104": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred four. The warm floor!"
+],
+"case": [
+"orion",
+"Case file number eight. In the Roman bath house, the floor is warm, even in winter. How?"
+],
+"e_warm": [
+"evan",
+"My feet feel toasty! But there's no heater."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Heat Spotter. Beep boop!"
+],
+"o_floor": [
+"orion",
+"Clue one. Tap the floor."
+],
+"e_floor": [
+"evan",
+"The floor sits on little stone towers!"
+],
+"o_space": [
+"orion",
+"Clue two. Tap the space under the floor."
+],
+"k_space": [
+"kestrel",
+"Warm air is flowing under there, between the towers."
+],
+"o_fire": [
+"orion",
+"Clue three. Tap the furnace far away."
+],
+"a_fire": [
+"aama",
+"A worker keeps a fire outside the room. Its warm air flows under the floor, and warms it from below."
+],
+"o_which": [
+"orion",
+"Spy thinking time! What warms the floor? Tap it!"
+],
+"o_yes": [
+"orion",
+"Warm air under the floor! The Romans invented floor heating."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Warm air moves heat. Send warm air under a floor, and the floor gets warm."
+],
+"a_badge": [
+"aama",
+"You earned the Warm Floor Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super heat spying, Evan, Ori and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Bath water can be too hot. A grown-up always checks the water first, and kids stay away from heaters and fires."
+]
+},
+"ep105": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred five. The sun clock!"
+],
+"case": [
+"himu",
+"Case file number nine. We have to be back at the gate at noon. But there are no clocks in Rome!"
+],
+"e_clock": [
+"evan",
+"No clocks? How do Romans tell time?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Shadow Tracker. Beep boop!"
+],
+"h_dial": [
+"himu",
+"Clue one. Tap the stone with lines."
+],
+"e_dial": [
+"evan",
+"It's a sundial! A pointy stick, and lines like a fan."
+],
+"h_shadow": [
+"himu",
+"Clue two. Tap the shadow."
+],
+"a_shadow": [
+"aama",
+"As the sun moves across the sky, the shadow moves across the lines. Each line is an hour."
+],
+"h_noon": [
+"himu",
+"Clue three. Tap the middle line."
+],
+"e_noon": [
+"evan",
+"The middle line says noon! When the sun is highest, the shadow is shortest."
+],
+"h_which": [
+"himu",
+"Spy thinking time! Which sundial shows noon? Tap it!"
+],
+"h_yes": [
+"himu",
+"The short shadow on the middle line! It's noon. Back to the gate!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. The sun moves across the sky, so shadows move too. That's how a sundial tells time."
+],
+"a_badge": [
+"aama",
+"You earned the Sun Clock Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super time spying, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Agree on a time to come back with your grown-ups, and keep it."
+]
+},
+"ep106": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred six. The growl in the alley!"
+],
+"case": [
+"kestrel",
+"Case file number ten. Something is growling behind the baskets in the alley. Grr!"
+],
+"e_scared": [
+"evan",
+"Is it a lion? Spies stay calm and look from far away."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Sound Finder. It shows what made a sound. Beep boop!"
+],
+"k_basket": [
+"kestrel",
+"Clue one. Tap the wiggly basket."
+],
+"e_tail": [
+"evan",
+"A little wagging tail is sticking out!"
+],
+"k_bowl": [
+"kestrel",
+"Clue two. Tap the empty bowl."
+],
+"o_bowl": [
+"orion",
+"An empty water bowl. Maybe someone is thirsty."
+],
+"k_tag": [
+"kestrel",
+"Clue three. Tap the tag on the collar."
+],
+"a_tag": [
+"aama",
+"The tag says, Rufus. Please return me to the bakery."
+],
+"k_who": [
+"kestrel",
+"Spy thinking time! Who is growling? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"A thirsty puppy named Rufus! He wasn't mean, just scared and thirsty."
+],
+"e_home": [
+"evan",
+"We'll tell the baker, and he can come get Rufus. Grown-ups handle lost dogs."
+],
+"a_truth": [
+"aama",
+"Remember, spies. A scary sound can have a simple cause. Look for clues before you decide."
+],
+"a_badge": [
+"aama",
+"You earned the Calm Detective Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super calm spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never pet a dog you don't know. Ask the owner first, and tell a grown-up about a lost dog."
+]
+},
+"ep107": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seven. Caesar's secret code!"
+],
+"case": [
+"orion",
+"Case file number eleven. A wax tablet has a secret message. A long time ago, Julius Caesar used codes like this!"
+],
+"e_wax": [
+"evan",
+"You write on wax with a pointy stick. Scratch, scratch!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Code Wheel. Beep boop!"
+],
+"o_rule": [
+"orion",
+"Clue one. Tap the rule at the top."
+],
+"a_rule": [
+"aama",
+"It says, every letter moved three steps forward. To read it, go three steps back."
+],
+"o_f": [
+"orion",
+"Clue two. Tap the first letter, F."
+],
+"e_f": [
+"evan",
+"Three steps back from F. E, D, C. It's C!"
+],
+"o_dw": [
+"orion",
+"Clue three. Tap the next letters, D and W."
+],
+"k_dw": [
+"kestrel",
+"D goes back to A, and W goes back to T. C, A, T!"
+],
+"o_which": [
+"orion",
+"Spy thinking time! What does the message say? Tap the picture!"
+],
+"o_yes": [
+"orion",
+"Cat! The message says, find the cat by the gate. That's our way home!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Caesar's code moves letters by a secret number. Move them back to read it."
+],
+"a_badge": [
+"aama",
+"You earned the Caesar Code Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super codebreaking, Evan, Ori and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! If a stranger sends you a message or a picture, don't answer. Show a grown-up."
+]
+},
+"ep108": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eight. Home through the gate!"
+],
+"case": [
+"himu",
+"Case file number twelve. We found the cat statue by the gate. Now we need the code to go home!"
+],
+"e_bye": [
+"evan",
+"Goodbye, Rome! Thank you for the bread and the puppy!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Time Compass, set for home. Beep boop!"
+],
+"h_dial": [
+"himu",
+"Clue one. Tap the gate dial."
+],
+"e_dial": [
+"evan",
+"It says, how many cases did we solve in Rome?"
+],
+"h_count": [
+"himu",
+"Clue two. Tap our badges."
+],
+"k_count": [
+"kestrel",
+"We solved twelve cases. Ten and two more."
+],
+"h_x": [
+"himu",
+"Clue three. Tap the X on the gate."
+],
+"a_x": [
+"aama",
+"X is ten in Roman numbers. Ten, plus two lines, is twelve."
+],
+"h_which": [
+"himu",
+"Spy thinking time! Which Roman number is twelve? Tap it!"
+],
+"h_yes": [
+"himu",
+"X I I! Ten and two. Whoosh! We're back in my backyard!"
+],
+"e_castle": [
+"evan",
+"Look! The key is glowing again, and now it shows a castle!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. X is ten. Put lines after it to add more."
+],
+"a_badge": [
+"aama",
+"You earned the Rome Explorer Badge! Next stop, castles and codes! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super time spying, Evan, Himu, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Always tell a grown-up where you are going, before you go."
+]
 }
 };
