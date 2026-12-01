@@ -13,13 +13,14 @@ from make_post import confetti, HERE
 
 def html(p, post_b64):
     F = HERE + '/fonts'
+    edge = '#FFFFFF' if p.get('dark') else '#1F2A44'
     # confetti() draws on y 20..1000; draw it twice to cover the tall canvas
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Fredoka;font-weight:700;src:url({F}/fredoka-latin-700-normal.woff2)}}
 body{{margin:0}}</style></head><body>
 <div style="width:1080px;height:1920px;position:relative;overflow:hidden;background:{p['bg']};font-family:Fredoka">
 <svg width="1080" height="1920" style="position:absolute;left:0;top:0">{confetti(p['day'])}<g transform="translate(0 920)">{confetti(p['day'] + 's')}</g></svg>
-<div style="position:absolute;left:52px;top:282px;width:960px;height:1200px;border-radius:36px;border:8px solid #1F2A44;box-shadow:14px 14px 0 #1F2A44;overflow:hidden"><img id="post" src="data:image/png;base64,{post_b64}" style="display:block;width:960px;height:1200px"></div>
+<div style="position:absolute;left:52px;top:282px;width:960px;height:1200px;border-radius:36px;border:8px solid {edge};box-shadow:14px 14px 0 {edge};overflow:hidden"><img id="post" src="data:image/png;base64,{post_b64}" style="display:block;width:960px;height:1200px"></div>
 <div style="position:absolute;left:0;right:0;top:1535px;text-align:center;font-weight:700;font-size:50px;color:#1F2A44">
  <span style="background:#fff;border:6px solid #1F2A44;border-radius:40px;padding:8px 34px;display:inline-block;transform:rotate(-2deg)">New joke every day!</span></div>
 </div></body></html>'''
