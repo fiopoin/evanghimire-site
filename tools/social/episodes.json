@@ -646,5 +646,77 @@
   "season": 9,
   "title": "Home Through the Gate",
   "tip": "Always tell a grown-up where you are going, before you go."
+ },
+ {
+  "n": 109,
+  "season": 10,
+  "title": "Castles and Codes",
+  "tip": "Stay away from moving gates and garage doors."
+ },
+ {
+  "n": 110,
+  "season": 10,
+  "title": "The Drawbridge",
+  "tip": "Never go near deep water without a grown-up, even if it looks calm."
+ },
+ {
+  "n": 111,
+  "season": 10,
+  "title": "The Shield Code",
+  "tip": "Always wear your helmet when you ride a bike or scooter."
+ },
+ {
+  "n": 112,
+  "season": 10,
+  "title": "The Beanbag Catapult",
+  "tip": "Only throw soft things at a target, never at people or animals."
+ },
+ {
+  "n": 113,
+  "season": 10,
+  "title": "The Candle Clock",
+  "tip": "Never touch candles, matches or lighters. Only grown-ups light them."
+ },
+ {
+  "n": 114,
+  "season": 10,
+  "title": "The Echo in the Well",
+  "tip": "Stay far away from wells, pools and holes. Never lean over an edge."
+ },
+ {
+  "n": 115,
+  "season": 10,
+  "title": "The Archery Score",
+  "tip": "Never point anything sharp at someone. Carry it pointing down."
+ },
+ {
+  "n": 116,
+  "season": 10,
+  "title": "The Castle Map Grid",
+  "tip": "Learn your home address by heart."
+ },
+ {
+  "n": 117,
+  "season": 10,
+  "title": "The Royal Feast",
+  "tip": "Always wash your hands with soap before you eat."
+ },
+ {
+  "n": 118,
+  "season": 10,
+  "title": "The Blacksmith's Magnet",
+  "tip": "Never touch hot metal or go near a fire. Never put magnets in your mouth."
+ },
+ {
+  "n": 119,
+  "season": 10,
+  "title": "The Colored Window",
+  "tip": "Never lean on windows or screens, and stay away from broken glass."
+ },
+ {
+  "n": 120,
+  "season": 10,
+  "title": "The Family Password",
+  "tip": "Make a family code word. If someone picking you up doesn't know it, don't go. Tell a grown-up."
  }
 ]

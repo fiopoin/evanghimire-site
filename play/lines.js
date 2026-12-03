@@ -6816,5 +6816,805 @@ window.LINES={
 "aama",
 "Spy safety rule! Always tell a grown-up where you are going, before you go."
 ]
+},
+"ep109": {
+"title": [
+"aama",
+"Evan and Aama! Season ten, episode one hundred nine. Castles and codes!"
+],
+"case": [
+"veena",
+"Case file number one. The glowing key opened Evan's shed, and now we're in front of a real castle! But the big gate is shut."
+],
+"e_wow": [
+"evan",
+"A castle with towers and flags! How do we get in?"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Builder Scanner. It shows how machines work. Beep boop!"
+],
+"v_gate": [
+"veena",
+"Clue one. Tap the heavy iron gate."
+],
+"e_gate": [
+"evan",
+"It's a giant metal fence that goes up and down. It's so heavy!"
+],
+"v_rope": [
+"veena",
+"Clue two. Tap the rope."
+],
+"m_rope": [
+"myra",
+"The rope goes up from the gate, over a wheel, and down to a handle."
+],
+"v_wheel": [
+"veena",
+"Clue three. Tap the wheel at the top."
+],
+"a_pulley": [
+"aama",
+"That wheel is called a pulley. Pull the rope down, and the gate goes up. Many wheels together make heavy things feel lighter."
+],
+"v_which": [
+"veena",
+"Spy thinking time! Which way do we pull the rope to lift the gate? Tap it!"
+],
+"v_yes": [
+"veena",
+"Pull down! The rope goes over the pulley, so down makes the gate go up."
+],
+"e_open": [
+"evan",
+"Creeeak! The gate is open. Hello, castle!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A pulley changes the direction of a pull. Pull down, and the load goes up."
+],
+"a_badge": [
+"aama",
+"You earned the Pulley Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super castle spying, Evan, Veena and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Stay away from moving gates and garage doors. Never walk under something going up or down."
+]
+},
+"ep110": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ten. The drawbridge!"
+],
+"case": [
+"myra",
+"Case file number two. The castle has a moat full of water. The bridge is stuck halfway up!"
+],
+"e_moat": [
+"evan",
+"A moat is like a river all the way around the castle."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Balance Meter. It shows what is heavy and what is light. Beep boop!"
+],
+"m_bridge": [
+"myra",
+"Clue one. Tap the bridge."
+],
+"e_bridge": [
+"evan",
+"The bridge turns on a big hinge, like a door that lies down flat."
+],
+"m_weight": [
+"myra",
+"Clue two. Tap the heavy stone on the chain."
+],
+"s_weight": [
+"sanvi",
+"When the stone goes down, the bridge goes up. It's like a seesaw!"
+],
+"m_basket": [
+"myra",
+"Clue three. Tap the empty basket."
+],
+"e_basket": [
+"evan",
+"We can put rocks in the basket on the other side of the seesaw."
+],
+"m_which": [
+"myra",
+"Spy thinking time! To make the bridge go down, what do we do? Tap it!"
+],
+"m_yes": [
+"myra",
+"Add rocks to the basket! Then the bridge side gets heavier and comes down slowly. Thunk!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A heavy weight on one side can lift a load on the other side. That's called a counterweight."
+],
+"a_badge": [
+"aama",
+"You earned the Drawbridge Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super bridge spying, Evan, Myra and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never go near deep water without a grown-up, even if it looks calm."
+]
+},
+"ep111": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eleven. The shield code!"
+],
+"case": [
+"veena",
+"Case file number three. Three knights left their helmets on. Their shields tell us who is who!"
+],
+"e_shields": [
+"evan",
+"Every shield has its own colors and pictures!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Code Lens. Beep boop!"
+],
+"v_lion": [
+"veena",
+"Clue one. Tap the shield with the lion."
+],
+"a_lion": [
+"aama",
+"The lion shield belongs to the brave knight who guards the gate."
+],
+"v_tree": [
+"veena",
+"Clue two. Tap the shield with the tree."
+],
+"an_tree": [
+"anvi",
+"The tree knight takes care of the castle gardens!"
+],
+"v_book": [
+"veena",
+"Clue three. Read the note from the cook."
+],
+"e_book": [
+"evan",
+"The note says, the knight who helps me bake has a star on his shield."
+],
+"v_which": [
+"veena",
+"Spy thinking time! Which shield belongs to the baking knight? Tap it!"
+],
+"v_yes": [
+"veena",
+"The star shield! Long ago, pictures on shields helped people know who was inside the armor."
+],
+"a_truth": [
+"aama",
+"Remember, spies. A symbol can stand for a person. Knights used shield pictures as their name tags."
+],
+"a_badge": [
+"aama",
+"You earned the Shield Reader Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super code spying, Evan, Veena and Aan! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Knights wore helmets, and so do spies. Always wear your helmet when you ride a bike or scooter."
+]
+},
+"ep112": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twelve. The beanbag catapult!"
+],
+"case": [
+"sanvi",
+"Case file number four. The castle fair has a catapult game. We need the beanbag to land in the far basket!"
+],
+"e_far": [
+"evan",
+"The basket is so far away!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Distance Meter. Beep boop!"
+],
+"s_arm": [
+"sanvi",
+"Clue one. Tap the catapult arm."
+],
+"e_arm": [
+"evan",
+"It's a long stick that swings up fast, like a seesaw."
+],
+"s_short": [
+"sanvi",
+"Clue two. Tap the short throw."
+],
+"m_short": [
+"myra",
+"With a short arm, the beanbag only went a little way."
+],
+"s_long": [
+"sanvi",
+"Clue three. Tap the long throw."
+],
+"e_long": [
+"evan",
+"With a longer arm, the beanbag flew much farther!"
+],
+"s_which": [
+"sanvi",
+"Spy thinking time! Which arm sends the beanbag to the far basket? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"The long arm! A longer arm moves faster at the end, so the beanbag flies farther. Plop! Right in!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A catapult is a lever. A longer arm swings faster at the tip and throws farther."
+],
+"a_badge": [
+"aama",
+"You earned the Lever Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super lever spying, Evan, San and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Only throw soft things at a target, never at people or animals."
+]
+},
+"ep113": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirteen. The candle clock!"
+],
+"case": [
+"veena",
+"Case file number five. The castle cook says, come back when the candle burns down to the third line. How long is that?"
+],
+"e_clock": [
+"evan",
+"No clocks here either. Just a candle with stripes!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Time Finder. Beep boop!"
+],
+"v_lines": [
+"veena",
+"Clue one. Tap the lines on the candle."
+],
+"a_lines": [
+"aama",
+"Each line is one hour. The candle burns down one line every hour."
+],
+"v_now": [
+"veena",
+"Clue two. Tap the flame."
+],
+"e_now": [
+"evan",
+"The candle is at the first line right now."
+],
+"v_third": [
+"veena",
+"Clue three. Tap the third line."
+],
+"m_third": [
+"myra",
+"From the first line to the third line is two more lines."
+],
+"v_which": [
+"veena",
+"Spy thinking time! How many hours until we go back? Tap it!"
+],
+"v_yes": [
+"veena",
+"Two hours! One line, two lines. Then it's cookie time."
+],
+"a_truth": [
+"aama",
+"Remember, spies. When something burns at a steady speed, it can measure time."
+],
+"a_badge": [
+"aama",
+"You earned the Candle Clock Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super time spying, Evan, Veena and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never touch candles, matches or lighters. Only grown-ups light them, and they never leave them alone."
+]
+},
+"ep114": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fourteen. The echo in the well!"
+],
+"case": [
+"anvi",
+"Case file number six. The castle well is very deep. How can we tell how deep it is, without going in?"
+],
+"e_dark": [
+"evan",
+"It's so dark down there. I can't see the bottom!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Sound Finder. Beep boop!"
+],
+"an_wall": [
+"anvi",
+"Clue one. Tap the stone wall around the well."
+],
+"e_wall": [
+"evan",
+"The wall keeps everyone from falling in. We stay back!"
+],
+"an_pebble": [
+"anvi",
+"Clue two. Tap the little pebble."
+],
+"s_count": [
+"sanvi",
+"Aama drops the pebble, and we count until we hear the splash. One, two, splash!"
+],
+"an_bucket": [
+"anvi",
+"Clue three. Tap the bucket rope."
+],
+"e_rope": [
+"evan",
+"The rope is very long. That means the water is far down."
+],
+"an_which": [
+"anvi",
+"Spy thinking time! A longer count until the splash means the water is... Tap it!"
+],
+"an_yes": [
+"anvi",
+"Deeper! The farther the pebble falls, the longer we wait for the splash."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Falling things take time. A longer fall means a longer wait."
+],
+"a_badge": [
+"aama",
+"You earned the Echo Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sound spying, Evan, Aan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Stay far away from wells, pools and holes. Never lean over an edge."
+]
+},
+"ep115": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifteen. The archery score!"
+],
+"case": [
+"myra",
+"Case file number seven. At the castle fair, children throw soft balls at a target. Who won?"
+],
+"e_target": [
+"evan",
+"The target has rings. The middle is worth the most!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Number Lens. Beep boop!"
+],
+"m_rings": [
+"myra",
+"Clue one. Tap the rings."
+],
+"a_rings": [
+"aama",
+"The outside ring is one point. The middle ring is two points. The center is three points."
+],
+"m_red": [
+"myra",
+"Clue two. Tap the red balls."
+],
+"e_red": [
+"evan",
+"Red has one ball in the center and one in the outside ring. Three and one is four!"
+],
+"m_blue": [
+"myra",
+"Clue three. Tap the blue balls."
+],
+"v_blue": [
+"veena",
+"Blue has two balls in the middle ring. Two and two is four too!"
+],
+"m_which": [
+"myra",
+"Spy thinking time! Who won the game? Tap it!"
+],
+"m_yes": [
+"myra",
+"It's a tie! Four and four. Everybody gets a ribbon!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Add up all the points before you decide who won."
+],
+"a_badge": [
+"aama",
+"You earned the Score Keeper Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math spying, Evan, Myra and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never point anything sharp, like a stick or scissors, at someone. Carry them pointing down."
+]
+},
+"ep116": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixteen. The castle map grid!"
+],
+"case": [
+"veena",
+"Case file number eight. The castle map has letters on the side and numbers on top. The note says, find the clue at B three."
+],
+"e_grid": [
+"evan",
+"The map has squares, like a checkerboard!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Map Light. Beep boop!"
+],
+"v_letters": [
+"veena",
+"Clue one. Tap the letters on the side."
+],
+"e_letters": [
+"evan",
+"A, B, C, going down. Each letter is a row."
+],
+"v_numbers": [
+"veena",
+"Clue two. Tap the numbers on top."
+],
+"s_numbers": [
+"sanvi",
+"One, two, three, going across. Each number is a column."
+],
+"v_rowb": [
+"veena",
+"Clue three. Tap row B."
+],
+"e_rowb": [
+"evan",
+"Row B is the middle row. Now I go across to three."
+],
+"v_which": [
+"veena",
+"Spy thinking time! Which square is B three? Tap it!"
+],
+"v_yes": [
+"veena",
+"The tower square! Row B, column three. The clue is in the tower!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A grid has rows and columns. A letter and a number tell you exactly which square."
+],
+"a_badge": [
+"aama",
+"You earned the Grid Map Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super map spying, Evan, Veena and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Learn your home address by heart, so you can always tell a grown-up where you live."
+]
+},
+"ep117": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventeen. The royal feast!"
+],
+"case": [
+"sanvi",
+"Case file number nine. The castle cook made twelve berry tarts for four spies. How many does each spy get?"
+],
+"e_yum": [
+"evan",
+"Berry tarts! My favorite!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Fair Share Plates. Beep boop!"
+],
+"s_tarts": [
+"sanvi",
+"Clue one. Tap the tarts."
+],
+"e_count": [
+"evan",
+"Twelve tarts in a row!"
+],
+"s_plates": [
+"sanvi",
+"Clue two. Tap the plates."
+],
+"an_plates": [
+"anvi",
+"Four plates, one for each spy."
+],
+"s_deal": [
+"sanvi",
+"Clue three. Tap the tarts to share them."
+],
+"e_deal": [
+"evan",
+"One for you, one for you, one for you, one for me. Again, and again!"
+],
+"s_which": [
+"sanvi",
+"Spy thinking time! How many tarts does each spy get? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"Three each! Sharing them out one by one makes it fair."
+],
+"a_truth": [
+"aama",
+"Remember, spies. To share fairly, give one to each person, again and again, until they're all gone."
+],
+"a_badge": [
+"aama",
+"You earned the Fair Share Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sharing, Evan, San, Aan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Always wash your hands with soap before you eat."
+]
+},
+"ep118": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighteen. The blacksmith's magnet!"
+],
+"case": [
+"myra",
+"Case file number ten. The blacksmith dropped tiny iron nails in a pile of sawdust. How can we find them?"
+],
+"e_hot": [
+"evan",
+"The blacksmith's fire is so hot. We stay far back!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Super Magnet. Beep boop!"
+],
+"m_nail": [
+"myra",
+"Clue one. Tap the iron horseshoe."
+],
+"e_stick": [
+"evan",
+"The magnet grabs the horseshoe! Click!"
+],
+"m_wood": [
+"myra",
+"Clue two. Tap the wooden spoon."
+],
+"v_wood": [
+"veena",
+"The magnet doesn't pull the wood at all."
+],
+"m_pile": [
+"myra",
+"Clue three. Tap the sawdust pile."
+],
+"e_pile": [
+"evan",
+"The nails are hiding in the sawdust."
+],
+"m_which": [
+"myra",
+"Spy thinking time! How do we find the iron nails? Tap it!"
+],
+"m_yes": [
+"myra",
+"Use the magnet! It pulls the iron nails right out, and leaves the sawdust behind."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Magnets pull iron, but not wood. That's how you can sort them."
+],
+"a_badge": [
+"aama",
+"You earned the Magnet Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super magnet spying, Evan, Myra and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never touch hot metal or go near a fire. And never put magnets in your mouth."
+]
+},
+"ep119": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred nineteen. The colored window!"
+],
+"case": [
+"veena",
+"Case file number eleven. The castle church has a window made of colored glass. One piece needs fixing, and it must be orange!"
+],
+"e_glass": [
+"evan",
+"The sun shines through and makes colors on the floor!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Color Mixer. Beep boop!"
+],
+"v_red": [
+"veena",
+"Clue one. Tap the red glass."
+],
+"e_red": [
+"evan",
+"Red light on the floor."
+],
+"v_yellow": [
+"veena",
+"Clue two. Tap the yellow glass."
+],
+"an_yellow": [
+"anvi",
+"Yellow light, like sunshine."
+],
+"v_both": [
+"veena",
+"Clue three. Tap where red and yellow light overlap."
+],
+"e_both": [
+"evan",
+"Where they meet, it looks orange!"
+],
+"v_which": [
+"veena",
+"Spy thinking time! Which two colors make orange? Tap it!"
+],
+"v_yes": [
+"veena",
+"Red and yellow! The window is fixed, and it glows orange."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Mixing red and yellow paint makes orange. Mixing colors makes new colors."
+],
+"a_badge": [
+"aama",
+"You earned the Color Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super color spying, Evan, Veena and Aan! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never lean on windows or screens, and stay away from broken glass."
+]
+},
+"ep120": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty. The family password!"
+],
+"case": [
+"veena",
+"Case file number twelve, our last case in the castle. The gate guard says, only friends who know the password may pass."
+],
+"e_pass": [
+"evan",
+"A password is a secret word that only your team knows."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Code Wheel. Beep boop!"
+],
+"v_note": [
+"veena",
+"Clue one. Tap the note from the cook."
+],
+"e_note": [
+"evan",
+"It says, the password is the animal on the shield of the baking knight."
+],
+"v_shield": [
+"veena",
+"Clue two. Tap the shields."
+],
+"m_shield": [
+"myra",
+"The star shield belonged to the baking knight. And it has a little owl on it too!"
+],
+"v_guard": [
+"veena",
+"Clue three. Tap the guard."
+],
+"a_guard": [
+"aama",
+"The guard is listening. Only say the password quietly, to the right person."
+],
+"v_which": [
+"veena",
+"Spy thinking time! What is the password? Tap it!"
+],
+"v_yes": [
+"veena",
+"Owl! The gate opens, and look, our shed is on the other side!"
+],
+"e_space": [
+"evan",
+"The key is glowing again. Now it shows a rocket and stars!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. A password is a secret for your team. Families can have a code word too."
+],
+"a_badge": [
+"aama",
+"You earned the Castle Spy Badge! Next stop, space and time! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super castle spying, Spy Club! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Make a secret code word with your family. If someone picks you up and doesn't know it, don't go with them. Tell a grown-up."
+]
 }
 };
