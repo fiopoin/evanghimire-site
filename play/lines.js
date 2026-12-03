@@ -7616,5 +7616,801 @@ window.LINES={
 "aama",
 "Spy safety rule! Make a secret code word with your family. If someone picks you up and doesn't know it, don't go with them. Tell a grown-up."
 ]
+},
+"ep121": {
+"title": [
+"aama",
+"Evan and Aama! Season eleven, episode one hundred twenty one. Spies of space and time!"
+],
+"case": [
+"kestrel",
+"Case file number one. The glowing key turned Evan's shed into a rocket! But how does a rocket go up?"
+],
+"e_suit": [
+"evan",
+"Space suits on! I'm ready, Kes!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Rocket Scanner. Beep boop!"
+],
+"k_balloon": [
+"kestrel",
+"Clue one. Tap the balloon."
+],
+"e_balloon": [
+"evan",
+"When I let go of a balloon, the air rushes out the back, and the balloon zooms forward!"
+],
+"k_engine": [
+"kestrel",
+"Clue two. Tap the rocket engine."
+],
+"a_engine": [
+"aama",
+"A rocket engine pushes hot gas down, very hard and very fast."
+],
+"k_rocket": [
+"kestrel",
+"Clue three. Tap the rocket."
+],
+"e_rocket": [
+"evan",
+"The gas goes down, so the rocket goes the other way!"
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! The gas pushes down. Which way does the rocket go? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Up! Push one way, and you go the other way. Three, two, one, blast off!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Every push has a push back. Gas goes down, rocket goes up."
+],
+"a_badge": [
+"aama",
+"You earned the Blast Off Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super rocket spying, Evan and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never play with fireworks or matches. Only trained grown-ups launch rockets."
+]
+},
+"ep122": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty two. The moon's many faces!"
+],
+"case": [
+"orion",
+"Case file number two. Some nights the moon is round, and some nights it's skinny like a banana. Is the moon changing shape?"
+],
+"e_moon": [
+"evan",
+"From up here, the moon looks so big!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Light Tracker. Beep boop!"
+],
+"o_sun": [
+"orion",
+"Clue one. Tap the sun."
+],
+"a_sun": [
+"aama",
+"The moon has no light of its own. Sunlight shines on it, like a flashlight on a ball."
+],
+"o_half": [
+"orion",
+"Clue two. Tap the moon."
+],
+"e_half": [
+"evan",
+"The side facing the sun is bright, and the other side is dark."
+],
+"o_earth": [
+"orion",
+"Clue three. Tap the Earth."
+],
+"k_earth": [
+"kestrel",
+"As the moon goes around the Earth, we see more or less of the bright side."
+],
+"o_which": [
+"orion",
+"Spy thinking time! Is the moon really changing shape? Tap it!"
+],
+"o_yes": [
+"orion",
+"No! The moon is always round. We just see different amounts of its sunny side. Those are called phases."
+],
+"a_truth": [
+"aama",
+"Remember, spies. The moon reflects sunlight. Its phases show how much of the bright side we can see."
+],
+"a_badge": [
+"aama",
+"You earned the Moon Phase Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super moon spying, Evan, Ori and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Astronauts always have a buddy. On walks and trips, stay with your buddy and your grown-up."
+]
+},
+"ep123": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty three. The floating snack!"
+],
+"case": [
+"kestrel",
+"Case file number three. On the space station, Evan's cracker crumbs are floating everywhere! Why?"
+],
+"e_float": [
+"evan",
+"My crumbs are flying around like tiny bugs!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Crumb Catcher. Beep boop!"
+],
+"k_crumbs": [
+"kestrel",
+"Clue one. Tap the crumbs."
+],
+"a_crumbs": [
+"aama",
+"The station and everything inside are falling around the Earth together, so nothing falls to the floor. Things float."
+],
+"k_air": [
+"kestrel",
+"Clue two. Tap the air vent."
+],
+"e_air": [
+"evan",
+"Floating crumbs could get in the air vents and in our eyes!"
+],
+"k_tortilla": [
+"kestrel",
+"Clue three. Tap the round flat bread."
+],
+"o_tortilla": [
+"orion",
+"That's a tortilla! Astronauts eat tortillas because they don't make crumbs."
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Which snack is best in space? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"The tortilla! No crumbs floating around. Yum!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. In orbit, things float. Astronauts choose food that doesn't make crumbs."
+],
+"a_badge": [
+"aama",
+"You earned the Space Snack Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super space spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Sit down when you eat, take small bites, and never run with food in your mouth."
+]
+},
+"ep124": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty four. Why is Mars red?"
+],
+"case": [
+"orion",
+"Case file number four. We landed on Mars! Everything is red and orange. Why?"
+],
+"e_red": [
+"evan",
+"Red rocks, red dust, even the sky looks pinkish!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Rock Scanner. Beep boop!"
+],
+"o_dust": [
+"orion",
+"Clue one. Tap the red dust."
+],
+"a_dust": [
+"aama",
+"Mars dust has lots of iron in it."
+],
+"o_nail": [
+"orion",
+"Clue two. Tap the old nail from Earth."
+],
+"e_nail": [
+"evan",
+"This old nail was left out in the rain. It turned orange and crumbly. That's rust!"
+],
+"o_rock": [
+"orion",
+"Clue three. Tap the Mars rock."
+],
+"k_rock": [
+"kestrel",
+"The Mars rock is the same rusty color as the nail!"
+],
+"o_which": [
+"orion",
+"Spy thinking time! What makes Mars red? Tap it!"
+],
+"o_yes": [
+"orion",
+"Rust! Iron in the Mars dust rusted long ago, so Mars looks red."
+],
+"a_truth": [
+"aama",
+"Remember, spies. When iron rusts, it turns red and orange. Mars is covered in rusty dust."
+],
+"a_badge": [
+"aama",
+"You earned the Red Planet Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super Mars spying, Evan, Ori and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Rusty nails and metal can be sharp. Don't touch them. Tell a grown-up."
+]
+},
+"ep125": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty five. Dinosaur footprints!"
+],
+"case": [
+"himu",
+"Case file number five. The time key took us way back, to when dinosaurs lived! There are giant footprints in the mud."
+],
+"e_wow": [
+"evan",
+"Footprints bigger than my whole body! We watch from far away."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Track Reader. Beep boop!"
+],
+"h_print": [
+"himu",
+"Clue one. Tap a big footprint."
+],
+"e_print": [
+"evan",
+"Three big toes. Maybe a dinosaur that walks on two legs."
+],
+"h_close": [
+"himu",
+"Clue two. Tap the prints close together."
+],
+"a_close": [
+"aama",
+"When steps are close together, the animal was walking slowly."
+],
+"h_far": [
+"himu",
+"Clue three. Tap the prints far apart."
+],
+"e_far": [
+"evan",
+"These steps are far apart, like when I run!"
+],
+"h_which": [
+"himu",
+"Spy thinking time! Where was the dinosaur running? Tap it!"
+],
+"h_yes": [
+"himu",
+"Where the steps are far apart! Long steps mean running. Scientists read tracks just like this."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Footprints tell a story. The space between steps shows walking or running."
+],
+"a_badge": [
+"aama",
+"You earned the Track Reader Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super dino spying, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! In parks, stay on the trail and never go near wild animals, big or small."
+]
+},
+"ep126": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty six. The volcano island!"
+],
+"case": [
+"myra",
+"Case file number six. The time key took us to an island with a volcano. Where did this island come from?"
+],
+"e_far": [
+"evan",
+"We watch from the boat, very far away."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Heat Spotter. Beep boop!"
+],
+"m_lava": [
+"myra",
+"Clue one. Tap the glowing lava."
+],
+"a_lava": [
+"aama",
+"Lava is melted rock from deep inside the Earth. It's super hot."
+],
+"m_sea": [
+"myra",
+"Clue two. Tap where the lava meets the sea."
+],
+"e_steam": [
+"evan",
+"Hiss! The water cools the lava, and it turns hard and black."
+],
+"m_rock": [
+"myra",
+"Clue three. Tap the black rock."
+],
+"h_rock": [
+"himu",
+"It's new land, made from cooled lava!"
+],
+"m_which": [
+"myra",
+"Spy thinking time! What made this island? Tap it!"
+],
+"m_yes": [
+"myra",
+"Cooled lava! Islands like Hawaii grew from volcanoes, layer by layer."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Lava is melted rock. When it cools, it turns into hard rock and can make new land."
+],
+"a_badge": [
+"aama",
+"You earned the Volcano Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super volcano spying, Evan, Myra and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Know your family's plan for emergencies, and always listen to grown-ups and rangers."
+]
+},
+"ep127": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty seven. The woolly mammoth!"
+],
+"case": [
+"kestrel",
+"Case file number seven. Now we're in the Ice Age! Snow everywhere, and a giant hairy elephant. How does it stay warm?"
+],
+"e_cold": [
+"evan",
+"Brrr! It's freezing! And look how fluffy that mammoth is!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Heat Spotter. Beep boop!"
+],
+"k_fur": [
+"kestrel",
+"Clue one. Tap the long fur."
+],
+"e_fur": [
+"evan",
+"Long shaggy hair on top, and soft wool underneath. Two layers!"
+],
+"k_ears": [
+"kestrel",
+"Clue two. Tap the ears."
+],
+"a_ears": [
+"aama",
+"Mammoths had small ears, so less heat could escape."
+],
+"k_coat": [
+"kestrel",
+"Clue three. Tap Evan's coat."
+],
+"o_coat": [
+"orion",
+"Evan has a shirt, a sweater and a puffy coat. Layers, just like the mammoth!"
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! What keeps the mammoth warm? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Thick layers of fur! Layers trap warm air close to the body."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Layers trap warm air. That's how fur and coats keep us warm."
+],
+"a_badge": [
+"aama",
+"You earned the Ice Age Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super Ice Age spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! On cold days, wear layers, a hat and mittens, and come inside if your fingers hurt."
+]
+},
+"ep128": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty eight. Saturn's rings!"
+],
+"case": [
+"orion",
+"Case file number eight. We're flying past Saturn! Are its rings solid, like a hula hoop?"
+],
+"e_rings": [
+"evan",
+"The rings are so wide and sparkly!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Zoom Lens. Beep boop!"
+],
+"o_ring": [
+"orion",
+"Clue one. Tap the rings."
+],
+"e_zoom": [
+"evan",
+"When we zoom in, the rings are made of lots of little pieces!"
+],
+"o_ice": [
+"orion",
+"Clue two. Tap a shiny piece."
+],
+"a_ice": [
+"aama",
+"Most pieces are ice. Some are tiny like sand, and some are as big as a house."
+],
+"o_gap": [
+"orion",
+"Clue three. Tap the dark gap."
+],
+"k_gap": [
+"kestrel",
+"There are gaps between the rings, with fewer pieces."
+],
+"o_which": [
+"orion",
+"Spy thinking time! What are Saturn's rings made of? Tap it!"
+],
+"o_yes": [
+"orion",
+"Billions of pieces of ice and rock, all going around Saturn together!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Saturn's rings look solid from far away, but they're made of countless pieces of ice and rock."
+],
+"a_badge": [
+"aama",
+"You earned the Ring Explorer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super planet spying, Evan, Ori and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Hula hoops and toys are for open spaces. Play away from stairs, streets and furniture."
+]
+},
+"ep129": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred twenty nine. The pyramid ramp!"
+],
+"case": [
+"himu",
+"Case file number nine. The time key took us to ancient Egypt! Workers are building a giant pyramid. How do they get heavy stones up high?"
+],
+"e_big": [
+"evan",
+"The stones are as big as a car! Nobody can lift that."
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Builder Scanner. Beep boop!"
+],
+"h_stone": [
+"himu",
+"Clue one. Tap the big stone."
+],
+"e_stone": [
+"evan",
+"Straight up is too hard. It's way too heavy."
+],
+"h_ramp": [
+"himu",
+"Clue two. Tap the long ramp."
+],
+"a_ramp": [
+"aama",
+"A ramp is a slope. Pushing up a gentle slope takes less force, even though the walk is longer."
+],
+"h_sled": [
+"himu",
+"Clue three. Tap the wooden sled."
+],
+"e_sled": [
+"evan",
+"They put the stone on a sled, and wet the sand so it slides easier!"
+],
+"h_which": [
+"himu",
+"Spy thinking time! What's the easier way up? Tap it!"
+],
+"h_yes": [
+"himu",
+"The ramp! Scientists think the builders used ramps and sleds to move the giant stones."
+],
+"a_truth": [
+"aama",
+"Remember, spies. A ramp makes lifting easier. A gentle slope needs a smaller push."
+],
+"a_badge": [
+"aama",
+"You earned the Pyramid Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super building, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never climb on shelves or furniture to reach things. Ask a grown-up for help."
+]
+},
+"ep130": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty. The comet's tail!"
+],
+"case": [
+"kestrel",
+"Case file number ten. A comet is zooming past! Its tail points to the side, not behind it. Why?"
+],
+"e_comet": [
+"evan",
+"It looks like a giant snowball with a glowing tail!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Space Wind Meter. Beep boop!"
+],
+"k_head": [
+"kestrel",
+"Clue one. Tap the comet's head."
+],
+"a_head": [
+"aama",
+"A comet is a dirty snowball of ice and dust."
+],
+"k_sun": [
+"kestrel",
+"Clue two. Tap the sun."
+],
+"e_sun": [
+"evan",
+"When the comet gets close to the sun, its ice warms up and makes a glowing cloud."
+],
+"k_wind": [
+"kestrel",
+"Clue three. Tap the wavy lines."
+],
+"a_wind": [
+"aama",
+"The sun blows out a wind of tiny pieces, and sunlight pushes too. They push the tail away from the sun."
+],
+"k_which": [
+"kestrel",
+"Spy thinking time! Which way does the comet's tail point? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Away from the sun! Always away from the sun, wherever the comet goes."
+],
+"a_truth": [
+"aama",
+"Remember, spies. A comet's tail always points away from the sun, pushed by the solar wind."
+],
+"a_badge": [
+"aama",
+"You earned the Comet Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super comet spying, Evan, Kes and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Never throw snowballs or ice at people, and never at faces."
+]
+},
+"ep131": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty one. Space station water!"
+],
+"case": [
+"orion",
+"Case file number eleven. The space station is far from any river. Where does the astronauts' water come from?"
+],
+"e_thirsty": [
+"evan",
+"I'm thirsty, but there's no tap up here!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! The Water Tracker. Beep boop!"
+],
+"o_tank": [
+"orion",
+"Clue one. Tap the water tank."
+],
+"e_tank": [
+"evan",
+"Rockets bring big bags of water, but water is heavy to send to space."
+],
+"o_breath": [
+"orion",
+"Clue two. Tap the foggy window."
+],
+"k_breath": [
+"kestrel",
+"When we breathe out, we breathe out a little water. It fogs up the window!"
+],
+"o_machine": [
+"orion",
+"Clue three. Tap the cleaning machine."
+],
+"a_machine": [
+"aama",
+"This machine collects water from the air, cleans it very carefully, and makes it safe to drink again."
+],
+"o_which": [
+"orion",
+"Spy thinking time! How does the station get most of its water? Tap it!"
+],
+"o_yes": [
+"orion",
+"Cleaning and reusing it! The station recycles most of its water, again and again."
+],
+"a_truth": [
+"aama",
+"Remember, spies. Water can be cleaned and used again. On the space station, almost nothing is wasted."
+],
+"a_badge": [
+"aama",
+"You earned the Water Saver Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super water spying, Evan, Ori and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! Turn off the tap while you brush your teeth, and only drink water a grown-up says is safe."
+]
+},
+"ep132": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty two. Spy Club graduation!"
+],
+"case": [
+"veena",
+"Case file number twelve, the very last case. The key has one final code. It says, what is the best spy tool of all?"
+],
+"e_home": [
+"evan",
+"We're back in my backyard, and all our friends are here!"
+],
+"a_gadget": [
+"aama",
+"Gadget time! Every gadget, all at once. Beep boop!"
+],
+"v_badges": [
+"veena",
+"Clue one. Tap our badge wall."
+],
+"e_badges": [
+"evan",
+"So many badges! Codes, maps, castles, rockets and dinosaurs!"
+],
+"v_gadgets": [
+"veena",
+"Clue two. Tap the gadget box."
+],
+"h_gadgets": [
+"himu",
+"Gadgets helped us look. But we still had to think!"
+],
+"v_heart": [
+"veena",
+"Clue three. Tap the key."
+],
+"a_key": [
+"aama",
+"The key says, a real spy asks questions, thinks for themself, stays safe, and helps friends."
+],
+"v_which": [
+"veena",
+"Spy thinking time! What is the best spy tool of all? Tap it!"
+],
+"v_yes": [
+"veena",
+"Your brain! Asking questions and thinking it through, step by step."
+],
+"e_grad": [
+"evan",
+"Spy Club, we graduate! Thank you, Aama!"
+],
+"a_truth": [
+"aama",
+"Remember, spies. Ask why, look for clues, think from the very beginning, and always stay safe."
+],
+"a_badge": [
+"aama",
+"You earned the Super Spy Graduate Badge! I'm so proud of you! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super spying, everyone! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Spy safety rule! If something ever feels wrong or scary, tell a grown-up you trust right away. You will never be in trouble for asking."
+]
 }
 };
