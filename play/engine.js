@@ -63,7 +63,7 @@
   };
   /* Season 2 people: real cutouts, each wears a name patch */
   const RATIO = {"arjun": 0.3592, "baba": 0.3175, "buwa": 0.3041, "dallu": 0.3066, "gaama": 0.3408, "habba": 0.3196, "kaka": 0.3078, "kaki": 0.2824, "kestrel": 0.4486, "maa": 0.284, "orion": 0.3038, "papa": 0.3049, "ruby": 0.4947, "shivu": 0.3018, "shivusp":0.4027, "orionsp":0.4488, "kestrelsp":0.4444, "fupu":0.2791, "fupa":0.3378, "sanvi":0.2922, "anvi":0.3014, "himu":0.3118, "guru":0.3342, "myra":0.3, "veena":0.3158};
-  const HEIGHT = { baba:570, dallu:530, habba:540, buwa:575, gaama:505, maa:525, papa:570, kaka:570, kaki:535, shivu:480, orion:440, kestrel:375, ruby:415, arjun:405, shivusp:540, orionsp:450, kestrelsp:385, fupu:520, fupa:570, sanvi:495, anvi:440, himu:505, guru:575, myra:530, veena:640 };
+  const HEIGHT = { baba:570, dallu:530, habba:540, buwa:575, gaama:505, maa:525, papa:570, kaka:570, kaki:535, shivu:480, orion:490, kestrel:375, ruby:415, arjun:405, shivusp:540, orionsp:495, kestrelsp:385, fupu:520, fupa:570, sanvi:495, anvi:440, himu:425, guru:575, myra:445, veena:530 };
 
   const S = { muted:false, ac:null, ep:null, token:0, auto:false, buffers:{} };
   const Abort = new Error('abort');

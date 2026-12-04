@@ -33,16 +33,18 @@
     await E.say('a_badge');
     E.$('front').innerHTML = '';
   }
+  /* people always keep their true sizes, set by age in engine.js HEIGHT */
+  const sc = () => 1;
   const crew = (E, helper, hs) => {
     E.evanSuit(false); E.evanSet(275, 955); E.aamaHide(false); E.aamaSet(800, 945);
-    if(helper) E.person(helper, 95, 945, { scale: hs || .85 });
+    if(helper) E.person(helper, 95, 945, { scale: sc(hs) });
   };
   window.SPY = null;
   /* bring a second friend in at the front, or take them out before a puzzle tray */
-  const join = (E, k, x, s) => E.person(k, x || 560, 945, { scale: s || .85, fade:true });
+  const join = (E, k, x, s) => E.person(k, x || 560, 945, { scale: sc(s), fade:true });
   const leave = (E, k) => E.personOut(k, 400);
   /* trade the side friend for another person at the same spot */
-  async function trade(E, out, inn, s){ await E.personOut(out, 350); E.person(inn, 95, 945, { scale: s || .85, fade:true }); }
+  async function trade(E, out, inn, s){ await E.personOut(out, 350); E.person(inn, 95, 945, { scale: sc(s), fade:true }); }
 
   /* ---------- scenery ---------- */
   function yard(inner, opts){

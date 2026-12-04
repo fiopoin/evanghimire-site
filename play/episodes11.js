@@ -7,9 +7,9 @@
   const big = (x, y, s, c, sz) => txt(x, y, s, sz || 40, c || '#24324A', 700);
   const SUIT = { orion: 'orionsp', kestrel: 'kestrelsp' };
   /* space crew: Evan and the cousins in space suits */
-  const spCrew = (E, k) => { crew(E, null); E.evanSuit(true); E.evanSet(275, 955); E.person(k, 95, 945, { scale: .85, img: SUIT[k] }); };
-  const spJoin = (E, k, x) => E.person(k, x || 470, 945, { scale: .85, fade: true, img: SUIT[k] });
-  const spTrade = async (E, out, inn) => { await E.personOut(out, 350); E.person(inn, 95, 945, { scale: .85, fade: true, img: SUIT[inn] }); };
+  const spCrew = (E, k) => { crew(E, null); E.evanSuit(true); E.evanSet(275, 955); E.person(k, 95, 945, { img: SUIT[k] }); };
+  const spJoin = (E, k, x) => E.person(k, x || 470, 945, { fade: true, img: SUIT[k] });
+  const spTrade = async (E, out, inn) => { await E.personOut(out, 350); E.person(inn, 95, 945, { fade: true, img: SUIT[inn] }); };
   const stars = (n, h) => Array.from({length: n}, (_, i) => `<circle cx="${(i*137)%900}" cy="${(i*71)%(h || 1000)}" r="${1 + (i%3)*.7}" fill="#FFFFFF" opacity="${.4 + (i%4)*.15}"/>`).join('');
   const space = () => `<rect width="900" height="1000" fill="#0E1633"/>` + stars(80);
   const floorPanel = () => `<rect y="680" width="900" height="320" fill="#5D6B80"/><path d="M0 680 H900" stroke="#9AA5B4" stroke-width="6"/>${Array.from({length: 6}, (_, i) => `<path d="M${i*150 + 75} 680 V1000" stroke="#4A5566" stroke-width="3"/>`).join('')}`;
@@ -476,7 +476,7 @@
       E.$('front').innerHTML = '';
       E.sfx.cheer();
       await E.say('v_yes');
-      join(E, 'himu', 410, .72); join(E, 'myra', 500, .72); join(E, 'sanvi', 590, .72);
+      join(E, 'himu', 405, 1); join(E, 'myra', 515, 1); join(E, 'sanvi', 630, 1);
       await E.say('e_grad');
       await finish(E, 'Super Spy Graduate');
     }
