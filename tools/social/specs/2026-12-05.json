@@ -1,0 +1,27 @@
+{
+ "day": "2026-12-05",
+ "bg": "#CFE8FF",
+ "accent": "#2457C5",
+ "badge": "HAPPY HANUKKAH!",
+ "season": "Season 5 \u00b7 Big Ideas",
+ "ep": "The Spinning Top Storm",
+ "q": "Why did the <span>dreidel</span><br>need a nap?",
+ "a": "It was all spun out!",
+ "cap": "Why did the dreidel need a nap?\n\nIt was all spun out! \ud83d\ude34\n\nIn \"The Spinning Top Storm\", a storm rocks the Glimmer Dome and Evan, Aama and Ori learn that a spinning top stays steady, just like a dreidel. Happy Hanukkah to every family celebrating! Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #HanukkahJokes #KidsScience",
+ "dark": false,
+ "art": "\n  <g fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"9\" stroke-linecap=\"round\">\n   <path d=\"M300 520 q-60 140 0 280\"/><path d=\"M250 560 q-40 100 0 200\"/>\n   <path d=\"M780 520 q60 140 0 280\"/><path d=\"M830 560 q40 100 0 200\"/>\n  </g>\n  <g transform=\"translate(540 720) rotate(-10) scale(.88)\">\n   <ellipse cx=\"0\" cy=\"290\" rx=\"150\" ry=\"22\" fill=\"#1F2A44\" opacity=\".18\"/>\n   <rect x=\"-34\" y=\"-300\" width=\"68\" height=\"120\" rx=\"16\" fill=\"#2457C5\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n   <path d=\"M-62 -290 Q-50 -400 50 -420 Q140 -420 150 -320 Q110 -370 62 -290 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"9\" stroke-linejoin=\"round\"/>\n   <path d=\"M-20 -300 Q-10 -380 50 -398\" stroke=\"#7FB2FF\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>\n   <rect x=\"-70\" y=\"-306\" width=\"140\" height=\"34\" rx=\"14\" fill=\"#FFC93C\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <circle cx=\"150\" cy=\"-312\" r=\"28\" fill=\"#FFC93C\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <path d=\"M-190 -190 H190 Q210 -190 210 -170 V110 L0 270 L-210 110 V-170 Q-210 -190 -190 -190 Z\" fill=\"#4F8CFF\" stroke=\"#1F2A44\" stroke-width=\"11\" stroke-linejoin=\"round\"/>\n   <path d=\"M-210 110 L0 270 L210 110\" fill=\"#2457C5\" stroke=\"#1F2A44\" stroke-width=\"11\" stroke-linejoin=\"round\"/>\n   <path d=\"M-180 -150 H180\" stroke=\"#FFFFFF\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\".7\"/>\n   <circle cx=\"-80\" cy=\"-50\" r=\"60\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"9\"/>\n   <circle cx=\"80\" cy=\"-50\" r=\"60\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"9\"/>\n   <path d=\"M-130 -55 Q-80 -20 -30 -55\" fill=\"#4F8CFF\" stroke=\"#1F2A44\" stroke-width=\"9\"/>\n   <path d=\"M30 -55 Q80 -20 130 -55\" fill=\"#4F8CFF\" stroke=\"#1F2A44\" stroke-width=\"9\"/>\n   <path d=\"M-130 -55 Q-80 -110 -30 -55 Z\" fill=\"#4F8CFF\" stroke=\"#1F2A44\" stroke-width=\"9\" stroke-linejoin=\"round\"/>\n   <path d=\"M30 -55 Q80 -110 130 -55 Z\" fill=\"#4F8CFF\" stroke=\"#1F2A44\" stroke-width=\"9\" stroke-linejoin=\"round\"/>\n   <circle cx=\"-80\" cy=\"-28\" r=\"13\" fill=\"#1F2A44\"/><circle cx=\"80\" cy=\"-28\" r=\"13\" fill=\"#1F2A44\"/>\n   <ellipse cx=\"-150\" cy=\"40\" rx=\"26\" ry=\"16\" fill=\"#FF9EB1\"/><ellipse cx=\"150\" cy=\"40\" rx=\"26\" ry=\"16\" fill=\"#FF9EB1\"/>\n   <ellipse cx=\"0\" cy=\"65\" rx=\"34\" ry=\"40\" fill=\"#1F2A44\"/><ellipse cx=\"0\" cy=\"82\" rx=\"20\" ry=\"16\" fill=\"#FF7C93\"/>\n  </g>\n  <g font-family=\"Fredoka\" font-weight=\"700\" fill=\"#2457C5\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">\n   <text x=\"700\" y=\"450\" font-size=\"78\">Z</text><text x=\"785\" y=\"395\" font-size=\"60\">z</text><text x=\"845\" y=\"355\" font-size=\"44\">z</text>\n  </g>\n  <g fill=\"#FFC93C\" stroke=\"#1F2A44\" stroke-width=\"6\" stroke-linejoin=\"round\">\n   <path d=\"M330 420 l10 22 24 3 -18 16 5 24 -21 -12 -21 12 5 -24 -18 -16 24 -3 Z\"/>\n   <path d=\"M230 450 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2 Z\"/>\n  </g>\n  <g transform=\"translate(800 900)\">\n   <circle r=\"52\" fill=\"#FFC93C\" stroke=\"#1F2A44\" stroke-width=\"8\"/><circle r=\"38\" fill=\"none\" stroke=\"#E0A31E\" stroke-width=\"5\"/>\n   <circle cx=\"-15\" cy=\"-8\" r=\"7\" fill=\"#1F2A44\"/><circle cx=\"15\" cy=\"-8\" r=\"7\" fill=\"#1F2A44\"/>\n   <path d=\"M-14 14 q14 12 28 0\" stroke=\"#1F2A44\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n  </g>",
+ "imgs": [
+  [
+   "evan_space",
+   20,
+   560,
+   200
+  ],
+  [
+   "orion_space",
+   860,
+   560,
+   200
+  ]
+ ]
+}
