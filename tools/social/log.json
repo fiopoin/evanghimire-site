@@ -40,5 +40,15 @@
   "q": "Why did the flashlight go to bed early?",
   "a": "It was feeling a little dim!",
   "ep": "Lights Out!"
+ },
+ {
+  "date": "2026-12-05",
+  "q": "Why did the dreidel need a nap?",
+  "a": "It was all spun out!",
+  "ep": "The Spinning Top Storm",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "ig_story": true
  }
 ]
