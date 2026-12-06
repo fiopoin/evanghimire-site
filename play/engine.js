@@ -373,8 +373,8 @@
   }
 
   /* ---------------- taps ---------------- */
-  let pending = null, reprompt = null;
-  function clearHint(){ window.__tgt = null; $('hint').style.display = 'none'; $('hintRings').innerHTML = ''; $('hintExtra').innerHTML = ''; $('hits').innerHTML = ''; }
+  let pending = null, reprompt = null, handTimer = null;
+  function clearHint(){ window.__tgt = null; window.__drag = null; clearInterval(handTimer); $('hint').style.display = 'none'; $('hintRings').innerHTML = ''; $('hintExtra').innerHTML = ''; $('hits').innerHTML = ''; }
   function ringFor(b){
     let rx = Math.max(b.w/2 + 12, 42), ry = Math.max(b.h/2 + 12, 40);
     rx = Math.max(30, Math.min(rx, b.cx - 6, 894 - b.cx)); ry = Math.max(30, Math.min(ry, b.cy - 6, 994 - b.cy));
@@ -460,6 +460,134 @@
       await tap(id, key, opts);
       if(onEach) await onEach(i);
     }
+  }
+
+
+  /* ---------------- hands-on: drag to build, sliders ---------------- */
+  function svgPoint(e){ const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); }
+  function glide(it, tx, ty, ms){
+    return new Promise(r => {
+      const x0 = it.dx, y0 = it.dy, t0 = performance.now();
+      const f = now => { const k = Math.min(1, (now - t0) / ms), e = 1 - Math.pow(1 - k, 3);
+        moveIt(it, x0 + (tx - x0) * e, y0 + (ty - y0) * e); if(k < 1) requestAnimationFrame(f); else r(); };
+      requestAnimationFrame(f);
+    });
+  }
+  function moveIt(it, dx, dy){ it.dx = dx; it.dy = dy; it.w.setAttribute('transform', `translate(${dx} ${dy})`); if(it.hit){ it.hit.setAttribute('cx', it.b.cx + dx); it.hit.setAttribute('cy', it.b.cy + dy); } }
+  function handPath(fx, fy, tx, ty){
+    clearInterval(handTimer); const h = $('hintHand'); let k = 0;
+    handTimer = setInterval(() => { k = (k + .025) % 1.3; const e = Math.min(1, k); h.setAttribute('x', fx + (tx - fx) * e + 20); h.setAttribute('y', fy + (ty - fy) * e + 50); }, 30);
+  }
+  /* drag pieces onto their spots. pieces: [{id, to:{x,y}, tol, onPlace}] ; a piece with no "to" is a wrong choice that bounces back */
+  function drag(pieces, promptKey, opts){
+    opts = opts || {};
+    const t = S.token;
+    return new Promise(res => {
+      let finished = false, active = null;
+      const p = { done(){}, rej(){} }; pending = p;
+      clearHint(); $('hint').style.display = '';
+      const zones = el('g', {}, $('hintExtra'));
+      const items = pieces.map(pc => {
+        const n = node(pc.id), w = el('g', { class:'dragw' });
+        n.parentNode.insertBefore(w, n); w.appendChild(n);
+        const b = bbox(n), it = { pc, n, w, b, dx:0, dy:0, placed:false };
+        if(pc.to){
+          el('rect', { x:pc.to.x - b.w/2 - 10, y:pc.to.y - b.h/2 - 10, width:b.w + 20, height:b.h + 20, rx:20, fill:'#FFD43B', 'fill-opacity':'.16', stroke:'#FFC400', 'stroke-width':7, 'stroke-dasharray':'18 12', class:'ringx' }, zones);
+        }
+        const r = Math.max(62, Math.min(120, Math.max(b.w, b.h) / 2 + 18));
+        it.hit = el('circle', { cx:b.cx, cy:b.cy, r, fill:'transparent', 'pointer-events':'all', class:'hit', style:'cursor:grab;touch-action:none' }, $('hits'));
+        it.hit.addEventListener('pointerdown', e => grab(e, it));
+        it.r = r;
+        return it;
+      });
+      const need = () => items.filter(i => i.pc.to && !i.placed);
+      const publish = () => { window.__drag = items.filter(i => !i.placed).map(i => ({ id:i.pc.id, ok:!!i.pc.to, from:[i.b.cx + i.dx, i.b.cy + i.dy], to:i.pc.to ? [i.pc.to.x, i.pc.to.y] : null, r:i.r })); };
+      const hintNext = () => { const n = need()[0]; if(n) handPath(n.b.cx, n.b.cy, n.pc.to.x, n.pc.to.y); };
+      publish(); hintNext();
+      function grab(e, it){
+        if(finished || it.placed) return;
+        e.preventDefault(); e.stopPropagation(); ac(); sfx.click();
+        const s = svgPoint(e);
+        /* when pieces sit close together, pick the one nearest the finger */
+        let best = it, bd = Infinity;
+        items.forEach(i => { if(i.placed || !i.hit) return; const d = Math.hypot(s.x - (i.b.cx + i.dx), s.y - (i.b.cy + i.dy)); if(d < i.r && d < bd){ bd = d; best = i; } });
+        if(best !== it){ try{ it.hit.releasePointerCapture(e.pointerId); }catch(_){} it = best; } active = { it, sx:s.x - it.dx, sy:s.y - it.dy, id:e.pointerId };
+        try{ it.hit.setPointerCapture(e.pointerId); }catch(_){}
+        it.w.style.filter = 'drop-shadow(0 14px 10px rgba(0,0,0,.3))'; it.w.parentNode.appendChild(it.w);
+      }
+      function onMove(e){ if(!active || e.pointerId !== active.id) return; e.preventDefault(); const s = svgPoint(e); moveIt(active.it, s.x - active.sx, s.y - active.sy); }
+      async function onUp(e){
+        if(!active || e.pointerId !== active.id) return;
+        const it = active.it; active = null; it.w.style.filter = '';
+        const cx = it.b.cx + it.dx, cy = it.b.cy + it.dy, pc = it.pc;
+        if(pc.to && Math.hypot(cx - pc.to.x, cy - pc.to.y) < (pc.tol || 80)) await place(it);
+        else {
+          await glide(it, 0, 0, 350);
+          if(!pc.to || opts.wrongKey){ sfx.wrong(); say(opts.wrongKey || 'c_wrong').catch(() => {}); }
+        }
+      }
+      async function place(it){
+        it.placed = true; it.hit.remove(); it.hit = null;
+        await glide(it, it.pc.to.x - it.b.cx, it.pc.to.y - it.b.cy, 220); sfx.snap();
+        publish();
+        if(it.pc.onPlace) try{ await it.pc.onPlace(); }catch(_){}
+        if(!need().length) finish(); else hintNext();
+      }
+      function finish(){
+        if(finished) return; finished = true; pending = null; clearInterval(reprompt); clearInterval(handTimer);
+        window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); window.removeEventListener('pointercancel', onUp);
+        items.forEach(i => { if(i.hit) i.hit.remove(); });
+        window.__drag = null; clearHint(); stopVoice(); sfx.bell(); res();
+      }
+      window.addEventListener('pointermove', onMove, { passive:false }); window.addEventListener('pointerup', onUp); window.addEventListener('pointercancel', onUp);
+      if(promptKey) say(promptKey).catch(() => {});
+      startReprompt(promptKey);
+      if(S.auto) setTimeout(async () => {
+        for(const it of need()){ if(t !== S.token || finished) return; await glide(it, it.pc.to.x - it.b.cx, it.pc.to.y - it.b.cy, 900); await place(it); await new Promise(r => setTimeout(r, 350)); }
+      }, autoDelay(promptKey));
+    }).then(() => alive(t));
+  }
+  /* a slider: o = {x, y, w, min, max, value, goal:[lo, hi], color, left, right, onChange(v)}; resolves with the value once it is let go inside the goal */
+  function slider(o, promptKey){
+    const t = S.token;
+    return new Promise(res => {
+      let finished = false, active = null, v = o.value;
+      const p = { done(){}, rej(){} }; pending = p;
+      clearHint(); $('hint').style.display = '';
+      const g = el('g', {}, $('hintExtra')), X = val => o.x + (val - o.min) / (o.max - o.min) * o.w;
+      el('rect', { x:o.x - 30, y:o.y - 52, width:o.w + 60, height:104, rx:52, fill:'#FFFFFF', 'fill-opacity':'.92', stroke:'#24324A', 'stroke-opacity':'.15', 'stroke-width':3 }, g);
+      el('rect', { x:o.x, y:o.y - 11, width:o.w, height:22, rx:11, fill:'#D9E1EC' }, g);
+      if(o.showGoal !== false) el('rect', { x:X(o.goal[0]), y:o.y - 11, width:X(o.goal[1]) - X(o.goal[0]), height:22, rx:11, fill:'#2FBF71', 'fill-opacity':'.55' }, g);
+      const fill = el('rect', { x:o.x, y:o.y - 11, width:0, height:22, rx:11, fill:o.color || '#2F6FD6' }, g);
+      if(o.left) { const tx = el('text', { x:o.x - 4, y:o.y + 42, 'font-size':20, 'font-weight':700, fill:'#24324A', 'font-family':'Fredoka,sans-serif', 'text-anchor':'start' }, g); tx.textContent = o.left; }
+      if(o.right){ const tx = el('text', { x:o.x + o.w + 4, y:o.y + 42, 'font-size':20, 'font-weight':700, fill:'#24324A', 'font-family':'Fredoka,sans-serif', 'text-anchor':'end' }, g); tx.textContent = o.right; }
+      const knob = el('g', {}, g);
+      el('circle', { cx:0, cy:4, r:34, fill:'#000', opacity:'.18' }, knob);
+      el('circle', { cx:0, cy:0, r:32, fill:'#FFFFFF', stroke:o.color || '#2F6FD6', 'stroke-width':8 }, knob);
+      el('path', { d:'M-10 -9 l-9 9 l9 9 M10 -9 l9 9 l-9 9', stroke:o.color || '#2F6FD6', 'stroke-width':5, fill:'none', 'stroke-linecap':'round', 'stroke-linejoin':'round' }, knob);
+      const hit = el('rect', { x:o.x - 40, y:o.y - 60, width:o.w + 80, height:120, fill:'transparent', 'pointer-events':'all', class:'hit', style:'cursor:grab;touch-action:none' }, $('hits'));
+      const goalMid = (o.goal[0] + o.goal[1]) / 2;
+      const set = val => { v = Math.max(o.min, Math.min(o.max, val)); knob.setAttribute('transform', `translate(${X(v)} ${o.y})`); fill.setAttribute('width', X(v) - o.x); if(o.onChange) o.onChange(v);
+        window.__drag = [{ id:'slider', ok:true, from:[X(v), o.y], to:[X(goalMid), o.y], r:44 }]; };
+      set(v); handPath(X(v), o.y, X(goalMid), o.y);
+      const fromEvt = e => { const s = svgPoint(e); return o.min + (s.x - o.x) / o.w * (o.max - o.min); };
+      hit.addEventListener('pointerdown', e => { if(finished) return; e.preventDefault(); e.stopPropagation(); ac(); active = e.pointerId; try{ hit.setPointerCapture(e.pointerId); }catch(_){} clearInterval(handTimer); $('hintHand').setAttribute('x', -200); set(fromEvt(e)); });
+      const onMove = e => { if(active !== e.pointerId) return; e.preventDefault(); set(fromEvt(e)); };
+      const onUp = e => { if(active !== e.pointerId) return; active = null; if(v >= o.goal[0] && v <= o.goal[1]) finish(); else if(o.missKey) say(o.missKey).catch(() => {}); };
+      function finish(){
+        if(finished) return; finished = true; pending = null; clearInterval(reprompt); clearInterval(handTimer);
+        window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); window.removeEventListener('pointercancel', onUp);
+        hit.remove(); window.__drag = null; clearHint(); stopVoice(); sfx.bell(); res(v);
+      }
+      window.addEventListener('pointermove', onMove, { passive:false }); window.addEventListener('pointerup', onUp); window.addEventListener('pointercancel', onUp);
+      if(promptKey) say(promptKey).catch(() => {});
+      startReprompt(promptKey);
+      if(S.auto) setTimeout(() => {
+        if(t !== S.token || finished) return; const v0 = v, t0 = performance.now();
+        const f = now => { if(finished || t !== S.token) return; const k = Math.min(1, (now - t0) / 1600); set(v0 + (goalMid - v0) * (1 - Math.pow(1 - k, 3))); if(k < 1) requestAnimationFrame(f); else setTimeout(finish, 300); };
+        requestAnimationFrame(f);
+      }, autoDelay(promptKey));
+    }).then(v => { alive(t); return v; });
   }
 
   /* ---------------- moments ---------------- */
@@ -563,7 +691,7 @@
       if(sn !== lastSeason){
         lastSeason = sn;
         const h = document.createElement('div'); h.className = 'season';
-        h.innerHTML = sn === 1 ? '<b>Season 1</b><span>Fixing things at home</span>' : sn === 2 ? '<b>Season 2</b><span>The Trip to Nepal</span>' : sn === 3 ? '<b>Season 3</b><span>Mission to the Planets</span>' : sn === 4 ? '<b>Season 4</b><span>Frosty Moon: First Principles</span>' : sn === 5 ? '<b>Season 5</b><span>Big Ideas</span>' : sn === 6 ? '<b>Season 6</b><span>Cousin Week at the Lake</span>' : sn === 7 ? '<b>Season 7</b><span>The Spy Club Next Door</span>' : sn === 8 ? '<b>Season 8</b><span>Treasure Map West</span>' : sn === 9 ? '<b>Season 9</b><span>Time Gate Rome</span>' : sn === 10 ? '<b>Season 10</b><span>Castles and Codes</span>' : '<b>Season 11</b><span>Spies of Space and Time</span>';
+        h.innerHTML = sn === 1 ? '<b>Season 1</b><span>Fixing things at home</span>' : sn === 2 ? '<b>Season 2</b><span>The Trip to Nepal</span>' : sn === 3 ? '<b>Season 3</b><span>Mission to the Planets</span>' : sn === 4 ? '<b>Season 4</b><span>Frosty Moon: First Principles</span>' : sn === 5 ? '<b>Season 5</b><span>Big Ideas</span>' : sn === 6 ? '<b>Season 6</b><span>Cousin Week at the Lake</span>' : sn === 7 ? '<b>Season 7</b><span>The Spy Club Next Door</span>' : sn === 8 ? '<b>Season 8</b><span>Treasure Map West</span>' : sn === 9 ? '<b>Season 9</b><span>Time Gate Rome</span>' : sn === 10 ? '<b>Season 10</b><span>Castles and Codes</span>' : sn === 11 ? '<b>Season 11</b><span>Spies of Space and Time</span>' : '<b>Season 12</b><span>Evan\'s Build Lab</span>';
         g.appendChild(h);
       }
       let done = false; try{ done = localStorage.getItem('ea_done_' + e.n) === '1'; }catch(err){}
@@ -578,7 +706,7 @@
     if(m) openEpisode(parseInt(m[1], 10), !!m[2]); else goHome();
   }
 
-  const API = { $, node, el, NS, svg, say, wait, anim, tap, choice, taps, scan, scanOff, evanTo, evanSet, evanLean, evanHold, evanHide,
+  const API = { $, node, el, NS, svg, say, wait, anim, tap, choice, taps, drag, slider, tone, scan, scanOff, evanTo, evanSet, evanLean, evanHold, evanHide,
     aamaTo, aamaSet, aamaHide, evanSuit, cast, person, personTo, personOut, personDrop, people, celebrate, sfx, loop, every, bbox, get EV(){ return EV; }, get AA(){ return AA; }, get auto(){ return S.auto; } };
 
   window.Game = {

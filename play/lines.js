@@ -8412,5 +8412,697 @@ window.LINES={
 "aama",
 "Spy safety rule! If something ever feels wrong or scary, tell a grown-up you trust right away. You will never be in trouble for asking."
 ]
+},
+"ep133": {
+"title": [
+"aama",
+"Evan and Aama! Season twelve, episode one hundred thirty three. Welcome to Evan's Build Lab!"
+],
+"case": [
+"baba",
+"Today's experiment. This little motor spins, but our fan is way over there. How can the motor turn the fan?"
+],
+"e_how": [
+"evan",
+"The motor and the fan aren't touching!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Gears are wheels with teeth. When their teeth touch, one gear turns the next. Beep boop!"
+],
+"b_drag1": [
+"baba",
+"Drag the big red gear onto the motor's peg."
+],
+"b_drag2": [
+"baba",
+"Now drag the small blue gear onto the fan's peg, so the teeth touch."
+],
+"e_spin": [
+"evan",
+"Bzzz! The motor turns the red gear, the red gear turns the blue gear, and the fan spins! Whoosh!"
+],
+"b_which": [
+"baba",
+"Scientist question! Which gear is spinning faster? Tap it!"
+],
+"b_yes": [
+"baba",
+"The small blue gear! A small gear has to spin around lots of times to keep up with a big gear."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Gears pass a turn from one wheel to the next. Small gears spin fast. Big gears spin slow and strong."
+],
+"a_badge": [
+"aama",
+"You earned the Gear Master Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super building, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Keep fingers, hair and strings away from spinning gears and fans."
+]
+},
+"ep134": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty four. The wobbly wagon!"
+],
+"case": [
+"orion",
+"Today's experiment. This wagon is full of heavy boxes, and it has no wheels. Can we move it?"
+],
+"o_push": [
+"orion",
+"Slide the push bar all the way to push the wagon!"
+],
+"e_stuck": [
+"evan",
+"Errrgh! It scrapes along the floor. It barely moves!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Wheels roll instead of scraping. Beep boop!"
+],
+"o_wheels": [
+"orion",
+"Drag the two wheels under the wagon."
+],
+"o_again": [
+"orion",
+"Now push it again! Slide the push bar."
+],
+"e_roll": [
+"evan",
+"Wheeee! It rolls so easily!"
+],
+"o_which": [
+"orion",
+"Scientist question! What made the wagon easy to push? Tap it!"
+],
+"o_yes": [
+"orion",
+"The wheels! A wheel rolls, so it doesn't rub on the ground as much."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Scraping things rub and stick. Wheels roll, so heavy loads move easily."
+],
+"a_badge": [
+"aama",
+"You earned the Wheel Builder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super building, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Never ride in a wagon down a hill, and keep your feet inside."
+]
+},
+"ep135": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty five. Ramp racers!"
+],
+"case": [
+"himu",
+"Today's experiment. We have one race car and a ramp. Will it go farther on carpet, on wood, or on ice?"
+],
+"h_drag": [
+"himu",
+"Drag the race car to the top of the ramp."
+],
+"h_tilt": [
+"himu",
+"The ramp is too flat. Slide to make it steeper until the car rolls!"
+],
+"e_go": [
+"evan",
+"Vroom! Steeper ramp, faster car!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Rough things rub more. That rubbing is called friction. Beep boop!"
+],
+"h_which": [
+"himu",
+"Make your guess! On which floor will the car roll the farthest? Tap it!"
+],
+"e_race": [
+"evan",
+"Let's test it! Carpet stops fast. Wood goes farther. Ice goes zoooooom!"
+],
+"h_yes": [
+"himu",
+"Ice! Smooth ice has the least friction, so the car keeps rolling."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Friction is rubbing. Rough floors slow things down. Smooth floors let them slide."
+],
+"a_badge": [
+"aama",
+"You earned the Ramp Racer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super racing, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Ice is slippery. Walk slowly, and never walk on frozen ponds or lakes."
+]
+},
+"ep136": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty six. The tallest tower!"
+],
+"case": [
+"guru",
+"Today's experiment. Let's build the tallest block tower we can, without it falling over."
+],
+"e_build": [
+"evan",
+"I love building towers!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Big pieces at the bottom, small pieces on top. Beep boop!"
+],
+"g_drag": [
+"guru",
+"Drag the long blue block to the bottom, then stack the others on top."
+],
+"e_tall": [
+"evan",
+"Look how tall it is! And it's not wobbling!"
+],
+"g_wind": [
+"guru",
+"Here comes a gust of wind! Whoosh!"
+],
+"g_which": [
+"guru",
+"Scientist question! Which tower will stay standing in the wind? Tap it!"
+],
+"g_yes": [
+"guru",
+"The one with the wide bottom! A wide base is steady. The skinny tower tips right over."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Wide bottoms are steady. Heavy, big pieces go low, and light, small pieces go high."
+],
+"a_badge": [
+"aama",
+"You earned the Tower Builder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super building, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Never climb on furniture or shelves. They can tip over, just like a skinny tower."
+]
+},
+"ep137": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty seven. Bouncy ball battle!"
+],
+"case": [
+"orion",
+"Today's experiment. We'll drop three balls from the same spot. Which one will bounce the highest?"
+],
+"o_guess": [
+"orion",
+"Make your guess! Which ball will bounce the highest? Tap it!"
+],
+"e_guess": [
+"evan",
+"Good guess! Now let's test it!"
+],
+"o_drop": [
+"orion",
+"Drag each ball to the drop spot at the top."
+],
+"e_clay": [
+"evan",
+"Splat! The clay squished and didn't bounce at all!"
+],
+"e_tennis": [
+"evan",
+"Boing! The tennis ball bounced up halfway."
+],
+"e_bouncy": [
+"evan",
+"Boing, boing, boing! The bouncy ball went super high!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Falling gives a ball energy. A springy ball gives the energy back. A squishy ball keeps it. Beep boop!"
+],
+"o_which": [
+"orion",
+"Scientist question! Which ball bounced the highest? Tap it!"
+],
+"o_yes": [
+"orion",
+"The springy bouncy ball! It squashed and sprang right back."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Springy things give energy back and bounce. Squishy things keep it and go splat."
+],
+"a_badge": [
+"aama",
+"You earned the Bounce Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super testing, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Play ball outside or in open spaces, and never throw balls at faces or windows."
+]
+},
+"ep138": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty eight. Light it up!"
+],
+"case": [
+"baba",
+"Today's experiment. Can we make this light bulb glow with a battery and two wires?"
+],
+"e_dark": [
+"evan",
+"The bulb is dark. It needs electricity!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Electricity needs a full circle to flow. That circle is called a circuit. Beep boop!"
+],
+"b_drag": [
+"baba",
+"Drag the battery, the two wires and the bulb into place to make a circle."
+],
+"e_glow": [
+"evan",
+"It glows! The electricity goes out of the battery, through the bulb, and back again!"
+],
+"b_switch": [
+"baba",
+"Now tap the switch."
+],
+"e_off": [
+"evan",
+"Click! The light went off. The switch opened the circle!"
+],
+"b_which": [
+"baba",
+"Scientist question! What does a light need to glow? Tap it!"
+],
+"b_yes": [
+"baba",
+"A full circle! When the circuit is closed, electricity flows and the bulb lights up."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Electricity flows only around a full circle. A switch opens and closes the circle."
+],
+"a_badge": [
+"aama",
+"You earned the Circuit Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super circuits, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Never touch wall outlets or plugs. Little batteries are only for grown-up science, and never go in your mouth."
+]
+},
+"ep139": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred thirty nine. The rubber band guitar!"
+],
+"case": [
+"himu",
+"Today's experiment. Let's make a guitar out of a shoebox and rubber bands!"
+],
+"h_drag": [
+"himu",
+"Drag the three rubber bands onto the shoebox."
+],
+"e_twang": [
+"evan",
+"Twang! When I pluck a band, it wiggles really fast and makes a sound!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Sound is a wiggle. Fast wiggles make high sounds. Slow wiggles make low sounds. Beep boop!"
+],
+"h_slide": [
+"himu",
+"Slide to stretch the band tighter, and listen!"
+],
+"e_high": [
+"evan",
+"The tighter it gets, the higher it sounds! Ting, ting, ting!"
+],
+"h_which": [
+"himu",
+"Scientist question! Does a tight band sound high or low? Tap it!"
+],
+"h_yes": [
+"himu",
+"High! A tight band wiggles faster, so the sound is higher."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Sound is made by wiggles. Tight or short strings wiggle fast and sound high."
+],
+"a_badge": [
+"aama",
+"You earned the Sound Maker Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super music, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Never snap rubber bands at people. Keep loud sounds away from ears."
+]
+},
+"ep140": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty. Float my boat!"
+],
+"case": [
+"guru",
+"Today's experiment. We have two pieces of the same foil. One is squished into a ball. One is folded into a boat."
+],
+"g_guess": [
+"guru",
+"Make your guess! Which one will float? Tap it!"
+],
+"g_drag": [
+"guru",
+"Let's test! Drag the foil ball and the foil boat into the water."
+],
+"e_sink": [
+"evan",
+"Plop! The ball sank. But the boat floats!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! A boat's wide shape pushes lots of water out of the way, and the water pushes back up. Beep boop!"
+],
+"g_coins": [
+"guru",
+"How strong is our boat? Drag the pennies into it, one by one."
+],
+"e_coins": [
+"evan",
+"It sinks a little lower with each penny, but it still floats!"
+],
+"g_which": [
+"guru",
+"Scientist question! What made the boat float? Tap it!"
+],
+"g_yes": [
+"guru",
+"Its shape! Same foil, but the wide boat shape floats, and the tight ball sinks."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Shape matters. A wide, hollow shape pushes away more water, and the water holds it up."
+],
+"a_badge": [
+"aama",
+"You earned the Boat Builder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super floating, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Only play with water when a grown-up is right there, even in a small tub."
+]
+},
+"ep141": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty one. Paper plane contest!"
+],
+"case": [
+"orion",
+"Today's experiment. Same paper, two shapes. A paper plane and a crumpled paper ball. Which flies farther?"
+],
+"o_guess": [
+"orion",
+"Make your guess! Which one will fly farther? Tap it!"
+],
+"o_drag": [
+"orion",
+"Let's test! Drag the plane and the paper ball to the launch spot."
+],
+"e_fly": [
+"evan",
+"The ball drops fast. The plane glides and glides!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! Air pushes up on wide, flat wings, like a hand under a kite. Beep boop!"
+],
+"o_para": [
+"orion",
+"One more test! Drag the parachute up to the top."
+],
+"e_para": [
+"evan",
+"It floats down so slowly. The air pushes up under it!"
+],
+"o_which": [
+"orion",
+"Scientist question! What helps the plane and the parachute stay up? Tap it!"
+],
+"o_yes": [
+"orion",
+"Air! Air pushes on wide shapes and slows their fall."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Air is real stuff, even though we can't see it. It pushes on wings and parachutes."
+],
+"a_badge": [
+"aama",
+"You earned the Flight Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super flying, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Never throw paper planes or anything pointy at faces."
+]
+},
+"ep142": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty two. Triangle power!"
+],
+"case": [
+"himu",
+"Today's experiment. We're building a bridge with craft sticks. Which shape is the strongest?"
+],
+"h_square": [
+"himu",
+"First, drag four sticks to make a square."
+],
+"h_push": [
+"himu",
+"Now push down on the square. Slide the push bar!"
+],
+"e_squish": [
+"evan",
+"Uh oh! The square squishes flat, like a squashed box."
+],
+"h_tri": [
+"himu",
+"Now drag three sticks to make a triangle."
+],
+"h_push2": [
+"himu",
+"Push down on the triangle!"
+],
+"e_strong": [
+"evan",
+"It doesn't squish at all! The triangle holds strong!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! A triangle's sides hold each other in place, so it can't change shape. Beep boop!"
+],
+"h_which": [
+"himu",
+"Scientist question! Which shape is the strongest? Tap it!"
+],
+"h_yes": [
+"himu",
+"The triangle! That's why bridges, towers and roofs are full of triangles."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Triangles keep their shape. Builders use them to make strong bridges and towers."
+],
+"a_badge": [
+"aama",
+"You earned the Triangle Power Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super engineering, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Only build bridges with toys. Never climb on bridges, railings or high walls."
+]
+},
+"ep143": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty three. How the internet works!"
+],
+"case": [
+"himu",
+"Today's experiment. I'm home in California, and Evan is in Texas. How does Evan's hello get all the way to me?"
+],
+"e_send": [
+"evan",
+"I typed, hi Himu! Now I press send."
+],
+"a_gadget": [
+"aama",
+"Builder's tip! The internet breaks every message into little pieces called packets. Each packet has a number. Beep boop!"
+],
+"e_split": [
+"evan",
+"Whoa! My message split into four little envelopes!"
+],
+"a_drag1": [
+"aama",
+"Drag each packet to the router. It sends them out through the wires."
+],
+"a_travel": [
+"aama",
+"Zoom! The packets race through cables under the streets, and even under the ocean, at almost the speed of light."
+],
+"h_order": [
+"himu",
+"They arrived! But they're all mixed up. Drag each packet into its numbered spot."
+],
+"h_read": [
+"himu",
+"Hi, Himu! I got your message! It took less than one second!"
+],
+"h_which": [
+"himu",
+"Scientist question! How does a message travel on the internet? Tap it!"
+],
+"h_yes": [
+"himu",
+"In numbered packets! They travel through wires, then join back together in order."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. The internet is lots of computers joined by wires and radio waves. Messages travel as numbered packets."
+],
+"a_badge": [
+"aama",
+"You earned the Internet Explorer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sending, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Only message people your grown-ups know. Never share your name, address, school or photos online."
+]
+},
+"ep144": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty four. What is AI?"
+],
+"case": [
+"evan",
+"Aama, you're a robot. How do you know so many things?"
+],
+"a_learn": [
+"aama",
+"Great question! I'm a kind of AI. That means a computer that learns from lots and lots of examples. Let's teach my little helper robot!"
+],
+"a_gadget": [
+"aama",
+"Builder's tip! AI learns by looking at examples, again and again, like you learning new words. Beep boop!"
+],
+"o_sort": [
+"orion",
+"Drag the kittens into the cat basket, and the puppies into the dog basket."
+],
+"a_learned": [
+"aama",
+"My helper looked at every example. Now it has learned! Let's test it with a new picture."
+],
+"a_wrong": [
+"aama",
+"Beep boop! Helper says this basket is a cat! Uh oh. It only learned about cats and dogs, so it made a silly guess."
+],
+"e_laugh": [
+"evan",
+"Ha ha! That's not a cat, that's a basket!"
+],
+"o_which": [
+"orion",
+"Scientist question! Is an AI always right? Tap it!"
+],
+"o_yes": [
+"orion",
+"No! AI can make mistakes. So we always check with a grown-up."
+],
+"a_truth": [
+"aama",
+"Remember, scientists. AI learns from examples, but it can still be wrong. People are the boss of the computer."
+],
+"a_badge": [
+"aama",
+"You earned the Robot Teacher Badge! Evan's Build Lab is complete! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Lab Club! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Lab safety rule! Never tell an AI, a game or an app your secrets, your address or your password. Ask a grown-up first."
+]
 }
 };
