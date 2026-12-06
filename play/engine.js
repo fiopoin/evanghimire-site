@@ -147,7 +147,7 @@
     await Promise.all(keys.map(async ([e,k]) => {
       const id = e + '/' + k; if(S.buffers[id]) return;
       try{
-        const r = await fetch('audio/' + id + '.mp3'); if(!r.ok){ T.once('audio-missing-' + ep); return; }
+        const r = await fetch('audio/' + id + '.mp3?v=2'); if(!r.ok){ T.once('audio-missing-' + ep); return; }
         const ab = await r.arrayBuffer();
         S.buffers[id] = await new Promise((res, rej) => a.decodeAudioData(ab, res, rej));
       }catch(e){ T.once('audio-failed-' + ep); }
