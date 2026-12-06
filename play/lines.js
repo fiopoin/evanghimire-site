@@ -9104,5 +9104,677 @@ window.LINES={
 "aama",
 "Lab safety rule! Never tell an AI, a game or an app your secrets, your address or your password. Ask a grown-up first."
 ]
+},
+"ep145": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty five. Season thirteen. Welcome to the Kitchen Lab! The fizzing volcano!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! When two things mix and make something new, that's called a chemical reaction. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Baking soda and vinegar make a brand new gas. The gas bubbles make the foam."
+],
+"a_badge": [
+"aama",
+"You earned the Fizz Chemist Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Vinegar stings eyes. Keep your face back, and wash your hands after."
+],
+"case": [
+"veena",
+"Today's experiment. We have baking soda and vinegar. What happens when they meet?"
+],
+"e_look": [
+"evan",
+"Ooh, a real science cup! I'm ready!"
+],
+"v_soda": [
+"veena",
+"Drag the spoon of baking soda into the cup."
+],
+"v_vinegar": [
+"veena",
+"Now drag the vinegar bottle over the cup."
+],
+"v_pour": [
+"veena",
+"Slide to pour in the vinegar. Pour lots!"
+],
+"e_fizz": [
+"evan",
+"Fizzzz! It's bubbling up and over, like a volcano!"
+],
+"v_which": [
+"veena",
+"Scientist question! What made all that foam? Tap it!"
+],
+"v_yes": [
+"veena",
+"Gas bubbles! Baking soda and vinegar make a gas called carbon dioxide."
+]
+},
+"ep146": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty six. The melting race!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Heat makes things melt. Solid things turn runny. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Heat melts solids into liquids. Cooling turns them back into solids."
+],
+"a_badge": [
+"aama",
+"You earned the Melt Master Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Melted things can be very hot on a stove. Only grown-ups melt things on the stove."
+],
+"case": [
+"myra",
+"Today's experiment. Ice, chocolate and butter, all sitting in the sunny window. What will the sun do?"
+],
+"m_drag": [
+"myra",
+"Drag the ice, the chocolate and the butter onto the tray by the window."
+],
+"e_sunny": [
+"evan",
+"It's so sunny and warm here!"
+],
+"m_heat": [
+"myra",
+"Slide the sun to make it hot, hot, hot!"
+],
+"e_melted": [
+"evan",
+"Drip, drip! They all melted into puddles!"
+],
+"m_cool": [
+"myra",
+"Now slide it all the way to the fridge to cool them down."
+],
+"e_back": [
+"evan",
+"Whoa! They turned hard again!"
+],
+"m_which": [
+"myra",
+"Scientist question! Can a melted thing turn solid again? Tap it!"
+],
+"m_yes": [
+"myra",
+"Yes! Cool it down and it turns solid again. That's why we keep chocolate in a cool place."
+]
+},
+"ep147": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty seven. Rainbow milk!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Milk has tiny bits of fat. Soap loves to grab fat. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Soap grabs the fat in milk and makes it move. The colors ride along."
+],
+"a_badge": [
+"aama",
+"You earned the Color Swirler Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Food coloring stains clothes and skin. Wear an old shirt and work on a tray."
+],
+"case": [
+"baba",
+"Today's experiment. A plate of milk and three colors. Can we make the colors dance?"
+],
+"b_drops": [
+"baba",
+"Drag the red, blue and yellow drops onto the milk."
+],
+"e_still": [
+"evan",
+"The drops are just sitting there. They're not dancing."
+],
+"b_swab": [
+"baba",
+"Now drag the soapy cotton swab into the milk."
+],
+"e_rainbow": [
+"evan",
+"Whoooa! The colors are swirling everywhere! It's a rainbow!"
+],
+"b_which": [
+"baba",
+"Scientist question! What made the colors move? Tap it!"
+],
+"b_yes": [
+"baba",
+"The soap! Soap pushes the milk around, and the colors swirl along."
+]
+},
+"ep148": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty eight. The balloon blower!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Yeast is a teeny tiny living thing. It loves warm water and sugar. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Yeast is alive. It eats sugar and breathes out gas. That gas makes bread puffy."
+],
+"a_badge": [
+"aama",
+"You earned the Yeast Tamer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Never put a balloon or balloon pieces in your mouth."
+],
+"case": [
+"guru",
+"Today's experiment. Can we blow up a balloon without blowing at all?"
+],
+"g_add": [
+"guru",
+"Drag the yeast and the sugar into the warm water bottle."
+],
+"e_food": [
+"evan",
+"Yum, a snack for the yeast!"
+],
+"g_balloon": [
+"guru",
+"Now drag the balloon onto the top of the bottle."
+],
+"g_wait": [
+"guru",
+"Yeast needs time. Slide to wait one whole hour!"
+],
+"e_big": [
+"evan",
+"The balloon is blowing up all by itself!"
+],
+"g_which": [
+"guru",
+"Scientist question! What blew up the balloon? Tap it!"
+],
+"g_yes": [
+"guru",
+"The tiny yeast! It ate the sugar and breathed out gas, and the gas filled the balloon."
+]
+},
+"ep149": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred forty nine. Popcorn party!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Each little kernel has a drop of water hiding inside. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Popcorn has water inside. Heat turns it into steam, and pop! It bursts open."
+],
+"a_badge": [
+"aama",
+"You earned the Popcorn Popper Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! The stove is for grown-ups only. Hot pots and popping corn can burn."
+],
+"case": [
+"veena",
+"Today's experiment. These hard little seeds are popcorn kernels. How do they turn fluffy?"
+],
+"v_drag": [
+"veena",
+"Drag the bowl of kernels into the pot."
+],
+"v_grownup": [
+"veena",
+"In real life, only a grown-up turns on the stove. In the game, you can help!"
+],
+"v_heat": [
+"veena",
+"Slide to turn up the heat, and listen!"
+],
+"e_pop": [
+"evan",
+"Pop! Pop! Pop pop pop! Popcorn party!"
+],
+"v_which": [
+"veena",
+"Scientist question! What made the kernels pop? Tap it!"
+],
+"v_yes": [
+"veena",
+"Steam inside! The water turned to steam, pushed hard, and burst the shell open."
+]
+},
+"ep150": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty. Oil and water!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Water likes water. It pushes oil away. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Oil and water don't mix. Oil is lighter, so it always floats on top."
+],
+"a_badge": [
+"aama",
+"You earned the Layer Master Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Never shake a jar with a loose lid, and wipe up oil spills right away so no one slips."
+],
+"case": [
+"myra",
+"Today's experiment. Water and cooking oil in one jar. Will they mix?"
+],
+"m_water": [
+"myra",
+"Drag the glass of water to pour it into the jar."
+],
+"m_oil": [
+"myra",
+"Now drag the oil bottle and pour it in."
+],
+"e_layers": [
+"evan",
+"Look! The oil is sitting on top of the water, like a yellow blanket."
+],
+"m_shake": [
+"myra",
+"Slide to shake the jar really hard!"
+],
+"e_mixed": [
+"evan",
+"Now it's all mixed up and bubbly!"
+],
+"e_apart": [
+"evan",
+"Wait! The oil is floating back up to the top!"
+],
+"m_which": [
+"myra",
+"Scientist question! Where does the oil end up? Tap it!"
+],
+"m_yes": [
+"myra",
+"On top! Oil is lighter than water, so it always floats up."
+]
+},
+"ep151": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty one. Cabbage color magic!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Red cabbage juice changes color, like a secret code. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Cabbage juice is a color detective. Sour things turn it pink. Baking soda turns it green."
+],
+"a_badge": [
+"aama",
+"You earned the Color Detective Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Never taste or mix cleaning products. Kitchen science uses only food, with a grown-up."
+],
+"case": [
+"baba",
+"Today's experiment. Purple juice from a red cabbage. Let's see what it can tell us."
+],
+"e_purple": [
+"evan",
+"Three glasses of purple juice! Purple is my favorite!"
+],
+"b_lemon": [
+"baba",
+"Drag the lemon to squeeze it into the first glass."
+],
+"e_pink": [
+"evan",
+"It turned pink! Hot pink!"
+],
+"b_soda": [
+"baba",
+"Now drag the baking soda into the last glass."
+],
+"e_green": [
+"evan",
+"Green! The purple turned green!"
+],
+"b_which": [
+"baba",
+"Scientist question! What color did the sour lemon make? Tap it!"
+],
+"b_yes": [
+"baba",
+"Pink! Sour things like lemon are called acids, and they turn cabbage juice pink."
+]
+},
+"ep152": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty two. Spin the egg!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Solid things spin smoothly. Sloshy things wobble. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. A boiled egg is solid inside, so it spins smooth. A raw egg sloshes and wobbles."
+],
+"a_badge": [
+"aama",
+"You earned the Egg Spinner Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Raw eggs can carry germs. Wash your hands with soap after touching them."
+],
+"case": [
+"guru",
+"Uh oh. I mixed up my eggs! One is boiled, one is raw. How can we tell without cracking them?"
+],
+"g_drag": [
+"guru",
+"Drag egg A and egg B onto the plates."
+],
+"g_spin": [
+"guru",
+"Slide to spin them both!"
+],
+"e_wobble": [
+"evan",
+"Egg A spins round and round. Egg B wobbles like a jelly!"
+],
+"g_which": [
+"guru",
+"Scientist question! Which egg is the boiled one? Tap it!"
+],
+"g_yes": [
+"guru",
+"Egg A! Look, it's hard inside. The raw egg's runny middle sloshed and made it wobble."
+]
+},
+"ep153": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty three. Shake up butter!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Cream is full of tiny drops of fat. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Shaking cream bumps the tiny fat bits together until they stick. That's butter!"
+],
+"a_badge": [
+"aama",
+"You earned the Butter Maker Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Put the lid on tight before you shake, and hold the jar with two hands."
+],
+"case": [
+"veena",
+"Today's experiment. Can we make butter with just cream and a jar?"
+],
+"v_pour": [
+"veena",
+"Drag the cream carton to pour it into the jar."
+],
+"v_shake": [
+"veena",
+"Slide to shake, shake, shake!"
+],
+"e_whip": [
+"evan",
+"It turned into fluffy whipped cream!"
+],
+"v_more": [
+"veena",
+"Keep going! Shake some more!"
+],
+"e_butter": [
+"evan",
+"Whoa, a lump of yellow butter! We made butter!"
+],
+"v_which": [
+"veena",
+"Scientist question! What turned the cream into butter? Tap it!"
+],
+"v_yes": [
+"veena",
+"Shaking! All that shaking made the fat stick together."
+]
+},
+"ep154": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty four. Ice cream in a bag!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Salt makes ice melt, and melting ice gets super cold. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Salt makes ice extra cold. Extra cold ice freezes cream into ice cream."
+],
+"a_badge": [
+"aama",
+"You earned the Ice Cream Chemist Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Salty ice gets very cold. Wrap the bag in a towel or wear mittens while you shake."
+],
+"case": [
+"myra",
+"Today's experiment. Can we make ice cream with no freezer?"
+],
+"m_fill": [
+"myra",
+"Drag the ice, the salt and the sweet cream into the big bag."
+],
+"m_shake": [
+"myra",
+"Slide to shake the bag. Keep shaking!"
+],
+"e_icecream": [
+"evan",
+"Brrr! It turned into real ice cream! Can I have some?"
+],
+"m_which": [
+"myra",
+"Scientist question! What made the ice cold enough? Tap it!"
+],
+"m_yes": [
+"myra",
+"The salt! Salt makes ice melt, and that makes it super cold."
+]
+},
+"ep155": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty five. Pepper runs away!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Water has a stretchy skin on top. Soap breaks it. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Soap breaks the skin on top of water. Soap and water wash germs away."
+],
+"a_badge": [
+"aama",
+"You earned the Clean Hands Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Wash your hands with soap and water for twenty seconds, as long as singing Happy Birthday twice."
+],
+"case": [
+"baba",
+"Today's experiment. Why do we wash our hands with soap? Let's find out with pepper."
+],
+"b_pepper": [
+"baba",
+"Drag the pepper shaker over the bowl of water."
+],
+"e_germs": [
+"evan",
+"Let's pretend the pepper is germs. Yuck!"
+],
+"b_soap": [
+"baba",
+"Now drag the soapy swab into the middle."
+],
+"e_run": [
+"evan",
+"Zoom! The pepper germs ran away from the soap!"
+],
+"b_which": [
+"baba",
+"Scientist question! What's the best way to wash your hands? Tap it!"
+],
+"b_yes": [
+"baba",
+"Soap and water! Scrub, scrub, scrub, then rinse the germs away."
+]
+},
+"ep156": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty six. Fizzy lemonade!"
+],
+"a_gadget": [
+"aama",
+"Chef's tip! Sour lemon and sweet sugar make a yummy team. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Lemon is sour because it's an acid. A pinch of baking soda makes it fizz."
+],
+"a_badge": [
+"aama",
+"You earned the Head Chef Badge! The Kitchen Lab is complete! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super cooking, Lab Club! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Kitchen safety rule! Only taste kitchen science when a grown-up says it's food. Never taste mystery mixtures."
+],
+"case": [
+"guru",
+"Today's experiment. Let's make a fizzy drink for the whole Lab Club!"
+],
+"g_mix": [
+"guru",
+"Drag the lemon, the sugar and the water into the glass."
+],
+"e_taste": [
+"evan",
+"Sour and sweet! Lemonade!"
+],
+"g_soda": [
+"guru",
+"Now one tiny pinch of baking soda. Drag it in!"
+],
+"e_fizzy": [
+"evan",
+"Fizzy lemonade! It tickles my nose!"
+],
+"g_which": [
+"guru",
+"Scientist question! What does lemon taste like? Tap it!"
+],
+"g_yes": [
+"guru",
+"Sour! Sour things are acids, just like the vinegar in our fizzing volcano."
+]
 }
 };
