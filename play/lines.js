@@ -9776,5 +9776,649 @@ window.LINES={
 "guru",
 "Sour! Sour things are acids, just like the vinegar in our fizzing volcano."
 ]
+},
+"ep157": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty seven. Season fourteen. Welcome to Inside Me! Thump thump heart!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Your heart is a muscle about as big as your fist. It never takes a day off! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Your heart is a pump. It beats faster when you play, and slower when you rest."
+],
+"a_badge": [
+"aama",
+"You earned the Heart Helper Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Play hard, then rest and drink water. If your chest ever hurts, tell a grown-up right away."
+],
+"case": [
+"orion",
+"Today I'm the doctor! Evan, can I listen to your heart?"
+],
+"o_listen": [
+"orion",
+"Drag the stethoscope onto Evan's chest."
+],
+"e_thump": [
+"evan",
+"Thump thump, thump thump! That's my heart!"
+],
+"o_jump": [
+"orion",
+"Now let's jump! Slide all the way to jump, jump, jump!"
+],
+"e_fast": [
+"evan",
+"Phew! Now it's going thump thump thump thump, super fast!"
+],
+"o_rest": [
+"orion",
+"Time to rest. Slide it back to rest."
+],
+"e_slow": [
+"evan",
+"Ahh. Now it's slow again."
+],
+"o_which": [
+"orion",
+"Scientist question! When does your heart beat the fastest? Tap it!"
+],
+"o_yes": [
+"orion",
+"Jumping! When you play hard, your heart pumps faster to help your muscles."
+]
+},
+"ep158": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty eight. Big breath!"
+],
+"a_gadget": [
+"aama",
+"Body fact! You have two lungs. They're soft and squishy, like sponges full of air. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Your lungs fill up with air when you breathe in, and squeeze out when you breathe out."
+],
+"a_badge": [
+"aama",
+"You earned the Breath Boss Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Never put anything in your nose or mouth that isn't food."
+],
+"case": [
+"himu",
+"Today's experiment. Where does the air go when we breathe in?"
+],
+"e_where": [
+"evan",
+"Into my tummy? Into my toes?"
+],
+"h_in": [
+"himu",
+"Let's find out! Slide to take a big, deep breath in."
+],
+"e_full": [
+"evan",
+"Ooh, the lungs got big and full of air, like balloons!"
+],
+"h_feather": [
+"himu",
+"Drag the feather in front of Evan's mouth."
+],
+"h_out": [
+"himu",
+"Now slide back to breathe out. Whoosh!"
+],
+"e_float": [
+"evan",
+"My breath blew the feather! Wheee!"
+],
+"h_which": [
+"himu",
+"Scientist question! What do our lungs breathe in? Tap it!"
+],
+"h_yes": [
+"himu",
+"Air! Our lungs fill with air, and our body uses it to keep going."
+]
+},
+"ep159": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred fifty nine. Build a skeleton!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Grown-ups have two hundred and six bones! Babies have even more, and some join together as they grow. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Bones hold you up and keep you safe. Your skull guards your brain, and your ribs guard your heart."
+],
+"a_badge": [
+"aama",
+"You earned the Bone Builder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Wear a helmet when you ride a bike or scooter. It protects your skull."
+],
+"case": [
+"guru",
+"Today's experiment. Inside you there's a skeleton made of bones. Let's build one!"
+],
+"e_bones": [
+"evan",
+"I have bones inside me? Cool!"
+],
+"g_drag": [
+"guru",
+"Drag each bone to its spot. Skull on top, ribs in the middle, arms and legs too."
+],
+"e_done": [
+"evan",
+"We built a whole skeleton! Hello, Mister Bones!"
+],
+"g_which": [
+"guru",
+"Scientist question! Which bones make a cage to keep your heart safe? Tap it!"
+],
+"g_yes": [
+"guru",
+"The ribs! They wrap around your heart and lungs like a strong cage."
+]
+},
+"ep160": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty. Muscle power!"
+],
+"a_gadget": [
+"aama",
+"Body fact! You have more than six hundred muscles! They help you walk, smile and even blink. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Muscles pull on your bones to move you. Play and exercise make muscles stronger."
+],
+"a_badge": [
+"aama",
+"You earned the Muscle Mover Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Lift only what is easy for you, and ask a grown-up before using real weights."
+],
+"case": [
+"baba",
+"Today's experiment. How does your arm lift things up?"
+],
+"b_hand": [
+"baba",
+"Drag the dumbbell into the hand."
+],
+"e_heavy": [
+"evan",
+"Heave ho! It's heavy!"
+],
+"b_lift": [
+"baba",
+"Slide to bend the elbow and lift it up!"
+],
+"e_bulge": [
+"evan",
+"Look! The muscle on top got big and bumpy! It pulled my arm up!"
+],
+"b_which": [
+"baba",
+"Scientist question! What pulls your bones so you can move? Tap it!"
+],
+"b_yes": [
+"baba",
+"Muscles! Muscles pull, and your bones move."
+]
+},
+"ep161": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty one. Five senses!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Your nose can tell apart thousands and thousands of smells! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. You have five senses. You see, hear, smell, taste and touch the world."
+],
+"a_badge": [
+"aama",
+"You earned the Super Senses Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Only taste food a grown-up gives you, and never touch anything hot or sharp."
+],
+"case": [
+"myra",
+"Today's experiment. Our body has five ways to learn about the world. Let's match them!"
+],
+"m_drag": [
+"myra",
+"Drag each thing to the sense you use with it. Look, listen, sniff, taste and touch!"
+],
+"e_all": [
+"evan",
+"I see with my eyes, hear with my ears, smell the flower, taste the apple, and hug my teddy!"
+],
+"m_which": [
+"myra",
+"Scientist question! Which sense do you use to hear a bell? Tap it!"
+],
+"m_yes": [
+"myra",
+"Hearing! Your ears catch the sound. Ding ding!"
+]
+},
+"ep162": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty two. Rainbow plate!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Different foods do different jobs. Veggies help you stay well, grains give you energy, and protein builds muscles. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. A plate with lots of colors gives your body what it needs to grow and play."
+],
+"a_badge": [
+"aama",
+"You earned the Rainbow Eater Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Wash fruit and veggies before eating, and sit down to eat."
+],
+"case": [
+"veena",
+"Today's experiment. Let's make a lunch plate that helps us grow!"
+],
+"v_drag": [
+"veena",
+"Drag the broccoli and carrot to the veggies, the rice to the grains, and the chicken to the protein."
+],
+"e_rainbow": [
+"evan",
+"Green, orange, white and brown! My plate is a rainbow! And the lollipop is a sometimes treat."
+],
+"v_which": [
+"veena",
+"Scientist question! Which plate helps you grow best? Tap it!"
+],
+"v_yes": [
+"veena",
+"Many colors! Lots of different foods help your body grow strong."
+]
+},
+"ep163": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty three. The food trip!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Your intestines are so long that if you stretched them out, they'd be longer than a car! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Food goes from your mouth, down a tube, into your stomach, then through your intestines."
+],
+"a_badge": [
+"aama",
+"You earned the Food Explorer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Chew slowly and sit down while you eat. Small bites are safer bites."
+],
+"case": [
+"guru",
+"Today's experiment. Where does a sandwich go after you eat it?"
+],
+"g_bite": [
+"guru",
+"Drag the sandwich to the mouth. Take a bite!"
+],
+"e_chomp": [
+"evan",
+"Chomp, chomp! I chewed it into tiny pieces."
+],
+"g_slide": [
+"guru",
+"Now slide to follow the bite on its trip!"
+],
+"e_trip": [
+"evan",
+"Down the food tube, splash into the stomach, then round and round the twisty intestines!"
+],
+"g_which": [
+"guru",
+"Scientist question! After you swallow, where does food go to get mushed up? Tap it!"
+],
+"g_yes": [
+"guru",
+"The stomach! It squeezes and mixes food with special juices."
+]
+},
+"ep164": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty four. Sparkly teeth!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Kids have twenty baby teeth. Grown-up teeth start pushing them out at about six years old! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Brush two times a day for two minutes to sweep away the sugar bugs."
+],
+"a_badge": [
+"aama",
+"You earned the Sparkle Smile Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Brush two times a day for two minutes, and use just a tiny bit of toothpaste."
+],
+"case": [
+"orion",
+"Today's experiment. Uh oh, there are sugar bugs on these teeth!"
+],
+"e_bugs": [
+"evan",
+"Eww! Little green sugar bugs!"
+],
+"o_paste": [
+"orion",
+"Drag the toothpaste onto the toothbrush. Just a tiny bit."
+],
+"o_brush": [
+"orion",
+"Now drag the brush onto the teeth."
+],
+"o_scrub": [
+"orion",
+"Slide to brush, brush, brush, for two whole minutes!"
+],
+"e_shiny": [
+"evan",
+"Bye bye, sugar bugs! My teeth are sparkly clean!"
+],
+"o_which": [
+"orion",
+"Scientist question! How long should you brush? Tap it!"
+],
+"o_yes": [
+"orion",
+"Two minutes! Every morning and every night."
+]
+},
+"ep165": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty five. Germ busters!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Germs are so tiny you can't see them, but soap can bust them! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Soap and water scrub germs off your hands. Wash for twenty seconds, then rinse."
+],
+"a_badge": [
+"aama",
+"You earned the Germ Buster Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Sneeze or cough into your elbow or a tissue, then wash your hands."
+],
+"case": [
+"himu",
+"Today's experiment. Let's pretend we have magic glasses that can see germs!"
+],
+"e_see": [
+"evan",
+"Whoa! My hands are covered in teeny germs!"
+],
+"h_soap": [
+"himu",
+"Drag the soap onto the hands."
+],
+"h_scrub": [
+"himu",
+"Slide to scrub for twenty seconds. Sing Happy Birthday two times!"
+],
+"h_rinse": [
+"himu",
+"Now drag the water to rinse the bubbles away."
+],
+"e_clean": [
+"evan",
+"Squeaky clean! All the germs are gone!"
+],
+"h_which": [
+"himu",
+"Scientist question! Where should you sneeze? Tap it!"
+],
+"h_yes": [
+"himu",
+"Into your elbow! Then the germs don't fly onto your friends."
+]
+},
+"ep166": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty six. Sleep recharge!"
+],
+"a_gadget": [
+"aama",
+"Body fact! While you sleep, your body grows, fixes itself, and your brain saves what you learned today! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Sleep recharges your body and helps it grow. Kids need lots of sleep every night."
+],
+"a_badge": [
+"aama",
+"You earned the Super Sleeper Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Screens off before bed. A dark, quiet room helps your body sleep."
+],
+"case": [
+"baba",
+"Today's experiment. Evan played all day. Look at his energy meter!"
+],
+"e_tired": [
+"evan",
+"Yawn. My energy is almost empty."
+],
+"b_bed": [
+"baba",
+"Drag the pillow and the teddy bear onto the bed."
+],
+"b_night": [
+"baba",
+"Now slide through the whole night, all the way to morning!"
+],
+"e_full": [
+"evan",
+"Good morning! My energy is full again!"
+],
+"b_which": [
+"baba",
+"Scientist question! What recharges your body? Tap it!"
+],
+"b_yes": [
+"baba",
+"Sleeping! A good night's sleep fills you right back up."
+]
+},
+"ep167": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty seven. Growing up!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Babies grow super fast. Kids keep growing a little bit every single year! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Food, sleep and play help you grow. Everybody grows at their own speed."
+],
+"a_badge": [
+"aama",
+"You earned the Growing Strong Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Everybody grows at their own speed. Every size is a great size."
+],
+"case": [
+"myra",
+"Today's experiment. Look, Evan! Your baby shoe and your shoe now!"
+],
+"m_shoes": [
+"myra",
+"Drag the baby shoe to then, and the big shoe to now."
+],
+"e_tiny": [
+"evan",
+"My baby shoe is so tiny! My feet grew so much!"
+],
+"m_grow": [
+"myra",
+"Slide to watch a baby grow into a big kid!"
+],
+"e_tall": [
+"evan",
+"Baby, toddler, kid, big kid! Taller and taller!"
+],
+"m_which": [
+"myra",
+"Scientist question! What helps you grow? Tap it!"
+],
+"m_yes": [
+"myra",
+"Food, sleep and play! They all help you grow strong."
+]
+},
+"ep168": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty eight. Healthy hero day!"
+],
+"a_gadget": [
+"aama",
+"Body fact! Little habits every day add up to a strong, happy body! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Eat a rainbow, play every day, wash your hands, brush your teeth and get good sleep."
+],
+"a_badge": [
+"aama",
+"You earned the Body Boss Badge! Inside Me is complete! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Lab Club! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Body safety rule! Your body is yours. Tell a grown-up you trust if something hurts or feels wrong."
+],
+"case": [
+"veena",
+"Today's experiment. Let's plan a whole healthy hero day!"
+],
+"v_drag": [
+"veena",
+"Drag each thing to its spot. Eat, play, wash, brush and sleep."
+],
+"e_hero": [
+"evan",
+"I'm a healthy hero! Star power!"
+],
+"v_which": [
+"veena",
+"Scientist question! Which habits keep your body healthy? Tap it!"
+],
+"v_yes": [
+"veena",
+"All of them! Every little habit helps your whole body."
+]
 }
 };
