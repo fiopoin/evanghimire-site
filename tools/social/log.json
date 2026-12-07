@@ -60,5 +60,16 @@
   "fb": true,
   "li": true,
   "ig_story": true
+ },
+ {
+  "date": "2026-12-07",
+  "q": "What is ice cream's favorite day of the week?",
+  "a": "Sundae!",
+  "ep": "Ice Cream in a Bag",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
