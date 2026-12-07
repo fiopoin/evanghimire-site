@@ -6,6 +6,7 @@ Checks per episode:
   * start card shows, Play works, controls hidden on cards and shown during play
   * control buttons sit fully on screen, never on top of the picture, never on each other
   * pause shows the Paused card, Keep going resumes
+  * drag and slider steps are done with a real mouse drag from the piece to its spot
   * every tap target: ring inside the picture, not under the speech bubble or a control,
     and a real click at its center lands on the game (not on a button or the bubble)
   * the episode reaches the end card; Next episode is fully visible and opens the next episode
@@ -17,7 +18,7 @@ from playwright.async_api import async_playwright
 VPS = {'phone': (390, 844), 'full': (1920, 1080), 'small': (820, 560)}
 import os
 URL = os.environ.get('UICHECK_URL', 'http://localhost:8766/index.html')
-LAST = 132
+LAST = 168  # last episode in the game; raise this when a new season is added
 
 GEOM = """() => {
   const R = e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; };
@@ -41,6 +42,11 @@ STATE = """() => {
       return { id: t.id, ok: t.ok, rect: [a[0], a[1], b[0], b[1]], c, top: top ? (top.id || top.getAttribute('class') || top.tagName) : null,
         inSvg: !!(top && svg.contains(top)) };
     });
+  }
+  if(window.__drag && window.__drag.length){
+    out.drag = window.__drag.map(d => { const f = pt(d.from[0], d.from[1]); const t = d.to ? pt(d.to[0], d.to[1]) : null;
+      const top = document.elementFromPoint(f[0], f[1]);
+      return { id: d.id, ok: d.ok, f, t, top: top ? (top.id || top.getAttribute('class') || top.tagName) : null, inSvg: !!(top && svg.contains(top)) }; });
   }
   return out;
 }"""
@@ -126,6 +132,23 @@ async def full_run(ctx, n):
                 if sig == last_sig:
                     await pg.wait_for_timeout(700)
                 last_sig = sig
+            elif s.get('drag'):
+                d = next((d for d in s['drag'] if d['ok'] and d['t']), None)
+                if d:
+                    if not d['inSvg']: issues.append(f"drag of {d['id']} starts on {d['top']}, not the game")
+                    if not inside([d['f'][0], d['f'][1], d['f'][0], d['f'][1]], g['stage'], 3) or not inside([d['t'][0], d['t'][1], d['t'][0], d['t'][1]], g['stage'], 3):
+                        issues.append(f"drag of {d['id']} goes outside the picture")
+                    sig = json.dumps(s['drag'])
+                    await pg.mouse.move(*d['f']); await pg.mouse.down()
+                    for k in range(1, 13):
+                        await pg.mouse.move(d['f'][0] + (d['t'][0] - d['f'][0]) * k / 12, d['f'][1] + (d['t'][1] - d['f'][1]) * k / 12)
+                        await pg.wait_for_timeout(30)
+                    await pg.mouse.up(); clicks += 1
+                    await pg.wait_for_timeout(600)
+                    if sig == last_sig: await pg.wait_for_timeout(700)
+                    last_sig = sig
+                else:
+                    await pg.wait_for_timeout(250)
             else:
                 await pg.wait_for_timeout(250)
         else:
