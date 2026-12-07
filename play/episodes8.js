@@ -313,7 +313,7 @@
 
   /* ================= 92 ================= */
   const classroom = () => indoor(
-    `<rect x="100" y="120" width="260" height="150" rx="8" fill="#2F5A3E" stroke="#8A5A33" stroke-width="8"/>${txt(230, 210, 'DROP COVER HOLD', 20, '#FFFFFF', 700)}` +
+    `<rect x="100" y="290" width="260" height="130" rx="8" fill="#2F5A3E" stroke="#8A5A33" stroke-width="8"/>${txt(230, 362, 'DROP COVER HOLD', 20, '#FFFFFF', 700)}` +
     `<g id="window"><rect x="600" y="250" width="160" height="150" rx="6" fill="#BFE0F5" stroke="#FFFFFF" stroke-width="10"/><path d="M680 250 V400 M600 325 H760" stroke="#FFFFFF" stroke-width="6"/></g>` +
     `<g id="table"><rect x="400" y="520" width="240" height="26" rx="6" fill="#C98E5B"/><rect x="410" y="546" width="16" height="110" fill="#8A5A33"/>${hit(400, 506, 240, 50)}</g>` +
     `<g id="leg"><rect x="614" y="546" width="16" height="110" fill="#8A5A33"/>${hit(600, 556, 44, 100)}</g>` +

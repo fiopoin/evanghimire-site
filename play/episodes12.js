@@ -55,21 +55,21 @@
     tip:'Keep fingers, hair and strings away from spinning gears and fans.',
     grown:'Gears pass turning motion from one shaft to another. When a big gear drives a small one, the small one spins faster (here about twice as fast) but with less turning force. Bikes, clocks, mixers and car gearboxes all use this trade between speed and strength. Look for gears in an old clock or a hand drill together.',
     scene: () => lab(
-      `<rect x="626" y="300" width="18" height="300" rx="6" fill="#7E8C9E"/>` +
-      `<g id="fanG">${pic('fan', 635, 280, 170)}</g>` +
+      `<rect x="626" y="370" width="18" height="230" rx="6" fill="#7E8C9E"/>` +
+      `<g id="fanG">${pic('fan', 635, 375, 124)}</g>` +
       img('motor', 'motor', 470, 528, 118) +
       `<circle cx="${G.red[0]}" cy="${G.red[1]}" r="9" fill="#5D6B80"/><circle cx="${G.blue[0]}" cy="${G.blue[1]}" r="9" fill="#5D6B80"/>` +
-      `<g id="gRed"><g id="gRedS">${pic('gearRed', 770, 330, G.red[2])}</g></g>` +
-      `<g id="gBlue"><g id="gBlueS">${pic('gearBlue', 790, 520, G.blue[2])}</g></g>`),
+      `<g id="gRed"><g id="gRedS">${pic('gearRed', 775, 400, 200)}</g></g>` +
+      `<g id="gBlue"><g id="gBlueS">${pic('gearBlue', 810, 548, G.blue[2])}</g></g>`),
     async run(E){
       crew(E, 'baba');
       await opener(E, 133, 'Gear Up');
       await E.say('e_how');
       await tip(E);
       await E.drag([{ id:'gRed', to:{ x:G.red[0], y:G.red[1] } }], 'b_drag1');
-      E.sfx.click(); spin(E, 'gRedS', 770, 330, 70);
+      E.sfx.click(); spin(E, 'gRedS', 775, 400, 70);
       await E.drag([{ id:'gBlue', to:{ x:G.blue[0], y:G.blue[1] } }], 'b_drag2');
-      spin(E, 'gBlueS', 790, 520, -128); spin(E, 'fanG', 635, 280, -380); E.sfx.whoosh();
+      spin(E, 'gBlueS', 810, 548, -128); spin(E, 'fanG', 635, 375, -380); E.sfx.whoosh();
       await E.say('e_spin');
       const ids = ['pRed', 'pBlue'];
       E.$('front').innerHTML = tray('gearPick', 380, 800, 300, 160, two(ids, [card2('gearRed', 80, 'big red'), card2('gearBlue', 56, 'small blue')]));
@@ -451,9 +451,9 @@
     `<rect x="636" y="430" width="128" height="54" rx="12" fill="#3D8FD1" opacity=".55"/>${txt(700, 476, 'ocean', 16, '#FFFFFF', 700)}` +
     `<path d="M492 350 H560" stroke="#24324A" stroke-width="7" stroke-linecap="round"/>` +
     `<path id="cable" d="M662 352 C664 470, 736 490, 740 430 S728 360, 716 348" stroke="#24324A" stroke-width="8" fill="none" stroke-dasharray="2 14" stroke-linecap="round"/>` +
-    pic('tablet', 432, 330, 112) + txt(432, 430, 'Evan, Texas', 18, '#24324A', 700) +
+    pic('tablet', 432, 362, 112) + txt(432, 452, 'Evan, Texas', 18, '#24324A', 700) +
     `<g id="routerG">${pic('router', 610, 345, 104)}</g>` + txt(610, 405, 'router', 16, '#24324A', 700) +
-    `<g id="laptopG">${pic('laptop', 800, 325, 160)}<g id="screenMsg" style="opacity:0"><rect x="740" y="272" width="120" height="54" rx="6" fill="#FFFFFF"/>${txt(800, 306, 'Hi Himu!', 21, '#2F6FD6', 700)}</g></g>` + txt(800, 410, 'Himu, California', 17, '#24324A', 700) +
+    `<g id="laptopG">${pic('laptop', 800, 357, 160)}<g id="screenMsg" style="opacity:0"><rect x="740" y="304" width="120" height="54" rx="6" fill="#FFFFFF"/>${txt(800, 338, 'Hi Himu!', 21, '#2F6FD6', 700)}</g></g>` + txt(800, 440, 'Himu, California', 17, '#24324A', 700) +
     SLOT.map((x, i) => `<rect x="${x - 30}" y="${SY - 28}" width="60" height="56" rx="8" fill="#FFFFFF" stroke="#9AA5B4" stroke-width="3" stroke-dasharray="6 5"/>${txt(x, SY + 9, String(i + 1), 22, '#9AA5B4', 700)}`).join('') +
     `<g id="pk" style="display:none">${[0,1,2,3].map(i => envP('e' + i, i, 405 + i * 34, 490 + (i % 2) * 18)).join('')}</g>` +
     `<g id="arr" style="display:none">${[2, 0, 3, 1].map((i, k) => envP('a' + i, i, 410 + k * 56, 575 + (k % 2) * 10)).join('')}</g>`;
@@ -493,12 +493,12 @@
   const aiScene = () => lab(
     `<g>${pic('basketRound', 470, 545, 170)}<rect x="420" y="590" width="100" height="32" rx="10" fill="#FFFFFF"/>${txt(470, 614, '🐱 cats', 18, '#24324A', 700)}</g>` +
     `<g>${pic('basketRound', 645, 545, 170)}<rect x="595" y="590" width="100" height="32" rx="10" fill="#FFFFFF"/>${txt(645, 614, '🐶 dogs', 18, '#24324A', 700)}</g>` +
-    img('k1', 'kitOrange', 430, 330, 78) + img('d1', 'pupGold', 530, 330, 80) + img('k2', 'kitGrey', 630, 330, 82) + img('d2', 'pupSpot', 730, 330, 80) +
+    img('k1', 'kitOrange', 430, 358, 78) + img('d1', 'pupGold', 530, 358, 80) + img('k2', 'kitGrey', 630, 358, 82) + img('d2', 'pupSpot', 730, 358, 80) +
     `<g id="test" style="display:none"><rect x="610" y="250" width="240" height="200" rx="16" fill="#24324A"/><rect x="622" y="262" width="216" height="150" rx="8" fill="#FFFFFF"/>${pic('basketSquare', 730, 337, 140)}` +
     `<rect x="640" y="418" width="180" height="26" rx="8" fill="#FFD43B"/>${txt(730, 438, 'AI says: CAT!', 18, '#24324A', 700)}</g>`);
   EPISODES.push({ n:144, season:12, title:'What Is AI?', icon:'🤖', setting:"Evan's Build Lab",
     tip:'Never tell an AI, a game or an app your secrets, your address or your password. Ask a grown-up first.',
-    grown:'AI (artificial intelligence) systems learn patterns from huge numbers of examples instead of being told every rule. That makes them useful, but they can confidently get things wrong, especially with things unlike what they learned from. Good habits: AI is a tool, people check its answers, and private details stay out of chatbots.',
+    grown:'AI (artificial intelligence) systems learn patterns from huge numbers of examples instead of being told every rule. They are useful, but can confidently get things wrong. Good habits: AI is a tool, people check its answers, and private details stay out of chatbots.',
     scene: aiScene,
     async run(E){
       crew(E, 'orion');

@@ -297,7 +297,7 @@
   EPISODES.push({ n:6, title:'The Sleepy Toy', icon:'🔋', setting:"Arjun's playroom",
     tip:'Old batteries go to a grown-up, never in your mouth.',
     scene: () => H.wall('#FFF1D9', '#FBE3BE', 'w6') +
-      `<g>${'ABCDEFG'.split('').map((l,i)=>`<rect x="${70+i*110}" y="120" width="70" height="70" rx="12" fill="${['#FF8A80','#FFD180','#A7FFEB','#80D8FF','#B388FF','#CCFF90','#FF80AB'][i]}"/><text x="${105+i*110}" y="170" font-size="44" font-weight="700" text-anchor="middle" fill="#fff" font-family="Fredoka,sans-serif">${l}</text>`).join('')}</g>` +
+      ''+
       `<rect x="80" y="400" width="300" height="16" fill="#C9935C"/><rect x="80" y="540" width="300" height="16" fill="#C9935C"/><rect x="110" y="350" width="50" height="50" rx="8" fill="#5C9CE6"/><circle cx="215" cy="378" r="24" fill="#FF8A3D"/><rect x="260" y="356" width="80" height="44" rx="6" fill="#A5D66F"/><rect x="120" y="480" width="40" height="60" rx="6" fill="#E57373"/><path d="M200 540 l40 -60 l40 60z" fill="#FFD54F"/>` +
       H.window(560, 230, 220, 180) + H.floor('wood') + H.base('#F2D7AE') +
       H.rug(460, 900, 300, 60, '#8FC9E8') +
@@ -451,12 +451,12 @@
       `<g id="hood"><path d="M310 700 Q320 650 380 640 H470 L440 700 Z" fill="#285FB8"/></g>` +
       `<circle cx="420" cy="830" r="62" fill="#263238"/><circle cx="420" cy="830" r="24" fill="#B0BEC5"/><circle cx="780" cy="830" r="62" fill="#263238"/><circle cx="780" cy="830" r="24" fill="#B0BEC5"/>` +
       `<rect x="300" y="740" width="30" height="20" rx="6" fill="#FFE082"/></g>` +
-      `<g id="bay" style="display:none"><rect x="80" y="230" width="600" height="300" rx="30" fill="#37474F" stroke="#FFD43B" stroke-width="8"/><text x="380" y="275" font-size="26" text-anchor="middle" fill="#ECEFF1" font-family="Fredoka,sans-serif">Under the hood</text>` +
-      `<g id="capOil"><circle cx="200" cy="400" r="62" fill="#FFC107"/><text x="200" y="425" font-size="66" text-anchor="middle">🛢️</text></g>` +
-      `<g id="capWasher"><circle cx="380" cy="400" r="62" fill="#29B6F6"/><text x="380" y="425" font-size="66" text-anchor="middle">🪟</text></g>` +
-      `<g id="capCool"><circle cx="560" cy="400" r="62" fill="#EF5350"/><text x="560" y="425" font-size="66" text-anchor="middle">🌡️</text></g></g>` +
+      `<g id="bay" style="display:none"><rect x="80" y="300" width="600" height="300" rx="30" fill="#37474F" stroke="#FFD43B" stroke-width="8"/><text x="380" y="345" font-size="26" text-anchor="middle" fill="#ECEFF1" font-family="Fredoka,sans-serif">Under the hood</text>` +
+      `<g id="capOil"><circle cx="200" cy="470" r="62" fill="#FFC107"/><text x="200" y="495" font-size="66" text-anchor="middle">🛢️</text></g>` +
+      `<g id="capWasher"><circle cx="380" cy="470" r="62" fill="#29B6F6"/><text x="380" y="495" font-size="66" text-anchor="middle">🪟</text></g>` +
+      `<g id="capCool"><circle cx="560" cy="470" r="62" fill="#EF5350"/><text x="560" y="495" font-size="66" text-anchor="middle">🌡️</text></g></g>` +
       `<g id="sprayFx"></g>`,
-    setup(E){ E.evanSet(150, 955); E.aamaSet(340, 560); },
+    setup(E){ E.evanSet(150, 955); E.aamaSet(340, 630); },
     async run(E){
       E.cast(['shivu','dallu']);
       await E.say('title');
@@ -467,14 +467,14 @@
       await E.anim(wp, [{transform:'rotate(0)'},{transform:'rotate(-30deg)'},{transform:'rotate(0)'}], {duration:700});
       await E.say('e_nothing');
       await E.tap('aama', 'a_tapme');
-      await E.aamaTo(560, 520);
+      await E.aamaTo(790, 720);
       E.scan('hood');
       E.node('bay').style.display = '';
       E.scanOff();
       await E.choice(['capOil','capWasher','capCool'], 'capWasher', 'a_scan');
       await E.say('s_pour'); E.sfx.glug(); await E.wait(700); E.sfx.glug();
       E.node('bay').style.display = 'none';
-      await E.aamaTo(340, 560);
+      await E.aamaTo(340, 630);
       await E.tap('window', 'a_spray');
       E.sfx.spray();
       const fx = E.node('sprayFx');

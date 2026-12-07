@@ -302,11 +302,11 @@
   /* ================= 116 ================= */
   const GRID = [['🌳', '🐴', '🍞'], ['💧', '⛺', '🏰'], ['🌾', '🐑', '🌸']];
   const mapRoom = () => hallBack('#D8CBB4') +
-    `<rect x="380" y="250" width="360" height="330" rx="10" fill="#F3E2B3" stroke="#A9823A" stroke-width="6"/>` +
-    `<g id="nums">${[1,2,3].map((n, i) => txt(490 + i*90, 290, String(n), 26, '#B3261E', 700)).join('')}${hit(440, 262, 280, 38)}</g>` +
-    `<g id="lets">${['A','B','C'].map((l, i) => txt(414, 352 + i*80, l, 26, '#B3261E', 700)).join('')}${hit(390, 310, 46, 250)}</g>` +
-    GRID.map((row, r) => row.map((e, c) => `<g id="g${r}${c}"><rect x="${446 + c*90}" y="${306 + r*80}" width="88" height="78" fill="${(r + c)%2 ? '#EAD7A6' : '#F7EBCB'}" stroke="#A9823A" stroke-width="2"/><text x="${490 + c*90}" y="${358 + r*80}" font-size="40" text-anchor="middle">${e}</text></g>`).join('')).join('') +
-    `<g id="rowB"><rect id="rowBbox" x="440" y="384" width="280" height="80" fill="none" stroke="#2F6FD6" stroke-width="0"/>${hit(446, 386, 266, 76)}</g>`;
+    `<rect x="380" y="272" width="360" height="330" rx="10" fill="#F3E2B3" stroke="#A9823A" stroke-width="6"/>` +
+    `<g id="nums">${[1,2,3].map((n, i) => txt(490 + i*90, 312, String(n), 26, '#B3261E', 700)).join('')}${hit(440, 284, 280, 38)}</g>` +
+    `<g id="lets">${['A','B','C'].map((l, i) => txt(414, 374 + i*80, l, 26, '#B3261E', 700)).join('')}${hit(390, 332, 46, 250)}</g>` +
+    GRID.map((row, r) => row.map((e, c) => `<g id="g${r}${c}"><rect x="${446 + c*90}" y="${328 + r*80}" width="88" height="78" fill="${(r + c)%2 ? '#EAD7A6' : '#F7EBCB'}" stroke="#A9823A" stroke-width="2"/><text x="${490 + c*90}" y="${380 + r*80}" font-size="40" text-anchor="middle">${e}</text></g>`).join('')).join('') +
+    `<g id="rowB"><rect id="rowBbox" x="440" y="406" width="280" height="80" fill="none" stroke="#2F6FD6" stroke-width="0"/>${hit(446, 408, 266, 76)}</g>`;
   EPISODES.push({ n:116, season:10, title:'The Castle Map Grid', icon:'🗺️', setting:'The castle map room',
     tip:'Learn your home address by heart.',
     grown:'Grid references (a letter for the row, a number for the column) are how many maps, board games and spreadsheets name a single square. Kids practice two-step thinking: find the row, then move across to the column. Knowing their own address by heart is just as useful in real life if they ever need help getting home.',

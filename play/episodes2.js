@@ -71,7 +71,7 @@
   const cabin = () => `<rect width="900" height="1000" fill="#E9E4DA"/><path d="M0 0 H900 V140 Q450 220 0 140Z" fill="#F7F4EE"/>` +
     [150, 450, 750].map(x => `<rect x="${x-70}" y="250" width="140" height="190" rx="60" fill="#D8D2C6"/><rect x="${x-55}" y="265" width="110" height="160" rx="50" fill="#9FD3F2"/><g fill="#fff" opacity=".9"><circle cx="${x-20}" cy="360" r="18"/><circle cx="${x+5}" cy="350" r="24"/><circle cx="${x+30}" cy="362" r="16"/></g>`).join('') +
     `<rect x="0" y="470" width="900" height="16" fill="#CFC8BA"/><rect y="800" width="900" height="200" fill="#6E7FA6"/><path d="M0 830H900" stroke="#5E6F96" stroke-width="4"/>` +
-    `<g id="sign"><rect x="400" y="150" width="100" height="56" rx="10" fill="#24324A"/><g id="signOn" style="display:none">${txt(450,190,'🔔',30)}</g></g>`;
+    `<g id="sign"><rect x="550" y="300" width="80" height="52" rx="10" fill="#24324A"/><g id="signOn" style="display:none">${txt(590,336,'🔔',28)}</g></g>`;
   const seats = () => [240, 480, 720].map(x => `<rect x="${x-120}" y="560" width="240" height="250" rx="40" fill="#2F4F8F" opacity="0"/>`).join('') +
     [240, 480].map(x => `<path d="M${x-125} 840 H${x+125} V990 H${x-125}Z" fill="#2F4F8F"/><rect x="${x-130}" y="820" width="260" height="40" rx="14" fill="#3D63AD"/>`).join('');
   EPISODES.push({ n:14, season:2, title:'Up, Up and Away', icon:'✈️', setting:'The airport and the plane',
@@ -119,7 +119,7 @@
 
   /* ================= EPISODE 15 ================= */
   const arrivals = (sign) => H.wall('#F3EEE4', '#E6DFD2', 'wa') + `<rect x="0" y="130" width="900" height="300" fill="#BFE0F5"/>${mountains(380)}${hills(420)}<path d="M0 130H900M225 130V430M450 130V430M675 130V430" stroke="#FFFFFF" stroke-width="10"/><rect x="0" y="430" width="900" height="16" fill="#D3CBBB"/>` +
-    `<rect x="250" y="225" width="400" height="66" rx="12" fill="#B71C1C"/>${txt(450, 270, sign, 34, '#FFFFFF', 700)}` + flags(0, 460, 230, 470) + flags(670, 470, 900, 460) + H.floor('tile') + H.base('#D3CBBB') +
+    `<rect x="250" y="300" width="400" height="62" rx="12" fill="#B71C1C"/>${txt(450, 343, sign, 32, '#FFFFFF', 700)}` + flags(0, 460, 230, 470) + flags(670, 470, 900, 460) + H.floor('tile') + H.base('#D3CBBB') +
     `<rect x="0" y="770" width="900" height="10" fill="#9AA5B4"/><g fill="#9AA5B4">${[60,240,420,600,780].map(x => `<rect x="${x}" y="730" width="10" height="70"/>`).join('')}</g><rect x="0" y="726" width="900" height="8" rx="4" fill="#C0C7D2"/>`;
   const habbaRoom = () => H.wall('#F4E6CF', '#EAD8BA', 'wh') + H.window(90, 170, 190, 200) + H.floor('tile') + H.base('#C9B48F') +
     `<g id="socket"><rect x="560" y="560" width="90" height="90" rx="10" fill="#FBFBF8" stroke="#BFC5CE" stroke-width="4"/><circle cx="590" cy="595" r="8" fill="#555"/><circle cx="620" cy="595" r="8" fill="#555"/><circle cx="605" cy="625" r="8" fill="#555"/></g>` +
@@ -223,7 +223,7 @@
     `<rect x="0" y="220" width="330" height="400" fill="url(#bw17)"/><rect x="40" y="290" width="80" height="100" fill="#5D3A1A"/><rect x="190" y="290" width="80" height="100" fill="#5D3A1A"/><rect x="100" y="470" width="110" height="150" fill="#3E2A16"/>` +
     `<rect x="600" y="260" width="300" height="360" fill="url(#bw17)"/><rect x="650" y="320" width="70" height="90" fill="#5D3A1A"/><rect x="790" y="320" width="70" height="90" fill="#5D3A1A"/>` + flags(330, 240, 600, 260) +
     `<rect y="620" width="900" height="380" fill="#8E8A82"/><path d="M0 700H900" stroke="#B9B4AA" stroke-width="6"/><rect y="610" width="900" height="20" fill="#A9A49A"/><g stroke="#F2F2F2" stroke-width="10">${[60,200,340,480,620,760].map(x => `<path d="M${x} 760h80"/>`).join('')}</g>`;
-  const shop = () => `<rect width="900" height="1000" fill="#F2E3C6"/><rect x="0" y="100" width="900" height="60" fill="#B71C1C"/>${txt(450, 145, 'Corner Shop', 40, '#fff', 700)}` +
+  const shop = () => `<rect width="900" height="1000" fill="#F2E3C6"/><rect x="0" y="238" width="900" height="56" fill="#B71C1C"/>${txt(450, 278, 'Corner Shop', 34, '#fff', 700)}` +
     [220, 360, 500].map(y => `<rect x="60" y="${y}" width="780" height="14" fill="#8B6440"/>`).join('') +
     `<g>${Array.from({length:14}, (_, i) => `<rect x="${80 + i*54}" y="${180 + (i%2)*6}" width="40" height="${34 - (i%2)*6}" rx="4" fill="${['#E53935','#2F6FD6','#FFD43B','#2FBF71','#FF8A3D'][i%5]}"/>`).join('')}${Array.from({length:12}, (_, i) => `<rect x="${90 + i*62}" y="${312 + (i%3)*4}" width="48" height="${44 - (i%3)*4}" rx="6" fill="${['#FFF3D6','#C9D3E2','#E9A200','#9CC9A8'][i%4]}"/>`).join('')}</g>` +
     H.floor('concrete') + `<rect x="430" y="600" width="420" height="200" fill="#8B6440"/><rect x="420" y="585" width="440" height="22" rx="4" fill="#5D4630"/>` +
@@ -285,7 +285,7 @@
       E.evanLean(0);
       await Promise.all([E.personOut('buwa'), E.personOut('gaama')]);
       E.person('kestrel', 900, 930); E.person('orion', 980, 920);
-      E.aamaTo(815, 540);
+      E.aamaTo(815, 600);
       await Promise.all([E.personTo('kestrel', 430, 930, 1400), E.personTo('orion', 535, 920, 1400)]);
       await E.say('k_here');
       await E.say('o_hi');
@@ -318,7 +318,7 @@
     async run(E){
       E.aamaSet(810, 945); E.evanSet(170, 955);
       hide(E, 'kite');
-      E.aamaSet(815, 540);
+      E.aamaSet(815, 600);
       E.people([['shivu', 300, 905, {scale:.95}], ['kestrel', 720, 930], ['orion', 820, 925]]);
       await E.say('title');
       await E.say('s_park');
@@ -416,7 +416,7 @@
       await E.taps('stairs', 3, 'a_count', async () => { step++; E.sfx.hop(); await E.evanTo(330 + step*20, 955 - step*40, 350); E.sfx.hop(); await E.evanTo(340 + step*20, 955 - step*40, 250); });
       await E.say('e_top');
       await E.evanTo(200, 955, 10);
-      E.aamaTo(815, 540);
+      E.aamaTo(815, 600);
       E.people([['shivu', 380, 905, {scale:.95}], ['orion', 520, 920], ['kestrel', 640, 930]]);
       E.$('front').innerHTML = `<g id="snack"><rect x="600" y="760" width="70" height="56" rx="10" fill="#FF8A3D" stroke="#C9661F" stroke-width="3"/><path id="snackOpen" d="M600 760 l12 -22 h46 l12 22" fill="#FFB703" stroke="#C9661F" stroke-width="3"/><rect id="snackZip" x="600" y="756" width="70" height="8" fill="#5D6B80" style="display:none"/></g>`;
       showEl(E, 'monkey');
@@ -549,7 +549,7 @@
       await E.say('e_closed');
       await swap(E, curb());
       E.personOut('dallu', 1);
-      E.aamaSet(815, 540); E.evanSet(170, 955);
+      E.aamaSet(815, 600); E.evanSet(170, 955);
       E.people([['shivu', 330, 905, {scale:.95}], ['maa', 470, 900, {scale:.93}], ['papa', 600, 900, {scale:.93}]]);
       E.evanHold('<g transform="translate(120 -260)"><path d="M0 0 l26 -32 l26 32 l-26 40z" fill="#FFD43B" stroke="#E0B000" stroke-width="3"/></g>');
       await E.say('s_gift');

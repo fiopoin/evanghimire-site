@@ -69,7 +69,7 @@
     grown:'Baking soda is a base and vinegar is an acid. When they meet they react and make carbon dioxide gas, the same gas that makes soda fizzy. The bubbles of gas get trapped in the liquid and foam up and over. It is a real chemical reaction: two things become new things. Do it on a tray, and keep eyes away from splashes.',
     scene: () => kitchen(
       pic('mcup', CUP.x, TOP - CUP.h/2, CUP.w) + liquid('vin', CUP.x - 74, 128, TOP - 12, TOP - 12, '#EDE3C8', .6) + `<g id="sodaIn" style="opacity:0"><ellipse cx="${CUP.x - 10}" cy="${TOP - 24}" rx="60" ry="12" fill="#FFFFFF" opacity=".9"/></g>` + foam() +
-      img('fSpoon', 'spoon', 760, 330, 150) + `<g id="spoonSoda" style="opacity:0"></g>` +
+      img('fSpoon', 'spoon', 760, 352, 150) + `<g id="spoonSoda" style="opacity:0"></g>` +
       img('fVin', 'vinegar', 790, B('vinegar', 96, TOP), 96) + pic('soda', 680, B('soda', 100, TOP), 100)),
     async run(E){
       crew(E, 'veena');

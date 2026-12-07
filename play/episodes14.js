@@ -26,8 +26,7 @@
       `<rect x="20" y="250" width="44" height="420" rx="10" fill="#FFFFFF" opacity=".8"/>${[0,1,2,3,4,5,6].map(i => `<rect x="20" y="${270 + i*56}" width="44" height="28" fill="${['#FF6B6B','#FFA94D','#FFD43B','#69DB7C','#4DABF7','#9775FA','#F783AC'][i]}" opacity=".8"/>`).join('')}` +
       /* a big wall panel behind the work area */
       `<rect x="340" y="250" width="560" height="350" rx="24" fill="#FFFFFF" opacity=".72"/>` +
-      `<text x="860" y="300" font-size="40" text-anchor="middle">🩺</text>` +
-      `<rect y="680" width="900" height="320" fill="#B9E4D8"/><path d="M0 680 H900" stroke="#8FCFBE" stroke-width="4"/>` +
+            `<rect y="680" width="900" height="320" fill="#B9E4D8"/><path d="M0 680 H900" stroke="#8FCFBE" stroke-width="4"/>` +
       (opts.noBench ? '' : `<rect x="340" y="${TOP}" width="580" height="30" rx="6" fill="url(#cTop)"/><rect x="350" y="630" width="560" height="220" fill="#7AC4B0"/>` +
       [0,1,2].map(i => `<rect x="${362 + i*183}" y="642" width="170" height="196" rx="10" fill="#8FD3C1" stroke="#5FAF99" stroke-width="4"/><rect x="${437 + i*183}" y="660" width="20" height="10" rx="5" fill="#3F7F6E"/>`).join('')) +
       (inner || '');
@@ -61,7 +60,7 @@
     scene: () => clinic(
       panel(400, 270, 440, 320, "Evan's heart") + `<g id="beatWave" style="opacity:.25"><path d="M420 540 h80 l14 -30 l14 60 l14 -40 l10 10 h290" stroke="#E53935" stroke-width="5" fill="none"/></g>` +
       `<g id="htG"><g id="htS">${pic('heart', HT.x, HT.y, 140)}</g></g>` +
-      img('steth', 'stetho', 780, 330, 120)),
+      img('steth', 'stetho', 790, 365, 116)),
     async run(E){
       crew(E, 'orion');
       await opener(E, 157, 'Thump Thump Heart');
@@ -130,7 +129,7 @@
       img('bSkull', 'skull', 800, 310, 74) + img('bRibs', 'ribs', 790, 445, 104) +
       img('bArmL', 'boneArm', 735, 545, 30) + img('bArmR', 'boneArm', 815, 560, 30) +
       `<g id="bLegL">${pic('boneLeg', 700, 330, 30)}</g><g id="bLegR">${pic('boneLeg', 705, 450, 30)}</g>` +
-      `<g id="sparkle" style="opacity:0">${txt(560, 300, '✨', 40, '#FFD43B', 700)}</g>`),
+      `<g id="sparkle" style="opacity:0">${txt(610, 330, '✨', 40, '#FFD43B', 700)}</g>`),
     async run(E){
       crew(E, 'guru');
       await opener(E, 159, 'Build a Skeleton');
@@ -416,8 +415,8 @@
   /* ================= 168 Healthy Hero Day ================= */
   const DAY = [['sun', '☀️', 430, 'apple'], ['play', '⚽', 525, 'rope'], ['wash', '🫧', 620, 'soapBlue'], ['brush', '🪥', 715, 'brush'], ['sleep', '🌙', 810, 'pillow']];
   const dayScene = () => clinic(
-    `<rect x="370" y="270" width="500" height="120" rx="24" fill="#FFFFFF" stroke="#D9CCF7" stroke-width="4"/>` +
-    DAY.map(([l, e, x]) => `<circle cx="${x}" cy="330" r="40" fill="#F3F0FF" stroke="#B197FC" stroke-width="3" stroke-dasharray="7 5"/><text x="${x}" y="292" font-size="22" text-anchor="middle">${e}</text>${txt(x, 410, ({sun:'eat', play:'play', wash:'wash', brush:'brush', sleep:'sleep'})[l], 16, '#5F3DC4', 700)}`).join('') +
+    `<rect x="370" y="284" width="500" height="120" rx="24" fill="#FFFFFF" stroke="#D9CCF7" stroke-width="4"/>` +
+    DAY.map(([l, e, x]) => `<circle cx="${x}" cy="344" r="40" fill="#F3F0FF" stroke="#B197FC" stroke-width="3" stroke-dasharray="7 5"/><text x="${x}" y="314" font-size="22" text-anchor="middle">${e}</text>${txt(x, 424, ({sun:'eat', play:'play', wash:'wash', brush:'brush', sleep:'sleep'})[l], 16, '#5F3DC4', 700)}`).join('') +
     img('dApple', 'apple', 450, 520, 64) + img('dRope', 'rope', 545, 520, 78) + img('dSoap', 'soapBlue', 640, 525, 74) + img('dBrush', 'brush', 730, 520, 70) + img('dPillow', 'pillow', 805, 525, 76) +
     `<g id="stars" style="opacity:0">${pic('star', 630, 470, 90)}</g>`);
   EPISODES.push({ n:168, season:14, title:'Healthy Hero Day', icon:'⭐', setting:'Inside Me Lab',
@@ -428,8 +427,8 @@
       crew(E, 'veena');
       await opener(E, 168, 'Healthy Hero Day');
       await E.drag([
-        { id:'dApple', to:{ x:DAY[0][2], y:340 } }, { id:'dRope', to:{ x:DAY[1][2], y:340 } }, { id:'dSoap', to:{ x:DAY[2][2], y:340 } },
-        { id:'dBrush', to:{ x:DAY[3][2], y:340 } }, { id:'dPillow', to:{ x:DAY[4][2], y:340 } }], 'v_drag');
+        { id:'dApple', to:{ x:DAY[0][2], y:354 } }, { id:'dRope', to:{ x:DAY[1][2], y:354 } }, { id:'dSoap', to:{ x:DAY[2][2], y:354 } },
+        { id:'dBrush', to:{ x:DAY[3][2], y:354 } }, { id:'dPillow', to:{ x:DAY[4][2], y:354 } }], 'v_drag');
       fade(E, 'stars', 1, 500); E.sfx.bell();
       await E.say('e_hero');
       await tip(E);
