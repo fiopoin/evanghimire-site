@@ -1,0 +1,26 @@
+{
+ "day": "2026-12-07",
+ "bg": "#FFE3EE",
+ "accent": "#D6336C",
+ "season": "Season 13 \u00b7 Kitchen Lab",
+ "ep": "Ice Cream in a Bag",
+ "q": "What is <span>ice cream's</span> favorite day of the week?",
+ "a": "Sundae!",
+ "cap": "What is ice cream's favorite day of the week?\n\nSundae! \ud83c\udf68\n\nIn \"Ice Cream in a Bag\", Myra and Evan pack ice and salt around a small bag of cream, sugar and vanilla, then shake and shake until it turns into real ice cream. Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #KidsJokes #KitchenScience",
+ "dark": false,
+ "art": "\n <g fill=\"#FFFFFF\" opacity=\".9\">\n  <circle cx=\"150\" cy=\"470\" r=\"10\"/><circle cx=\"960\" cy=\"480\" r=\"12\"/><circle cx=\"1010\" cy=\"1120\" r=\"9\"/><circle cx=\"90\" cy=\"1100\" r=\"8\"/>\n </g>\n <g transform=\"translate(540 730)\">\n  <ellipse cx=\"0\" cy=\"270\" rx=\"230\" ry=\"22\" fill=\"#1F2A44\" opacity=\".15\"/>\n  <path d=\"M-60 200 L-90 262 L90 262 L60 200 Z\" fill=\"#9FD8FF\" stroke=\"#1F2A44\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n  <rect x=\"-28\" y=\"130\" width=\"56\" height=\"80\" fill=\"#9FD8FF\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n  <path d=\"M-220 10 Q-210 150 0 150 Q210 150 220 10 Z\" fill=\"#BFE6FF\" stroke=\"#1F2A44\" stroke-width=\"11\" stroke-linejoin=\"round\"/>\n  <path d=\"M-170 40 Q-150 110 -60 125\" stroke=\"#FFFFFF\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>\n  <circle cx=\"-110\" cy=\"-20\" r=\"88\" fill=\"#FFF3C4\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n  <circle cx=\"110\" cy=\"-20\" r=\"88\" fill=\"#C98A5B\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n  <circle cx=\"0\" cy=\"-110\" r=\"100\" fill=\"#FF9EC4\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n  <path d=\"M-200 10 q20 35 45 0 q20 35 45 0 q20 35 45 0 q20 35 45 0 q20 35 45 0 q20 35 45 0 q20 35 45 0 q20 35 30 0\" fill=\"#7A4A26\" stroke=\"#1F2A44\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n  <g fill=\"#FFD43B\"><rect x=\"-150\" y=\"-60\" width=\"22\" height=\"8\" rx=\"4\" transform=\"rotate(25 -140 -56)\"/><rect x=\"140\" y=\"-70\" width=\"22\" height=\"8\" rx=\"4\" fill=\"#4DABF7\" transform=\"rotate(-30 150 -66)\"/><rect x=\"-60\" y=\"-170\" width=\"22\" height=\"8\" rx=\"4\" fill=\"#69DB7C\" transform=\"rotate(40 -50 -166)\"/><rect x=\"40\" y=\"-60\" width=\"22\" height=\"8\" rx=\"4\" fill=\"#4DABF7\" transform=\"rotate(-15 50 -56)\"/><rect x=\"-170\" y=\"-10\" width=\"22\" height=\"8\" rx=\"4\" fill=\"#E64980\"/></g>\n  <circle cx=\"-42\" cy=\"-115\" r=\"34\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n  <circle cx=\"42\" cy=\"-115\" r=\"34\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n  <circle cx=\"-32\" cy=\"-104\" r=\"14\" fill=\"#1F2A44\"/><circle cx=\"54\" cy=\"-124\" r=\"14\" fill=\"#1F2A44\"/>\n  <circle cx=\"-28\" cy=\"-108\" r=\"4\" fill=\"#fff\"/><circle cx=\"58\" cy=\"-128\" r=\"4\" fill=\"#fff\"/>\n  <ellipse cx=\"-78\" cy=\"-62\" rx=\"16\" ry=\"10\" fill=\"#E64980\" opacity=\".6\"/><ellipse cx=\"78\" cy=\"-62\" rx=\"16\" ry=\"10\" fill=\"#E64980\" opacity=\".6\"/>\n  <path d=\"M-38 -68 Q0 -25 38 -68 Z\" fill=\"#B02A5B\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <path d=\"M-18 -52 q18 14 36 0\" fill=\"#FF6B8B\"/>\n  <g transform=\"translate(20 -228) rotate(14)\">\n   <path d=\"M-70 40 L0 -110 L70 40 Z\" fill=\"#FFD43B\" stroke=\"#1F2A44\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n   <path d=\"M-45 -10 L45 -10 M-25 -55 L25 -55\" stroke=\"#E64980\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n   <circle cx=\"0\" cy=\"-120\" r=\"24\" fill=\"#E03131\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n   <path d=\"M0 -144 q15 -30 40 -30\" stroke=\"#2B8A3E\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/>\n  </g>\n </g>\n <g stroke=\"#D6336C\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\">\n  <path d=\"M290 560 l-40 -20 M285 610 l-45 0 M295 660 l-40 20\"/>\n  <path d=\"M790 560 l40 -20 M795 610 l45 0 M785 660 l40 20\"/>\n </g>\n <g font-family=\"Fredoka\" font-weight=\"700\" fill=\"#D6336C\" stroke=\"#fff\" stroke-width=\"5\" paint-order=\"stroke\">\n  <text x=\"700\" y=\"470\" font-size=\"54\" transform=\"rotate(8 700 470)\">yum!</text>\n </g>",
+ "imgs": [
+  [
+   "evan",
+   20,
+   560,
+   160
+  ],
+  [
+   "myra",
+   880,
+   560,
+   170
+  ]
+ ]
+}
