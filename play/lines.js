@@ -8996,7 +8996,7 @@ window.LINES={
 ],
 "e_send": [
 "evan",
-"I typed, hi Himu! Now I press send."
+"I typed, hi Himu! Now I tap the send button."
 ],
 "a_gadget": [
 "aama",
@@ -9604,7 +9604,7 @@ window.LINES={
 ],
 "v_more": [
 "veena",
-"Keep going! Shake some more!"
+"Keep going! Shake it even more!"
 ],
 "e_butter": [
 "evan",
@@ -10352,7 +10352,7 @@ window.LINES={
 ],
 "m_shoes": [
 "myra",
-"Drag the baby shoe to then, and the big shoe to now."
+"Drag the baby shoe to the box that says then. Drag the big shoe to the box that says now."
 ],
 "e_tiny": [
 "evan",
@@ -11314,7 +11314,7 @@ window.LINES={
 ],
 "case": [
 "sanvi",
-"Case six! Who eats what out in nature? Let's build a food chain."
+"Case number six! Who eats what in nature? Let's build a food chain."
 ],
 "e_sun": [
 "evan",
@@ -12148,7 +12148,7 @@ window.LINES={
 ],
 "b_yes": [
 "baba",
-"Three! Tri means three."
+"Three! A triangle has three sides."
 ]
 },
 "ep204": {
