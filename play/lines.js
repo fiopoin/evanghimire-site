@@ -10420,5 +10420,1781 @@ window.LINES={
 "veena",
 "All of them! Every little habit helps your whole body."
 ]
+},
+"ep169": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred sixty nine. Season fifteen. Welcome to the Planet Lab! Make it rain!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! The water you drink today might once have been a raindrop over the ocean! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. The sun lifts water up into clouds, and clouds send it back down as rain."
+],
+"a_badge": [
+"aama",
+"You earned the Rain Maker Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Stay inside when there is thunder or lightning. When thunder roars, go indoors."
+],
+"case": [
+"himu",
+"Today's experiment. Where does rain come from? Let's make some!"
+],
+"h_cloud": [
+"himu",
+"Drag the cloud up over the pond."
+],
+"e_small": [
+"evan",
+"It's a little white cloud. No rain yet."
+],
+"h_heat": [
+"himu",
+"Slide to make the sun hot, hot, hot. Watch the pond!"
+],
+"e_rain": [
+"evan",
+"The water went up, the cloud got big and gray, and now it's raining!"
+],
+"h_which": [
+"himu",
+"Scientist question! Where does rain fall from? Tap it!"
+],
+"h_yes": [
+"himu",
+"Clouds! Water goes up, makes clouds, and falls back down as rain."
+]
+},
+"ep170": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy. Grow a seed!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Roots grow down to drink water, and leaves reach up to catch sunlight. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Plants need water, sunlight and time to grow."
+],
+"a_badge": [
+"aama",
+"You earned the Green Thumb Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Never eat seeds, berries or plants unless a grown-up says they are safe food."
+],
+"case": [
+"veena",
+"Today's experiment. Can we grow a flower from a tiny sprout?"
+],
+"v_plant": [
+"veena",
+"Drag the sprout into the pot of soil."
+],
+"v_water": [
+"veena",
+"Now drag the watering can over the pot. Splash!"
+],
+"v_grow": [
+"veena",
+"Plants grow slowly. Slide through thirty sunny days!"
+],
+"e_flower": [
+"evan",
+"It grew big and tall, and look, a pink flower!"
+],
+"v_which": [
+"veena",
+"Scientist question! What does a plant need to grow? Tap it!"
+],
+"v_yes": [
+"veena",
+"Water and sun! Plants drink water and soak up sunlight."
+]
+},
+"ep171": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy one. Rock detective!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Some rocks are millions and millions of years old! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Every rock has a story. Rivers smooth them, sand stacks into them, and melted rock cools into them."
+],
+"a_badge": [
+"aama",
+"You earned the Rock Detective Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Never throw rocks. Look at them, sort them, and keep them on the ground."
+],
+"case": [
+"guru",
+"Today's experiment. Three rocks, three stories. Let's be rock detectives!"
+],
+"e_rocks": [
+"evan",
+"A smooth rock, a stripy rock and a sparkly speckled rock!"
+],
+"g_sort": [
+"guru",
+"Drag each rock to its story. Smooth river rock, stripy sand rock, and speckled melted rock."
+],
+"e_sorted": [
+"evan",
+"We solved all the rock stories!"
+],
+"g_which": [
+"guru",
+"Scientist question! Which rock is made of layers of sand? Tap it!"
+],
+"g_yes": [
+"guru",
+"The stripy one! It's called sandstone. Each stripe is a layer of sand."
+]
+},
+"ep172": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy two. Wind power!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Some wind turbines are taller than a thirty story building! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Wind can spin turbines that make electricity. Wind power never runs out."
+],
+"a_badge": [
+"aama",
+"You earned the Wind Worker Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Fly kites far away from power lines, and never climb poles or towers."
+],
+"case": [
+"orion",
+"Today's experiment. Can the wind turn on the lights in a house?"
+],
+"o_place": [
+"orion",
+"Drag the pinwheel turbine onto its spot."
+],
+"e_still": [
+"evan",
+"It's not moving. The house is dark."
+],
+"o_blow": [
+"orion",
+"Slide to make the wind blow harder and harder!"
+],
+"e_lights": [
+"evan",
+"It's spinning super fast, and the house lights turned on!"
+],
+"o_which": [
+"orion",
+"Scientist question! What spins a wind turbine? Tap it!"
+],
+"o_yes": [
+"orion",
+"The wind! Moving air pushes the blades around."
+]
+},
+"ep173": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy three. Sun power!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Sunlight takes about eight minutes to travel from the sun to Earth! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Solar panels turn sunlight into electricity. They work best when the sun is high."
+],
+"a_badge": [
+"aama",
+"You earned the Sun Catcher Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Never look straight at the sun, even with sunglasses. It can hurt your eyes."
+],
+"case": [
+"myra",
+"Today's experiment. Let's power a house with sunshine!"
+],
+"m_roof": [
+"myra",
+"Drag the solar panel onto the roof."
+],
+"m_sun": [
+"myra",
+"Slide the sun across the sky. Stop when the lights are the brightest!"
+],
+"e_bright": [
+"evan",
+"When the sun is high up in the sky, the lights shine the brightest!"
+],
+"m_which": [
+"myra",
+"Scientist question! When does a solar panel make the most power? Tap it!"
+],
+"m_yes": [
+"myra",
+"Midday! When the sun is high, the panel catches the most light."
+]
+},
+"ep174": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy four. Sort the trash!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Recycled cans can come back as brand new cans in just a couple of months! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Recycle bottles, cans and paper. Compost food scraps. Only the rest goes in the trash."
+],
+"a_badge": [
+"aama",
+"You earned the Super Sorter Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Never touch broken glass or sharp cans. Ask a grown-up to pick them up."
+],
+"case": [
+"baba",
+"Today's experiment. We have three bins. Where does everything go?"
+],
+"b_sort": [
+"baba",
+"Drag each thing into the right bin. Recycle, compost or trash."
+],
+"e_clean": [
+"evan",
+"All sorted! The garden is clean!"
+],
+"b_which": [
+"baba",
+"Scientist question! Where does a banana peel go? Tap it!"
+],
+"b_yes": [
+"baba",
+"The compost! Food scraps turn into rich soil for the garden."
+]
+},
+"ep175": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy five. Clean the river!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Water treatment plants clean water in many steps, and they also kill tiny germs. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Filters catch dirt, but only treated tap water is safe to drink."
+],
+"a_badge": [
+"aama",
+"You earned the River Keeper Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Never drink water from a river, pond or science filter. Drink only tap or bottled water."
+],
+"case": [
+"himu",
+"Today's experiment. This river water is muddy. Can we clean it?"
+],
+"e_muddy": [
+"evan",
+"Yuck, it looks like chocolate milk!"
+],
+"h_layers": [
+"himu",
+"Build a filter! Drag the cotton, then charcoal, then sand, then gravel into the bottle."
+],
+"h_pour": [
+"himu",
+"Now drag the muddy water to the top of the filter."
+],
+"h_filter": [
+"himu",
+"Slide to pour it through, slowly."
+],
+"e_clear": [
+"evan",
+"Drip, drip, drip! The water came out clear!"
+],
+"h_which": [
+"himu",
+"Scientist question! Is this filtered water safe to drink? Tap it!"
+],
+"h_yes": [
+"himu",
+"No! It looks clean, but tiny germs can hide in it. Only drink tap or bottled water."
+]
+},
+"ep176": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy six. Weather watcher!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Water turns to ice at zero degrees Celsius, that's thirty two degrees Fahrenheit. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. A thermometer tells us how hot or cold it is, so we can dress for the weather."
+],
+"a_badge": [
+"aama",
+"You earned the Weather Watcher Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Dress for the weather: a coat when it's cold, a hat and water when it's hot."
+],
+"case": [
+"veena",
+"Today's experiment. Let's read the weather with a thermometer!"
+],
+"v_hot": [
+"veena",
+"Slide to make it a hot, sunny day."
+],
+"e_hot": [
+"evan",
+"The red line climbed way up! It's hot!"
+],
+"v_cold": [
+"veena",
+"Now slide to make it a cold, snowy day."
+],
+"e_cold": [
+"evan",
+"Brrr! The red line went way down. It's snowing!"
+],
+"v_dress": [
+"veena",
+"Drag the snowball to the snowy day, and the rain boot and umbrella to the rainy day."
+],
+"v_which": [
+"veena",
+"Scientist question! What tells you how hot or cold it is? Tap it!"
+],
+"v_yes": [
+"veena",
+"The thermometer! Up for hot, down for cold."
+]
+},
+"ep177": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy seven. Magnet magic!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Planet Earth is like a giant magnet! That's why a compass always points north. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Magnets pull iron and steel, but not pennies, leaves or most other things."
+],
+"a_badge": [
+"aama",
+"You earned the Magnet Master Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Guru! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Keep small magnets away from little kids. Swallowing magnets is very dangerous."
+],
+"case": [
+"guru",
+"Today's experiment. What will a magnet pick up? A spoon, a penny or a leaf?"
+],
+"g_grab": [
+"guru",
+"Drag the magnet to the start."
+],
+"g_slide": [
+"guru",
+"Now slide the magnet over all three things!"
+],
+"e_stick": [
+"evan",
+"Clink! The spoon jumped up and stuck! But the penny and the leaf stayed down."
+],
+"e_north": [
+"evan",
+"And look, a compass! The needle points north."
+],
+"g_which": [
+"guru",
+"Scientist question! What did the magnet pick up? Tap it!"
+],
+"g_yes": [
+"guru",
+"The steel spoon! Magnets love iron and steel."
+]
+},
+"ep178": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy eight. Four seasons!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! It takes Earth one whole year to go around the sun once! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Earth goes around the sun, and that gives us spring, summer, fall and winter."
+],
+"a_badge": [
+"aama",
+"You earned the Season Spotter Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! In hot weather drink lots of water, and in cold weather wear a hat and gloves."
+],
+"case": [
+"orion",
+"Today's experiment. Every year has four seasons. Let's match them!"
+],
+"o_match": [
+"orion",
+"Drag the sprout to spring, the seashell to summer, the leaf to fall and the snowball to winter."
+],
+"e_year": [
+"evan",
+"Spring, summer, fall and winter. A whole year!"
+],
+"o_which": [
+"orion",
+"Scientist question! In which season do leaves fall off the trees? Tap it!"
+],
+"o_yes": [
+"orion",
+"Fall! The leaves turn orange and red, and float down."
+]
+},
+"ep179": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred seventy nine. Inside the Earth!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! Earth's core is about as hot as the surface of the sun! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Earth has layers: the crust we live on, the hot mantle, and the super hot core."
+],
+"a_badge": [
+"aama",
+"You earned the Earth Explorer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! If you ever feel the ground shake: drop, cover under a table, and hold on."
+],
+"case": [
+"baba",
+"Today's experiment. What's inside our planet, way down deep?"
+],
+"b_peek": [
+"baba",
+"Slide to peek inside the Earth."
+],
+"e_layers": [
+"evan",
+"Layers! Like a peach! The crust, the mantle, and the core in the middle."
+],
+"b_volcano": [
+"baba",
+"Drag the volcano onto the volcano spot."
+],
+"e_lava": [
+"evan",
+"Whoosh! Hot lava came up from inside the Earth!"
+],
+"b_which": [
+"baba",
+"Scientist question! What is the hottest part of the Earth? Tap it!"
+],
+"b_yes": [
+"baba",
+"The core! It's right in the middle, and super, super hot."
+]
+},
+"ep180": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty. Planet hero!"
+],
+"a_gadget": [
+"aama",
+"Planet fact! One tree can be a home for birds, bugs and squirrels, and it helps clean the air! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, scientists. Little things every day help our planet: save energy, save water, plant trees and pick up litter."
+],
+"a_badge": [
+"aama",
+"You earned the Planet Hero Badge! The Planet Lab is complete! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super science, Lab Club! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Planet safety rule! Wear gloves to pick up litter, and leave anything sharp for a grown-up."
+],
+"case": [
+"myra",
+"Today's experiment. Let's be planet heroes and help the Earth!"
+],
+"m_jobs": [
+"myra",
+"Drag each thing to a hero job. Lights off, save water, plant a tree, and pick up litter."
+],
+"e_hero": [
+"evan",
+"The Earth is smiling! We're planet heroes!"
+],
+"m_which": [
+"myra",
+"Scientist question! When can we help the planet? Tap it!"
+],
+"m_yes": [
+"myra",
+"Every day! Little jobs every day make a big difference."
+]
+},
+"ep181": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty one. Season sixteen. Welcome, Animal Detectives! Who lives where?"
+],
+"a_gadget": [
+"aama",
+"Animal fact! A camel can walk for days in the hot desert without drinking water! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Every animal has a home that fits its body. Fish in water, camels in the desert, polar bears on the ice."
+],
+"a_badge": [
+"aama",
+"You earned the Home Finder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Never touch or feed wild animals. Watch them quietly from far away."
+],
+"case": [
+"kestrel",
+"Our first case! These animals are lost. Can we help them find home?"
+],
+"k_home": [
+"kestrel",
+"Drag each animal to its home. The ocean, the desert, or the ice."
+],
+"e_home": [
+"evan",
+"The fish is swimming, the camel is in the sand, and the polar bear is on the ice!"
+],
+"k_which": [
+"kestrel",
+"Detective question! Which animal lives in the hot desert? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"The camel! Its humps help it live a long time with very little food and water."
+]
+},
+"ep182": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty two. Caterpillar to butterfly!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! A caterpillar eats and eats and can grow thousands of times bigger before it changes! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. A butterfly starts as an egg, then a caterpillar, then a chrysalis, and then it flies!"
+],
+"a_badge": [
+"aama",
+"You earned the Life Cycle Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Anvi! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Look at butterflies and caterpillars gently. Never squeeze them or touch their wings."
+],
+"case": [
+"anvi",
+"Case two! How does a wiggly caterpillar turn into a butterfly?"
+],
+"n_order": [
+"anvi",
+"Drag them in order. One, egg. Two, caterpillar. Three, chrysalis. Four, butterfly!"
+],
+"e_fly": [
+"evan",
+"Flap, flap! The butterfly is flying away!"
+],
+"n_which": [
+"anvi",
+"Detective question! What comes out of the tiny egg? Tap it!"
+],
+"n_yes": [
+"anvi",
+"A hungry caterpillar! It eats and grows before it makes a chrysalis."
+]
+},
+"ep183": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty three. Build a nest!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Some birds fly back and forth hundreds of times to build just one nest! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Birds build nests with twigs and soft grass to keep their eggs safe and warm."
+],
+"a_badge": [
+"aama",
+"You earned the Nest Builder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! If you find a nest, look but never touch it. The bird family needs it to stay safe."
+],
+"case": [
+"kestrel",
+"Case three! A mama bird needs a home for her eggs. Let's help build a nest!"
+],
+"k_build": [
+"kestrel",
+"Drag the twigs to the branch first, then the soft grass."
+],
+"e_cozy": [
+"evan",
+"It looks so cozy!"
+],
+"k_eggs": [
+"kestrel",
+"Now drag the egg into the nest."
+],
+"e_bird": [
+"evan",
+"Here comes the mama bird to keep them warm!"
+],
+"k_which": [
+"kestrel",
+"Detective question! What is a nest for? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Keeping eggs safe! A cozy nest keeps the eggs warm until the babies hatch."
+]
+},
+"ep184": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty four. Busy bees!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Bees help grow lots of the fruits and veggies we eat, like apples and cucumbers! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Bees carry pollen from flower to flower. That helps plants grow fruit!"
+],
+"a_badge": [
+"aama",
+"You earned the Bee Buddy Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Anvi! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! If a bee comes near, stay calm and still. Bees only sting when they feel scared."
+],
+"case": [
+"anvi",
+"Case four! Why do bees visit so many flowers?"
+],
+"n_fly": [
+"anvi",
+"Slide to fly the bee from flower to flower!"
+],
+"e_fruit": [
+"evan",
+"The bee got yellow pollen everywhere, and now the flowers made apples! And look, honey!"
+],
+"n_which": [
+"anvi",
+"Detective question! What do bees carry between flowers? Tap it!"
+],
+"n_yes": [
+"anvi",
+"Pollen! The yellow dust helps flowers make seeds and fruit."
+]
+},
+"ep185": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty five. Who hatches from an egg?"
+],
+"a_gadget": [
+"aama",
+"Animal fact! A hen keeps her eggs warm for about three weeks before the chicks hatch! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Birds, turtles and many animals hatch from eggs. Puppies and people grow inside their mom."
+],
+"a_badge": [
+"aama",
+"You earned the Egg Expert Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Wash your hands with soap after touching chickens, eggs or any farm animal."
+],
+"case": [
+"orion",
+"Case five! Who comes out of an egg, and who doesn't?"
+],
+"o_wait": [
+"orion",
+"Slide to wait twenty one days. Watch the egg!"
+],
+"e_chick": [
+"evan",
+"Crack! A fluffy baby chick! Peep peep!"
+],
+"o_sort": [
+"orion",
+"Now sort them. Drag the turtle and the hen to from an egg, and the puppy to born from mom."
+],
+"o_which": [
+"orion",
+"Detective question! Which one lays eggs? Tap it!"
+],
+"o_yes": [
+"orion",
+"The hen! Chickens lay eggs, and chicks hatch out."
+]
+},
+"ep186": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty six. The food chain!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Plants are amazing. They make their own food from sunlight! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Energy goes from the sun, to plants, to plant eaters, to meat eaters. That's a food chain!"
+],
+"a_badge": [
+"aama",
+"You earned the Food Chain Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Animals in the wild find their own food. Please do not feed wild animals."
+],
+"case": [
+"sanvi",
+"Case six! Who eats what out in nature? Let's build a food chain."
+],
+"e_sun": [
+"evan",
+"It all starts with the sun!"
+],
+"s_chain": [
+"sanvi",
+"Drag them in order. The grass, then the rabbit that eats grass, then the owl."
+],
+"e_chain": [
+"evan",
+"Sun, grass, rabbit, owl! A food chain!"
+],
+"s_which": [
+"sanvi",
+"Detective question! What does the rabbit eat? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"Grass! Rabbits are plant eaters. They munch grass and veggies."
+]
+},
+"ep187": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty seven. Hide and seek!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Some animals, like chameleons and octopuses, can even change their colors! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Camouflage helps animals hide by matching the colors around them."
+],
+"a_badge": [
+"aama",
+"You earned the Sharp Eyes Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Look under logs and rocks only with a grown-up, and never put your hand where you can't see."
+],
+"case": [
+"kestrel",
+"Case seven! How do animals play hide and seek?"
+],
+"k_hide": [
+"kestrel",
+"Drag the green lizard into the leafy bush, and the white bear onto the snowy hill."
+],
+"k_far": [
+"kestrel",
+"Now slide to look from far, far away. Can you still see them?"
+],
+"e_gone": [
+"evan",
+"They disappeared! The lizard looks like leaves, and the bear looks like snow!"
+],
+"k_which": [
+"kestrel",
+"Detective question! Which color hides best in green leaves? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Green! Matching colors make animals hard to spot."
+]
+},
+"ep188": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty eight. Day and night animals!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Bats can find bugs in the dark by listening to echoes! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Some animals are awake in the day, and some wake up at night, like owls and bats."
+],
+"a_badge": [
+"aama",
+"You earned the Night Spotter Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Never touch a bat, even a sleeping one. Tell a grown-up if you find one."
+],
+"case": [
+"sanvi",
+"Case eight! Who is awake when we go to sleep?"
+],
+"e_day": [
+"evan",
+"In the daytime I see a squirrel and a red bird!"
+],
+"s_night": [
+"sanvi",
+"Slide from day to night. Watch who wakes up!"
+],
+"e_night": [
+"evan",
+"The squirrel went to sleep. Now the owl and the bat are awake! Hoo hoo!"
+],
+"s_which": [
+"sanvi",
+"Detective question! Which animal is awake at night? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"The owl! Big eyes help owls see in the dark."
+]
+},
+"ep189": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred eighty nine. Under the sea!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! The blue whale is the biggest animal that has ever lived, even bigger than dinosaurs! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. The ocean is full of animals. Whales are mammals, so they come up to breathe air."
+],
+"a_badge": [
+"aama",
+"You earned the Ocean Explorer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Only swim when a grown-up is watching, and always wear a life jacket on boats."
+],
+"case": [
+"orion",
+"Case nine! Let's dive under the sea!"
+],
+"o_swim": [
+"orion",
+"Drag the clownfish to shallow water, the turtle to the middle, and the whale to the deep."
+],
+"e_sea": [
+"evan",
+"Splash! The whale came up and blew a big spout of air!"
+],
+"o_which": [
+"orion",
+"Detective question! How does a whale breathe? Tap it!"
+],
+"o_yes": [
+"orion",
+"It breathes air! Whales swim up to breathe through a blowhole on top."
+]
+},
+"ep190": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety. Caring for pets!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Dogs wag their tails to show how they feel! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Pets need water, food, a cozy bed and lots of gentle love."
+],
+"a_badge": [
+"aama",
+"You earned the Pet Pal Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and Anvi! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Always ask the owner before petting a dog, and let it sniff your hand first."
+],
+"case": [
+"anvi",
+"Case ten! This puppy needs some care. Let's help!"
+],
+"n_care": [
+"anvi",
+"Drag the water, the food and the soft bed to the right spots."
+],
+"e_wag": [
+"evan",
+"Wag, wag! The puppy is so happy!"
+],
+"n_which": [
+"anvi",
+"Detective question! What should you do before petting a dog? Tap it!"
+],
+"n_yes": [
+"anvi",
+"Ask first! Ask the owner, then let the dog sniff your hand."
+]
+},
+"ep191": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety one. Tiny garden bugs!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Ladybugs eat tiny bugs that hurt plants, so gardeners love them! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Insects have six legs. Ladybugs, ants and many tiny bugs help the garden."
+],
+"a_badge": [
+"aama",
+"You earned the Bug Detective Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, Evan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Look at bugs with your eyes and a magnifier. Some bugs bite or sting, so don't pick them up."
+],
+"case": [
+"sanvi",
+"Case eleven! Tiny bugs live in the garden. Let's look closer!"
+],
+"e_bugs": [
+"evan",
+"A ladybug, an ant and a slow snail!"
+],
+"s_look": [
+"sanvi",
+"Drag the magnifying glass over the ladybug."
+],
+"e_legs": [
+"evan",
+"Whoa, it's big now! I can count its legs. One, two, three, four, five, six!"
+],
+"s_which": [
+"sanvi",
+"Detective question! How many legs does an insect have? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"Six legs! All insects have six legs."
+]
+},
+"ep192": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety two. Detective finale!"
+],
+"a_gadget": [
+"aama",
+"Animal fact! Scientists sort animals into groups by looking closely, just like you! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, detectives. Birds have feathers, mammals have fur, and fish have scales. Every animal is special."
+],
+"a_badge": [
+"aama",
+"You earned the Master Detective Badge! Animal Detectives is complete! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super sleuthing, detectives! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Animal safety rule! Be kind to every animal, big or small. Look, learn and leave them be."
+],
+"case": [
+"orion",
+"Our final case! Can we sort animals by what covers them?"
+],
+"o_sort": [
+"orion",
+"Drag the bird to feathers, the rabbit to fur, and the fish to scales."
+],
+"e_all": [
+"evan",
+"Feathers, fur and scales! We solved every case!"
+],
+"o_which": [
+"orion",
+"Detective question! What covers a bird? Tap it!"
+],
+"o_yes": [
+"orion",
+"Feathers! Feathers keep birds warm and help them fly."
+]
+},
+"ep193": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety three. Season seventeen. Welcome to Money and Numbers! Count the cookies!"
+],
+"a_gadget": [
+"aama",
+"Number fact! When you count, the last number tells you how many there are altogether! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. Touch each thing once when you count. The last number you say tells how many."
+],
+"a_badge": [
+"aama",
+"You earned the Counting Star Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Anvi! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Ask a grown-up before eating treats, and wash your hands first."
+],
+"case": [
+"anvi",
+"Today's lesson. Let's count cookies onto the plate!"
+],
+"n_count": [
+"anvi",
+"Drag each cookie onto the plate, and count out loud. One, two, three!"
+],
+"e_five": [
+"evan",
+"One, two, three, four, five! Five cookies!"
+],
+"n_which": [
+"anvi",
+"Math question! How many cookies are on the plate? Tap it!"
+],
+"n_yes": [
+"anvi",
+"Five! The last number we said is how many there are."
+]
+},
+"ep194": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety four. Coin detective!"
+],
+"a_gadget": [
+"aama",
+"Number fact! The dime is the smallest coin, but it's worth more than a penny or a nickel! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. A penny is one cent, a nickel is five, a dime is ten, and a quarter is twenty five."
+],
+"a_badge": [
+"aama",
+"You earned the Coin Detective Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Coins are not toys for little mouths. Keep coins away from babies."
+],
+"case": [
+"orion",
+"Today's lesson. Let's learn our coins!"
+],
+"o_sort": [
+"orion",
+"Drag each coin to its name. Penny, nickel, dime and quarter."
+],
+"e_coins": [
+"evan",
+"Penny, nickel, dime, quarter! The little dime is worth ten cents!"
+],
+"o_which": [
+"orion",
+"Math question! Which coin is worth the most? Tap it!"
+],
+"o_yes": [
+"orion",
+"The quarter! It's worth twenty five cents."
+]
+},
+"ep195": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety five. The lemonade stand!"
+],
+"a_gadget": [
+"aama",
+"Number fact! Twenty five plus twenty five plus twenty five is seventy five! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. Each cup costs twenty five cents. Three cups make seventy five cents."
+],
+"a_badge": [
+"aama",
+"You earned the Shop Keeper Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Only run a stand with a grown-up right there, and never go anywhere with a stranger."
+],
+"case": [
+"baba",
+"Today's lesson. Let's run a lemonade stand! Each cup costs twenty five cents."
+],
+"b_sell": [
+"baba",
+"Drag each cup of lemonade to the cash register to sell it."
+],
+"e_sold": [
+"evan",
+"We sold three cups! Twenty five, fifty, seventy five cents!"
+],
+"b_which": [
+"baba",
+"Math question! How much money did we make? Tap it!"
+],
+"b_yes": [
+"baba",
+"Seventy five cents! Three quarters!"
+]
+},
+"ep196": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety six. Save, spend, share!"
+],
+"a_gadget": [
+"aama",
+"Number fact! If you save a little bit every week, it grows into a lot! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. Save some, spend some, share some. Saving helps you get bigger things later."
+],
+"a_badge": [
+"aama",
+"You earned the Smart Saver Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Your money is yours. Never give money or card numbers to strangers."
+],
+"case": [
+"myra",
+"Today's lesson. Evan has three quarters. What can he do with them?"
+],
+"m_split": [
+"myra",
+"Drag one quarter into each jar. Save, spend and share."
+],
+"e_jars": [
+"evan",
+"One to save, one to spend, and one to share with a friend!"
+],
+"m_which": [
+"myra",
+"Math question! Which jar helps you buy something big later? Tap it!"
+],
+"m_yes": [
+"myra",
+"The save jar! Saving money helps it grow."
+]
+},
+"ep197": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety seven. Heavy or light?"
+],
+"a_gadget": [
+"aama",
+"Number fact! A big thing isn't always heavy, and a small thing isn't always light! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. A balance scale dips down on the heavier side."
+],
+"a_badge": [
+"aama",
+"You earned the Weight Wizard Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Never try to lift things that are too heavy. Ask a grown-up to help."
+],
+"case": [
+"sanvi",
+"Today's lesson. Which is heavier, an orange or a ball?"
+],
+"s_place": [
+"sanvi",
+"Drag the orange to one side of the scale, and the ball to the other."
+],
+"e_tilt": [
+"evan",
+"The scale tipped down on the orange side!"
+],
+"s_which": [
+"sanvi",
+"Math question! Which one is heavier? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"The orange! The heavier side goes down."
+]
+},
+"ep198": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety eight. Measure it!"
+],
+"a_gadget": [
+"aama",
+"Number fact! Start measuring at the very end, right at zero! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. To measure, start at zero and count the units. Bigger numbers mean longer."
+],
+"a_badge": [
+"aama",
+"You earned the Measure Master Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Keep pencils pointing down when you walk, and never run with them."
+],
+"case": [
+"kestrel",
+"Today's lesson. Which is longer, the toy car or the pencil?"
+],
+"k_car": [
+"kestrel",
+"Drag the car onto the ruler. Start at the red line."
+],
+"e_car": [
+"evan",
+"The car is four long!"
+],
+"k_pencil": [
+"kestrel",
+"Now drag the pencil onto the ruler."
+],
+"e_pencil": [
+"evan",
+"The pencil is five long!"
+],
+"k_which": [
+"kestrel",
+"Math question! Which one is longer? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"The pencil! Five is more than four."
+]
+},
+"ep199": {
+"title": [
+"aama",
+"Evan and Aama! Episode one hundred ninety nine. What time is it?"
+],
+"a_gadget": [
+"aama",
+"Number fact! A day has twenty four hours, and a clock goes around two times! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. The short hand shows the hour. When the long hand points up, it's o'clock."
+],
+"a_badge": [
+"aama",
+"You earned the Time Teller Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Make a bedtime and keep it. Your body loves a routine."
+],
+"case": [
+"himu",
+"Today's lesson. Let's tell time on a clock!"
+],
+"e_three": [
+"evan",
+"The short hand is on three. It's three o'clock, snack time!"
+],
+"h_eight": [
+"himu",
+"Slide to move the clock to eight o'clock, bedtime!"
+],
+"e_bed": [
+"evan",
+"Eight o'clock! Time for pajamas and teddy."
+],
+"h_which": [
+"himu",
+"Math question! Which hand tells the hour? Tap it!"
+],
+"h_yes": [
+"himu",
+"The short hand! It points to the hour."
+]
+},
+"ep200": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred. Wow, episode two hundred! Pattern party!"
+],
+"a_gadget": [
+"aama",
+"Number fact! Patterns are everywhere: stripes on a shirt, days of the week, and the seasons! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. A pattern repeats. Find what repeats, and you can guess what comes next."
+],
+"a_badge": [
+"aama",
+"You earned the Pattern Pro Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Veena! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Celebrate with healthy snacks, and share with friends."
+],
+"case": [
+"veena",
+"Today's lesson. It's episode two hundred! Let's have a pattern party!"
+],
+"e_pattern": [
+"evan",
+"Strawberry, orange, strawberry, orange, strawberry..."
+],
+"v_next": [
+"veena",
+"What comes next? Drag the right fruit into the empty spot."
+],
+"e_right": [
+"evan",
+"Orange! Strawberry, orange, strawberry, orange!"
+],
+"v_which": [
+"veena",
+"Math question! What comes after that orange? Tap it!"
+],
+"v_yes": [
+"veena",
+"Strawberry! The pattern keeps repeating."
+]
+},
+"ep201": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred one. Add it up!"
+],
+"a_gadget": [
+"aama",
+"Number fact! You can count on from the bigger number. Three... four, five! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. Adding means putting groups together and counting them all."
+],
+"a_badge": [
+"aama",
+"You earned the Super Adder Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Anvi! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Count slowly and touch each thing. Slow counting is smart counting."
+],
+"case": [
+"anvi",
+"Today's lesson. Three cars plus two cars. How many cars?"
+],
+"e_cars": [
+"evan",
+"Three cars here, and two cars there!"
+],
+"n_count": [
+"anvi",
+"Slide to count them all together!"
+],
+"e_five": [
+"evan",
+"One, two, three, four, five! Five cars!"
+],
+"n_which": [
+"anvi",
+"Math question! What is three plus two? Tap it!"
+],
+"n_yes": [
+"anvi",
+"Five! Three plus two makes five."
+]
+},
+"ep202": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred two. Take away!"
+],
+"a_gadget": [
+"aama",
+"Number fact! Five take away two leaves three. Try it with your fingers! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. Taking away makes a group smaller. Count what's left."
+],
+"a_badge": [
+"aama",
+"You earned the Take Away Star Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Share treats fairly, and say thank you when someone shares."
+],
+"case": [
+"sanvi",
+"Today's lesson. There are five strawberries. Evan wants two."
+],
+"s_take": [
+"sanvi",
+"Drag two strawberries to Evan's bowl."
+],
+"e_three": [
+"evan",
+"Yum! Now there are three left on the plate."
+],
+"s_which": [
+"sanvi",
+"Math question! Five take away two is what? Tap it!"
+],
+"s_yes": [
+"sanvi",
+"Three! Five take away two leaves three."
+]
+},
+"ep203": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred three. Shapes everywhere!"
+],
+"a_gadget": [
+"aama",
+"Number fact! A wheel is a circle, a window can be a square, and a roof can be a triangle! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. Circles are round, squares have four equal sides, and triangles have three sides."
+],
+"a_badge": [
+"aama",
+"You earned the Shape Spotter Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, Evan and Baba! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Look for shapes on your walk, with a grown-up holding your hand."
+],
+"case": [
+"baba",
+"Today's lesson. Let's find shapes!"
+],
+"b_match": [
+"baba",
+"Drag the ball to the circle, the block to the square, and the yellow triangle to the triangle."
+],
+"e_shapes": [
+"evan",
+"Circle, square, triangle! Shapes are everywhere!"
+],
+"b_which": [
+"baba",
+"Math question! How many sides does a triangle have? Tap it!"
+],
+"b_yes": [
+"baba",
+"Three! Tri means three."
+]
+},
+"ep204": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred four. Shopping day!"
+],
+"a_gadget": [
+"aama",
+"Number fact! Fifty cents plus twenty five cents is seventy five cents! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, math stars. Add up the prices before you buy, and check that you have enough."
+],
+"a_badge": [
+"aama",
+"You earned the Money Master Badge! Money and Numbers is complete! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super math, everybody! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Stay close to your grown-up in stores. If you get lost, find a store worker."
+],
+"case": [
+"kestrel",
+"Today's lesson. Evan has seventy five cents. Let's go shopping!"
+],
+"k_buy": [
+"kestrel",
+"Drag the toy car and the crayon to the cash register."
+],
+"e_bought": [
+"evan",
+"Fifty cents and twenty five cents! I spent all seventy five cents!"
+],
+"k_which": [
+"kestrel",
+"Math question! Did Evan have just enough money? Tap it!"
+],
+"k_yes": [
+"kestrel",
+"Just right! Fifty plus twenty five is exactly seventy five."
+]
 }
 };
