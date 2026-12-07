@@ -700,6 +700,13 @@
       b.onclick = () => { location.hash = 'ep-' + e.n; };
       g.appendChild(b);
     });
+    /* season shortcuts and a Keep playing button */
+    const j = $('jump'); if(j){ j.innerHTML = '';
+      g.querySelectorAll('.season').forEach((h, i) => { const b = document.createElement('button'); b.textContent = 'Season ' + (i + 1);
+        b.onclick = () => { const m = $('menu'); m.scrollTo({ top:h.offsetTop - (m.querySelector('.sitenav').offsetHeight || 0) - 8, behavior:'smooth' }); }; j.appendChild(b); }); }
+    const cb = $('contBtn'); if(cb){ let nx = EPISODES[0];
+      try{ nx = EPISODES.find(x => localStorage.getItem('ea_done_' + x.n) !== '1') || EPISODES[0]; }catch(err){}
+      cb.textContent = '▶ Keep playing: Episode ' + nx.n; cb.onclick = () => { location.hash = 'ep-' + nx.n; }; }
   }
   function route(){
     const m = (location.hash || '').match(/^#ep-(\d+)(-auto)?$/);

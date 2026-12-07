@@ -64,6 +64,12 @@
   .heroes{display:flex;justify-content:center;align-items:flex-end;gap:2cqw;margin:1cqw 0 2cqw}
 
   #menu{position:absolute;inset:0;z-index:6;background:linear-gradient(#FDF7EC,#EEF6F3);overflow-y:auto;-webkit-overflow-scrolling:touch}
+  #menu .sitenav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:1cqw;justify-content:safe center;padding:2.2cqw 3cqw;background:#24324A;box-shadow:0 .8cqw 1.6cqw rgba(0,0,0,.12)}
+  #menu .sitenav a{flex:0 0 auto;white-space:nowrap;color:#fff;text-decoration:none;font-weight:700;font-size:2.75cqw;padding:1.1cqw 1.7cqw;border-radius:5cqw;background:rgba(255,255,255,.12)}
+  #menu .sitenav a.on{background:#FFC400;color:#24324A}
+  #menu .jump{display:flex;gap:1.6cqw;overflow-x:auto;padding:1cqw 5cqw 2cqw;-webkit-overflow-scrolling:touch}
+  #menu .jump button{flex:0 0 auto;border:.5cqw solid #2F6FD6;background:#fff;color:#2F6FD6;font-weight:700;font-size:3.2cqw;padding:1.2cqw 2.8cqw;border-radius:5cqw;font-family:inherit;cursor:pointer}
+  #menu .cont{display:block;margin:0 5cqw 1cqw;width:calc(100% - 10cqw);border:none;background:#2FBF71;color:#fff;font-weight:700;font-size:4.6cqw;padding:2.6cqw;border-radius:5cqw;box-shadow:0 1cqw 0 #1E9457;font-family:inherit;cursor:pointer}
   #menu .top{display:flex;align-items:center;gap:3cqw;padding:5cqw 5cqw 2cqw}
   #menu .top img{height:26cqw}
   #menu .brand h1{font-size:8.5cqw;margin:0}
@@ -191,10 +197,13 @@
 </div>
 
 <div id="menu">
+  <nav class="sitenav" aria-label="Site"><a href="/">🏡 Home</a><a href="/play/#home" class="on">Play</a><a href="/episodes/">Episodes</a><a href="/watch.html">Watch</a><a href="/crew.html">Crew</a><a href="/grown-ups.html">Grown-Ups</a></nav>
   <div class="top">
     <img src="evan.webp" alt="Evan"><img src="aama.webp" alt="Aama" style="height:21cqw">
     <div class="brand"><h1>Evan &amp; Aama</h1><p>Little hands can fix big things</p></div>
   </div>
+  <button class="cont" id="contBtn">▶ Keep playing</button>
+  <div class="jump" id="jump"></div>
   <div class="grid" id="grid"></div>
 </div>
 </div>
@@ -209,7 +218,7 @@
 <script src="lines.js?v=1796016000"></script>
 <script src="scene1.js?v=1796016000"></script>
 <script src="faces.js?v=1796016000"></script>
-<script src="engine.js?v=1797300000"></script>
+<script src="engine.js?v=1797400000"></script>
 <script src="episodes.js?v=1797000000"></script>
 <script src="episodes2.js?v=1797000000"></script>
 <script src="episodes3.js?v=1796016000"></script>
