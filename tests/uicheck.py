@@ -6,6 +6,7 @@ Checks per episode:
   * start card shows, Play works, controls hidden on cards and shown during play
   * control buttons sit fully on screen, never on top of the picture, never on each other
   * pause shows the Paused card, Keep going resumes
+  * drag and slider steps (seasons 12 on): drag starts on the game and the piece is dragged to its spot
   * every tap target: ring inside the picture, not under the speech bubble or a control,
     and a real click at its center lands on the game (not on a button or the bubble)
   * the episode reaches the end card; Next episode is fully visible and opens the next episode
@@ -17,7 +18,7 @@ from playwright.async_api import async_playwright
 VPS = {'phone': (390, 844), 'full': (1920, 1080), 'small': (820, 560)}
 import os
 URL = os.environ.get('UICHECK_URL', 'http://localhost:8766/index.html')
-LAST = 132
+LAST = 0  # read from the game (window.EPISODES) when the run starts
 
 GEOM = """() => {
   const R = e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; };
@@ -41,6 +42,11 @@ STATE = """() => {
       return { id: t.id, ok: t.ok, rect: [a[0], a[1], b[0], b[1]], c, top: top ? (top.id || top.getAttribute('class') || top.tagName) : null,
         inSvg: !!(top && svg.contains(top)) };
     });
+  }
+  out.drag = null;
+  if(window.__drag && window.__drag.length){
+    out.drag = window.__drag.map(d => { const f = pt(d.from[0], d.from[1]); const top = document.elementFromPoint(f[0], f[1]);
+      return { id: d.id, ok: d.ok, f, t: d.to ? pt(d.to[0], d.to[1]) : null, inSvg: !!(top && svg.contains(top)), top: top ? (top.id || top.getAttribute('class') || top.tagName) : null }; });
   }
   return out;
 }"""
@@ -126,6 +132,21 @@ async def full_run(ctx, n):
                 if sig == last_sig:
                     await pg.wait_for_timeout(700)
                 last_sig = sig
+            elif s.get('drag'):
+                pick = next((d for d in s['drag'] if d['ok']), None)
+                if pick:
+                    sig = json.dumps(s['drag'])
+                    if not pick['inSvg']: issues.append(f"drag of {pick['id']} starts on {pick['top']}, not the game")
+                    await pg.mouse.move(*pick['f']); await pg.mouse.down()
+                    for k in range(1, 13):
+                        await pg.mouse.move(pick['f'][0] + (pick['t'][0] - pick['f'][0]) * k / 12, pick['f'][1] + (pick['t'][1] - pick['f'][1]) * k / 12)
+                        await pg.wait_for_timeout(30)
+                    await pg.mouse.up(); clicks += 1
+                    await pg.wait_for_timeout(700)
+                    if sig == last_sig: await pg.wait_for_timeout(700)
+                    last_sig = sig
+                else:
+                    await pg.wait_for_timeout(250)
             else:
                 await pg.wait_for_timeout(250)
         else:
@@ -179,12 +200,16 @@ async def nav_run(ctx, n):
         await pg.close()
 
 async def main():
-    vp = sys.argv[1]; eps = [int(x) for x in sys.argv[2:]] or list(range(1, LAST + 1))
-    mode = 'full'
-    if eps and eps[0] == 0: mode = 'nav'; eps = eps[1:] or list(range(1, LAST + 1))
-    w, h = VPS[vp]
+    global LAST
+    vp = sys.argv[1]; w, h = VPS[vp]
     async with async_playwright() as p:
         b = await p.chromium.launch(args=['--autoplay-policy=no-user-gesture-required'])
+        pg0 = await b.new_page(); await pg0.goto(URL)
+        await pg0.wait_for_function('window.EPISODES && window.EPISODES.length')
+        LAST = await pg0.evaluate('Math.max(...window.EPISODES.map(e => e.n))'); await pg0.close()
+        eps = [int(x) for x in sys.argv[2:]] or list(range(1, LAST + 1))
+        mode = 'full'
+        if eps and eps[0] == 0: mode = 'nav'; eps = eps[1:] or list(range(1, LAST + 1))
         sem = asyncio.Semaphore(6)
         async def one(n):
             async with sem:
