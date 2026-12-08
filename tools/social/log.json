@@ -71,5 +71,16 @@
   "li": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-08",
+  "q": "What kind of key can climb the temple stairs?",
+  "a": "A mon-KEY!",
+  "ep": "The Monkey Temple",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
