@@ -46,10 +46,31 @@ for p in pages:
     open(p, "w", encoding="utf-8").write(s)
 
 today = date.today().isoformat()
+# Real change dates: a page's lastmod moves only when its content changes, so search engines
+# trust the dates and crawl new or edited episodes first (Dec 8, 2026).
+import hashlib
+STATE = "tools/seo_state.json"
+prev = {}
+if os.path.exists(STATE):
+    prev = json.load(open(STATE))
+else:  # first run: seed from the dates already published in sitemap.xml
+    if os.path.exists("sitemap.xml"):
+        for loc, lm in re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", open("sitemap.xml").read()):
+            prev[loc] = {"hash": None, "lastmod": lm}
+state = {}
+for p in pages:
+    u = url_for(p)
+    h = hashlib.md5(open(p, "rb").read()).hexdigest()
+    old = prev.get(u)
+    if old and (old.get("hash") in (None, h)):
+        state[u] = {"hash": h, "lastmod": old["lastmod"]}
+    else:
+        state[u] = {"hash": h, "lastmod": today}
+json.dump(state, open(STATE, "w"), indent=0, sort_keys=True)
 def pri(p):
     return "1.0" if p == "index.html" else "0.8" if p.endswith("index.html") or p == "watch.html" else "0.6"
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + "\n".join(f"<url><loc>{url_for(p)}</loc><lastmod>{today}</lastmod><priority>{pri(p)}</priority></url>" for p in pages)
+    + "\n".join(f"<url><loc>{url_for(p)}</loc><lastmod>{state[url_for(p)]["lastmod"]}</lastmod><priority>{pri(p)}</priority></url>" for p in pages)
     + "\n</urlset>\n")
 open("robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
 print(f"seo: {len(pages)} pages, sitemap written")
