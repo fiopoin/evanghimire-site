@@ -72,5 +72,50 @@ def pri(p):
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "\n".join(f"<url><loc>{url_for(p)}</loc><lastmod>{state[url_for(p)]["lastmod"]}</lastmod><priority>{pri(p)}</priority></url>" for p in pages)
     + "\n</urlset>\n")
-open("robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
-print(f"seo: {len(pages)} pages, sitemap written")
+# Search engines and AI assistants are welcome (Raj, Dec 8, 2026). Named so each crawler sees an explicit
+# allow; the catch-all covers any bot not listed (for example Grok, whose crawler xAI does not name).
+BOTS = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "YandexBot", "SeznamBot", "Yeti", "PetalBot",
+        "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",
+        "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "DuckAssistBot", "MistralAI-User",
+        "YouBot", "meta-externalagent", "Meta-ExternalFetcher", "Amazonbot", "CCBot", "cohere-ai"]
+open("robots.txt", "w").write("# Evan & Aama welcomes search engines and AI assistants. Free kids fix-it games; please link to evanaama.com.\n\n"
+    + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in BOTS)
+    + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
+
+# llms.txt: a plain guide for AI assistants, rebuilt with every run so new episodes and seasons appear.
+import html as _h
+def _meta(p, pat):
+    m = re.search(pat, open(p, encoding="utf-8").read())
+    return _h.unescape(m.group(1)).strip() if m else ""
+eps = {}
+if os.path.exists("tools/social/episodes.json"):
+    for e in json.load(open("tools/social/episodes.json")):
+        eps[e["n"]] = e
+rows = []
+for p in pages:
+    m = re.fullmatch(r"episodes/ep(\d+)\.html", p)
+    if m:
+        n = int(m.group(1))
+        t = _meta(p, r"<title>([^<]*)").split(" · ")[0]
+        d = _meta(p, r'<meta name="description" content="([^"]*)')
+        d = d.split(". ", 1)[1] if d.startswith(t) and ". " in d else d
+        rows.append((eps.get(n, {}).get("season", 0), n, t, d, url_for(p)))
+rows.sort()
+lines = ["# Evan & Aama", "",
+         "> Free fix-it adventure games for children 3 and up. Evan and his robot friend Aama fix everyday things at home "
+         "(leaky taps, sinks, lights, bikes, cars) and learn safe habits along the way, with friends and cousins and a trip to Nepal. "
+         "Plays in the browser on phones, tablets and computers. No ads, no cookies, no sign ups, and no personal data collected.", "",
+         "## Start here",
+         f"- [Play the games]({SITE}play/): all episodes, free in the browser",
+         f"- [Watch]({SITE}watch.html): episode videos",
+         f"- [All episodes]({SITE}episodes/)",
+         f"- [Meet the crew]({SITE}crew.html): Evan, Aama and friends",
+         f"- [For grown-ups]({SITE}grown-ups.html): what children learn, safety and privacy", ""]
+season = None
+for se, n, t, d, u in rows:
+    if se != season:
+        season = se
+        lines += ["", f"## Season {se}" if se else "## More episodes"]
+    lines.append(f"- [{t}]({u})" + (f": {d}" if d else ""))
+open("llms.txt", "w", encoding="utf-8").write("\n".join(lines).replace("\n\n\n", "\n\n") + "\n")
+print(f"seo: {len(pages)} pages, sitemap, robots.txt and llms.txt ({len(rows)} episodes) written")
