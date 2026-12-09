@@ -1,6 +1,6 @@
 # Evan & Aama daily joke post
 
-One kids joke graphic a day, every day of the year, on the Evan & Aama Instagram, Facebook Page and LinkedIn Page.
+One kids joke graphic a day, every day of the year, on the Evan & Aama Instagram (@evanandaama), Facebook Page, LinkedIn Page (evan-aama) and X (@evanaama, posted through Buffer once that account is connected there). X gets a shorter text under 280 characters.
 
 - `make_post.py spec.json out.png` renders a 1080x1350 post and prints `LAYOUT WARNING` lines if text or characters overlap or leave the canvas.
 - `make_story.py spec.json post.png story.png` turns the post into a 1080x1920 story image (post framed in the safe zone, spec bg and confetti around it). Stories go to Instagram at the same time as the feed post; Facebook gets them through Instagram's "Share your story to Facebook" setting.
