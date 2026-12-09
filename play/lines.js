@@ -12196,5 +12196,1097 @@ window.LINES={
 "kestrel",
 "Just right! Fifty plus twenty five is exactly seventy five."
 ]
+},
+"ep205": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred five. Season eighteen. Welcome to Big Feelings at Play! Ori wins the race."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Everybody feels disappointed when they lose. Even grown-ups! The feeling gets smaller when you name it. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Name the feeling, take a big balloon breath, then pick a kind thing to do."
+],
+"a_badge": [
+"aama",
+"You earned the Good Sport Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Stretch and drink water before you run, and stop to rest if anything hurts."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"orion",
+"Evan, let's race to the finish line! Ready?"
+],
+"o_ready": [
+"orion",
+"Drag the green flag to the start line, and we'll go!"
+],
+"o_go": [
+"orion",
+"Ready, set, go!"
+],
+"o_won": [
+"orion",
+"Yes! I won! That was so fast!"
+],
+"e_lost": [
+"evan",
+"Oh. I lost. I really wanted to win."
+],
+"a_meter": [
+"aama",
+"Let's find the feeling. Slide the feelings meter to how Evan feels. Is it disappointed?"
+],
+"e_name": [
+"evan",
+"I feel disappointed."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body, Evan?"
+],
+"e_body": [
+"evan",
+"My tummy feels heavy, and my face feels hot."
+],
+"e_calm": [
+"evan",
+"I feel a little better now."
+],
+"a_which": [
+"aama",
+"What is a kind thing Evan can do now? Tap it!"
+],
+"e_good": [
+"evan",
+"Good game, Ori! You were really fast."
+],
+"o_thanks": [
+"orion",
+"Thanks, Evan! You were fast too. Want to race again?"
+]
+},
+"ep206": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred six. Kes's soccer game."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! When a friend feels sad, just being next to them helps. You don't have to fix it! Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Look at your friend's face and body to find their feeling. Then be kind."
+],
+"a_badge": [
+"aama",
+"You earned the Cheer Up Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Kes! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Wear shin guards for soccer, and drink water at half time."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath together with Kes. Slide slowly to fill the balloon."
+],
+"case": [
+"kestrel",
+"Evan! It's my soccer game. Our team needs one more goal!"
+],
+"k_pass": [
+"kestrel",
+"Drag the ball to me, and I'll kick it in the goal!"
+],
+"k_kick": [
+"kestrel",
+"Here I go! Kick!"
+],
+"k_miss": [
+"kestrel",
+"Oh no. I missed the goal. Now our team lost."
+],
+"e_see": [
+"evan",
+"Aama, Kes looks sad."
+],
+"a_meter": [
+"aama",
+"Let's help Evan find Kes's feeling. Slide the feelings meter. Is she sad?"
+],
+"e_name": [
+"evan",
+"Kes feels sad."
+],
+"a_body": [
+"aama",
+"How can you tell, Evan?"
+],
+"e_body": [
+"evan",
+"Her shoulders are down, and her eyes look wet."
+],
+"e_calm": [
+"kestrel",
+"That helped a little bit."
+],
+"a_which": [
+"aama",
+"What is a kind thing Evan can say to Kes? Tap it!"
+],
+"e_good": [
+"evan",
+"You tried really hard, Kes. Everybody misses sometimes. Want to practice kicking with me?"
+],
+"k_thanks": [
+"kestrel",
+"Yes! Thanks, Evan. I feel better now."
+]
+},
+"ep207": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred seven. Who dropped the ball?"
+],
+"a_gadget": [
+"aama",
+"Feelings fact! When we feel mad, we want someone to blame. Mad is okay. Blaming hurts our friends. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Name the feeling, take a big balloon breath, then use kind words."
+],
+"a_badge": [
+"aama",
+"You earned the Team Player Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Himu! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Play ball games on soft grass, away from windows and the street."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"himu",
+"Evan, let's keep the beach ball up! Ten hits in a row, and our team wins!"
+],
+"h_tap": [
+"himu",
+"Tap the ball to hit it up!"
+],
+"h_miss": [
+"himu",
+"Oops! I dropped it!"
+],
+"e_blame": [
+"evan",
+"Himu! You dropped the ball! It's all your fault!"
+],
+"h_sad": [
+"himu",
+"I didn't mean to."
+],
+"a_stop": [
+"aama",
+"Wait, Evan. Your face is red. Let's find the feeling first."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter to how Evan feels. Is it mad?"
+],
+"e_name": [
+"evan",
+"I feel mad."
+],
+"a_body": [
+"aama",
+"Where do you feel mad in your body?"
+],
+"e_body": [
+"evan",
+"My hands are tight, and my heart is going fast."
+],
+"e_calm": [
+"evan",
+"My hands feel soft again."
+],
+"a_team": [
+"aama",
+"A team wins together and loses together. Nobody drops the ball on purpose."
+],
+"a_which": [
+"aama",
+"What can Evan say to Himu now? Tap it!"
+],
+"e_good": [
+"evan",
+"Sorry, Himu. We're a team. Let's try again!"
+],
+"h_thanks": [
+"himu",
+"Okay! This time we'll get to ten!"
+]
+},
+"ep208": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred eight. Not picked yet."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Everybody feels left out sometimes. Remember that feeling, and you'll know when to invite someone in. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When you feel left out, say how you feel. When you see someone alone, invite them in."
+],
+"a_badge": [
+"aama",
+"You earned the Invite In Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Veena and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! When you play tag, tag softly with your hand, and never push."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"veena",
+"We're playing tag! First, let's set up the safe base."
+],
+"v_cones": [
+"veena",
+"Drag the cones to make the safe base."
+],
+"v_pick": [
+"veena",
+"Okay, teams! I pick Ori, Kes, and Aan. Evan, um, not yet."
+],
+"e_left": [
+"evan",
+"Everybody got picked but me."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Does Evan feel left out?"
+],
+"e_name": [
+"evan",
+"I feel left out."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My throat feels tight, and I want to hide."
+],
+"e_calm": [
+"evan",
+"Breathing helped. I can tell Veena how I feel."
+],
+"e_tell": [
+"evan",
+"Veena, I felt left out when you didn't pick me."
+],
+"v_sorry": [
+"veena",
+"Oh, Evan, I'm sorry! You're on my team. Come on!"
+],
+"m_alone": [
+"myra",
+"Hi. I'm just sitting here. Nobody asked me to play."
+],
+"a_which": [
+"aama",
+"Myra is sitting all alone. What can Evan do? Tap it!"
+],
+"e_good": [
+"evan",
+"Myra, come play with us! You can be on our team."
+],
+"m_thanks": [
+"myra",
+"Really? Yay! Thanks, Evan!"
+]
+},
+"ep209": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred nine. I can't jump it yet."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Your brain grows stronger every time you practice something hard. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When something is hard, name the feeling, breathe, and say, I can't do it yet."
+],
+"a_badge": [
+"aama",
+"You earned the Not Yet Power Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Jump rope on flat ground in sneakers, with lots of space around you."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"sanvi",
+"Evan, let's learn to jump rope! Hop over the rope when it comes down to your toes."
+],
+"s_tap": [
+"sanvi",
+"Tap Evan to jump!"
+],
+"s_oops": [
+"sanvi",
+"Oops, the rope caught your feet. Try again!"
+],
+"e_frus": [
+"evan",
+"I can't do it! This is too hard!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan frustrated?"
+],
+"e_name": [
+"evan",
+"I feel frustrated."
+],
+"a_body": [
+"aama",
+"Where do you feel frustrated in your body?"
+],
+"e_body": [
+"evan",
+"My arms feel stiff, and I want to throw the rope."
+],
+"e_calm": [
+"evan",
+"My arms feel loose now."
+],
+"a_yet": [
+"aama",
+"Here is a magic word, Evan. Yet."
+],
+"a_which": [
+"aama",
+"What can Evan tell himself? Tap it!"
+],
+"e_good": [
+"evan",
+"I can't do it yet. But I'm learning!"
+],
+"s_again": [
+"sanvi",
+"That's the spirit! Watch the rope. Tap when it comes to your toes."
+],
+"s_jump": [
+"sanvi",
+"Now jump! Tap Evan!"
+],
+"e_did": [
+"evan",
+"I did it! Three jumps in a row!"
+],
+"s_proud": [
+"sanvi",
+"You kept trying. That's how everybody learns!"
+]
+},
+"ep210": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred ten. The big climb."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Feeling proud of small steps gives you energy to try again. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Listen to your body, rest when it says stop, and be proud of every step."
+],
+"a_badge": [
+"aama",
+"You earned the Brave Climber Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Climb only with a harness or soft mats, and a grown-up watching."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Rest your arms, and take a balloon breath. Slide slowly to fill the balloon."
+],
+"case": [
+"myra",
+"Evan, welcome to the climbing wall! I'll show you how."
+],
+"m_holds": [
+"myra",
+"Drag the new holds onto the wall to make your path."
+],
+"m_rope": [
+"myra",
+"The rope and harness keep you safe. Up you go!"
+],
+"e_stuck": [
+"evan",
+"I'm halfway up! But my arms are shaking."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan tired?"
+],
+"e_name": [
+"evan",
+"I feel tired. And a little bit scared."
+],
+"a_body": [
+"aama",
+"Your body is talking to you. What is it saying?"
+],
+"e_body": [
+"evan",
+"My arms are wobbly. They say, rest, please."
+],
+"e_calm": [
+"evan",
+"My arms feel better now."
+],
+"a_rest": [
+"aama",
+"When your body says stop, it's smart to come down and rest. Down you go, slowly."
+],
+"a_which": [
+"aama",
+"Evan climbed halfway! What can he say? Tap it!"
+],
+"e_good": [
+"evan",
+"I'm proud of me! I climbed halfway. Next time, maybe more!"
+],
+"m_proud": [
+"myra",
+"My first time, I only got to the blue hold! Every step counts."
+]
+},
+"ep211": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred eleven. Board game blowup."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Taking a break is a strong choice. Your body calms down, and the game will still be there. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When a game makes you mad, name it, take a break, then come back."
+],
+"a_badge": [
+"aama",
+"You earned the Cool Down Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Ruby! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Keep small game pieces away from babies. They can choke on them."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"When mad gets big, take a break. Slide slowly to fill the balloon."
+],
+"case": [
+"ruby",
+"Evan, let's play snakes and ladders!"
+],
+"r_roll": [
+"ruby",
+"You go first! Tap the dice."
+],
+"e_yay": [
+"evan",
+"A ladder! Up I go! I'm winning!"
+],
+"r_again": [
+"ruby",
+"Your turn again. Tap the dice!"
+],
+"e_snake": [
+"evan",
+"Oh no, a snake! I slid all the way down!"
+],
+"r_win": [
+"ruby",
+"I rolled a six. I reached the top. I win!"
+],
+"e_mad": [
+"evan",
+"No fair! I want to flip the whole board!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan mad?"
+],
+"e_name": [
+"evan",
+"I feel mad."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My face is hot, and my hands want to grab."
+],
+"e_calm": [
+"evan",
+"Okay. The mad feels smaller now."
+],
+"a_which": [
+"aama",
+"What can Evan do now? Tap it!"
+],
+"e_good": [
+"evan",
+"Good game, Ruby. Can we play again after a snack break?"
+],
+"r_thanks": [
+"ruby",
+"Sure! Maybe you'll get the ladders next time."
+]
+},
+"ep212": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twelve. Scared of the deep end."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Fear is your body trying to keep you safe. Small steps show it you're okay. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Brave means scared and trying, one small step at a time."
+],
+"a_badge": [
+"aama",
+"You earned the Brave Swimmer Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and San! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Only swim when a grown-up is watching, and stay where they can reach you."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"sanvi",
+"Evan, want to try the deep end today? I'll be right there with you."
+],
+"e_no": [
+"evan",
+"The water looks so deep. I don't want to!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan scared?"
+],
+"e_name": [
+"evan",
+"I feel scared."
+],
+"a_body": [
+"aama",
+"Where do you feel scared in your body?"
+],
+"e_body": [
+"evan",
+"My knees are wobbly, and my tummy has butterflies."
+],
+"e_calm": [
+"evan",
+"My butterflies are calmer now."
+],
+"a_brave": [
+"aama",
+"Here is a secret. Brave doesn't mean not scared. Brave means scared and trying, a little bit at a time."
+],
+"a_which": [
+"aama",
+"What is a brave and safe choice? Tap it!"
+],
+"e_good": [
+"evan",
+"I'll try one step with San."
+],
+"s_steps": [
+"sanvi",
+"Slide to walk down the steps with me. One step at a time."
+],
+"e_did": [
+"evan",
+"I'm in the deep end, holding the edge! I was scared, and I did it!"
+],
+"s_proud": [
+"sanvi",
+"That's what brave looks like, Evan!"
+]
+},
+"ep213": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirteen. Playing fair."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Calm words work better than yelling. People listen more when you speak slowly. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When something isn't fair, breathe first, then speak up with calm words."
+],
+"a_badge": [
+"aama",
+"You earned the Fair Play Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Ori! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Watch out for the bouncing ball, and play away from cars."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"orion",
+"Evan, let's take turns shooting hoops!"
+],
+"o_shot": [
+"orion",
+"You go first. Drag the ball to the hoop!"
+],
+"e_score": [
+"evan",
+"I made it!"
+],
+"o_mine": [
+"orion",
+"My turn!"
+],
+"o_again": [
+"orion",
+"My turn again!"
+],
+"o_more": [
+"orion",
+"And again!"
+],
+"e_unfair": [
+"evan",
+"Hey! Ori keeps taking my turn. That's not fair!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan upset?"
+],
+"e_name": [
+"evan",
+"I feel upset. It's not fair."
+],
+"a_body": [
+"aama",
+"Where do you feel upset in your body?"
+],
+"e_body": [
+"evan",
+"My chest feels tight, and I want to yell."
+],
+"e_calm": [
+"evan",
+"I'm calm enough to use my words now."
+],
+"a_which": [
+"aama",
+"How can Evan speak up? Tap it!"
+],
+"e_good": [
+"evan",
+"Ori, you had three turns. It's my turn now, please."
+],
+"o_sorry": [
+"orion",
+"Oh! You're right, Evan. Sorry. Your turn!"
+]
+},
+"ep214": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred fourteen. The trophy for everyone."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Being happy for a friend makes your own heart feel bigger. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When you feel jealous, name it, breathe, and cheer for your friend."
+],
+"a_badge": [
+"aama",
+"You earned the Happy for You Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Ruby! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Hold trophies with two hands. Metal edges can be sharp."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"ruby",
+"Soccer season is over! Time for the trophy party!"
+],
+"a_award": [
+"aama",
+"The Star Player trophy goes to, Ruby!"
+],
+"r_wow": [
+"ruby",
+"Me? Wow! Thank you!"
+],
+"e_jeal": [
+"evan",
+"Ruby got the big trophy. I wanted it."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan jealous?"
+],
+"e_name": [
+"evan",
+"I feel jealous."
+],
+"a_body": [
+"aama",
+"Where do you feel jealous in your body?"
+],
+"e_body": [
+"evan",
+"My face is frowning, and my tummy feels twisty."
+],
+"e_calm": [
+"evan",
+"My tummy feels calmer."
+],
+"a_both": [
+"aama",
+"You can feel jealous and still be happy for your friend. Both feelings fit in your heart."
+],
+"a_which": [
+"aama",
+"What can Evan say to Ruby? Tap it!"
+],
+"e_good": [
+"evan",
+"Congrats, Ruby! You scored so many goals."
+],
+"r_thanks": [
+"ruby",
+"Thanks, Evan! You passed me the ball for lots of them!"
+],
+"a_medals": [
+"aama",
+"And every player gets a team medal! Drag the medals to Ruby and Evan."
+],
+"e_team": [
+"evan",
+"We all get one! Go team!"
+]
+},
+"ep215": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred fifteen. Too excited!"
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Excited is a great feeling! A calm body can still be happy inside. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Big happy feelings need calm bodies too. Breathe, slow down, and check on your friends."
+],
+"a_badge": [
+"aama",
+"You earned the Calm Body Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Aan! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Look around you before you run, so you don't bump into anyone."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"anvi",
+"Evan, take a shot at the goal!"
+],
+"an_shoot": [
+"anvi",
+"Drag the ball into the goal!"
+],
+"e_score": [
+"evan",
+"Goal! I scored! Woohoo!"
+],
+"an_oops": [
+"anvi",
+"Whoa, Evan! You knocked over my cones!"
+],
+"a_meter": [
+"aama",
+"Happy feelings can get really big too. Slide the feelings meter. Is Evan super excited?"
+],
+"e_name": [
+"evan",
+"I feel super excited!"
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My legs want to run, and I can't stop jumping!"
+],
+"e_calm": [
+"evan",
+"My body is slowing down. I'm still happy inside."
+],
+"a_which": [
+"aama",
+"What can Evan do now? Tap it!"
+],
+"e_good": [
+"evan",
+"Sorry, Aan! Let me help you."
+],
+"an_cones": [
+"anvi",
+"Drag the cones back up, please."
+],
+"an_thanks": [
+"anvi",
+"Thanks, Evan! And that was a great goal!"
+]
+},
+"ep216": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred sixteen. School field day. The season finale!"
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Everyone has big feelings at field day. Using your feelings tools gets easier every time. Beep boop!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. What's the feeling? Where is it in your body? Balloon breath. Then do the kind thing."
+],
+"a_badge": [
+"aama",
+"You earned the Feelings Champion Badge! Beep boop!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Ruby, Himu and Myra! And you too! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Wear sunscreen and a hat on field day, and drink water between races."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Show me your balloon breath, Evan! Slide slowly to fill the balloon."
+],
+"case": [
+"ruby",
+"It's School Field Day, Evan! Let's do every race!"
+],
+"h_race": [
+"himu",
+"Sack race, Evan! Hop, hop, hop to the finish!"
+],
+"h_win": [
+"himu",
+"I won the sack race!"
+],
+"e_sad": [
+"evan",
+"I came second. I know! I'll name my feeling."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. What is Evan's feeling?"
+],
+"e_name": [
+"evan",
+"I feel disappointed."
+],
+"e_good1": [
+"evan",
+"Good race, Himu!"
+],
+"r_tug": [
+"ruby",
+"Tug of war! Our team against the big kids!"
+],
+"r_pull": [
+"ruby",
+"Slide to pull the rope with us! Pull, pull, pull!"
+],
+"e_yay": [
+"evan",
+"We did it together!"
+],
+"m_drop": [
+"myra",
+"I dropped my egg in the egg and spoon race. Now I'm out."
+],
+"a_which": [
+"aama",
+"Myra is sad. Use your kind skills, Evan! Tap it!"
+],
+"e_good": [
+"evan",
+"Myra, I came second too. Want to do the three legged race with me?"
+],
+"m_thanks": [
+"myra",
+"Yes! Thanks, Evan!"
+],
+"a_season": [
+"aama",
+"Evan, you used every feelings tool today. You named it, you breathed, and you were kind!"
+]
 }
 };
