@@ -16,7 +16,11 @@ Spec keys:
   tryit    one question kids can answer or try at home
   art      SVG fragment on a 1080x1350 canvas (a big hand-drawn picture of the invention),
            kept between y 300 and y 700 and left of x 680; characters go on the right
-  imgs     list of [cast_name, x, y, width] from cast/
+  imgs     list of [cast_name, x, y, width] from cast/ (only when there is no photo)
+  photo    optional path (repo relative) to a time travel scene image of Evan and Aama
+           at the place and year, made with Google Flow's free image model from the
+           saved Evan and Aama characters. When set, it fills a framed panel under the
+           title and replaces art and imgs; facts run full width under it.
   sources  list of URLs the facts were checked against (not drawn; kept for the log)
 Prints LAYOUT WARNING lines when something overlaps or leaves the canvas.
 """
@@ -30,6 +34,12 @@ def html(p):
     F = HERE + '/fonts'
     imgs = ''.join(f'<img class="cast" src="{HERE}/cast/{n}.png" style="position:absolute;left:{x}px;top:{y}px;width:{w}px">' for n, x, y, w in p.get('imgs', []))
     facts = ''.join(f'<div class="f">{f}</div>' for f in p['facts'])
+    photo = p.get('photo')
+    if photo:
+        src = os.path.join(os.path.dirname(os.path.dirname(HERE)), photo)
+        imgs = f'<img id="photo" src="{src}" style="position:absolute;left:56px;top:300px;width:968px;height:510px;object-fit:cover;object-position:center 45%;border:7px solid #1F2A44;border-radius:30px;box-shadow:10px 10px 0 #1F2A44;box-sizing:border-box">'
+        p = dict(p, art='')
+    fw = 968 if photo else 620
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Fredoka;font-weight:700;src:url({F}/fredoka-latin-700-normal.woff2)}}
 @font-face{{font-family:Fredoka;font-weight:600;src:url({F}/fredoka-latin-600-normal.woff2)}}
@@ -47,7 +57,7 @@ body{{margin:0}} #t span{{color:{p['accent']}}}
  <div style="font-family:Nunito;font-weight:800;font-size:22px;letter-spacing:2px;color:#A6DCCB">YEAR</div>
  <div id="yr" style="font-weight:700;font-size:{48 if len(str(p['year']))<=4 else 36}px;white-space:nowrap">{p['year']}</div></div>
 <div id="t" style="position:absolute;left:56px;right:270px;top:130px;font-weight:700;font-size:62px;line-height:1.05;color:{ink}">{p['title']}</div>
-<div id="facts" style="position:absolute;left:56px;width:620px;bottom:262px">{facts}</div>
+<div id="facts" style="position:absolute;left:56px;width:{fw}px;bottom:262px">{facts}</div>
 <div id="try" style="position:absolute;left:56px;right:56px;top:1104px;display:flex;justify-content:center">
  <div style="background:{p['accent']};color:#fff;border:6px solid #1F2A44;border-radius:30px;padding:14px 28px;font-weight:700;font-size:36px;line-height:1.1;text-align:center;transform:rotate(-1.5deg);box-shadow:8px 8px 0 #1F2A44">Try it: {p['tryit']}</div></div>
 <div id="foot" style="position:absolute;left:0;right:0;bottom:0;height:120px;background:#1F2A44;display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box">
@@ -61,6 +71,9 @@ CHECK = """() => {
   const w = [];
   const t = R('t'), fa = R('facts'), tr = R('try'), f = R('foot'), d = R('dial'), yr = R('yr'), wl = R('w');
   if (t.bottom > 340) w.push('title runs too low (' + Math.round(t.bottom) + 'px); shorten it');
+  const ph = document.getElementById('photo');
+  if (ph && (!ph.complete || !ph.naturalWidth)) w.push('photo missing: ' + ph.src);
+  if (ph && fa.top < ph.getBoundingClientRect().bottom + 14) w.push('facts run into the photo; shorten them or use two facts');
   if (fa.top < 700) w.push('facts too long, they climb into the picture (' + Math.round(fa.top) + 'px); shorten them or use two facts');
   const tb = document.querySelector('#try > div').getBoundingClientRect();
   if (tb.bottom > f.top - 6) w.push('Try it band touches the footer; shorten it');

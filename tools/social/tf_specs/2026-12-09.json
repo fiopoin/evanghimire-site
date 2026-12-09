@@ -6,12 +6,12 @@
  "year": "1903",
  "title": "Mary Anderson and the <span>windshield wiper</span>",
  "facts": [
-  "Snow covered a streetcar window in New York. The driver could not see!",
+  "Snow covered the streetcar window. The driver could not see!",
   "Mary drew a blade the driver could swing from inside with a handle.",
   "She got a patent for her idea in 1903."
  ],
  "tryit": "What would you invent to clear a foggy mirror?",
- "story_line": "Time travel every morning!",
+ "story_line": "Time travel every day!",
  "sources": [
   "https://lemelson.mit.edu/resources/mary-anderson",
   "https://www.history.com/this-day-in-history/mary-anderson-patents-windshield-wiper",
@@ -31,5 +31,6 @@
    460,
    200
   ]
- ]
+ ],
+ "photo": "social/timefixers/art/2026-12-09.jpg"
 }

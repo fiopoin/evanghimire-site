@@ -19,6 +19,7 @@ A second daily post: Evan and Aama time travel to watch a great invention, place
 
 - `make_timefixers.py spec.json out.png` renders the 1080x1350 post (TIME FIXERS badge, evanaama.com pill, year dial, title, 2 or 3 fact cards, a "Try it" question, cast on the right, footer "EVAN & AAMA TIME FIXERS"). It prints `LAYOUT WARNING` lines on any overlap.
 - `make_story.py spec.json post.png story.png` makes the story; set `"story_line": "Time travel every morning!"` in the spec.
+- Preferred look (Raj, Dec 9, 2026): a time travel scene picture of Evan and Aama at the place and year (spec key `photo`, file in `social/timefixers/art/YYYY-MM-DD.jpg`), made in Google Flow (project https://flow.google.com/project/e4e51f2f-815e-489d-a3f8-049ad65e5cc0, saved characters Evan and Aama, free image model only, never spend credits). When Flow cannot be reached, fall back to `art` (hand drawn SVG) plus `imgs`.
 - Specs live in `tf_specs/YYYY-MM-DD.json` (see 2026-12-09.json, Mary Anderson). Images go to `social/timefixers/YYYY-MM-DD.png` and `-story.png`.
 - `tf_log.json` records every topic posted. Never repeat a topic.
 - Weekday worlds: Monday inventors and inventions; Tuesday space innovation and the universe; Wednesday wonders of the world and architecture; Thursday how it works (engines, motorbikes, the internet, fuel, minerals and materials); Friday big history lessons; Saturday UNESCO World Heritage sites; Sunday geography and natural wonders. Nepal stops (Kathmandu Valley, Sagarmatha, Lumbini, Araniko) come up now and then.
