@@ -14,7 +14,9 @@ Spec keys:
   ep       episode title in the footer
   art      SVG fragment drawn on a 1080x1350 canvas (the funny prop)
   imgs     list of [cast_name, x, y, width] using files in cast/
-Prints LAYOUT WARNING lines when something overlaps or leaves the canvas.
+           (a character drawn inside art should sit in a <g data-person="name"> so it is checked too)
+Prints LAYOUT WARNING lines when something overlaps or leaves the canvas, and when the question,
+answer bubble, badge or footer covers a character's face or more than 30% of their body.
 """
 import json, random, sys, os
 from playwright.sync_api import sync_playwright
@@ -69,6 +71,17 @@ CHECK = """() => {
     if (!i.complete || !i.naturalWidth) w.push('missing cast image ' + i.src);
     if (r.left < -5 || r.right > 1085 || r.top < 330) w.push('character off canvas or over the question: ' + i.src.split('/').pop());
     if (r.bottom - f.top > 0.3 * r.height) w.push('more than 30% of a character is hidden by the footer: ' + i.src.split('/').pop()); });
+  /* standard check (Dec 9, 2026): no text block may cover a character's face or more than 30% of their body */
+  const w_ = w;
+  const ov = (a, b) => Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+  const coverCheck = (name, r, blocks) => { const H = r.bottom - r.top, W = r.right - r.left; if (W < 4 || H < 4) return;
+    const face = {left:r.left, right:r.right, top:r.top, bottom:r.top + H * .28};
+    blocks.forEach(([bn, b]) => { if (!b) return; const f = ov(face, b) / (W * H * .28), w = ov(r, b) / (W * H);
+      if (f > .05) w_.push(bn + ' covers the face of ' + name + ' (' + Math.round(f * 100) + '%); move it');
+      else if (w > .30) w_.push(bn + ' covers ' + Math.round(w * 100) + '% of ' + name + '; move it'); }); };
+  const blocks = [['question', q], ['answer bubble', document.querySelector('#a').getBoundingClientRect()], ['badge', R('badge')], ['footer', f]];
+  document.querySelectorAll('img.cast').forEach(i => coverCheck(i.src.split('/').pop(), i.getBoundingClientRect(), blocks));
+  document.querySelectorAll('svg [data-person]').forEach(g => coverCheck(g.getAttribute('data-person'), g.getBoundingClientRect(), blocks));
   return w;
 }"""
 

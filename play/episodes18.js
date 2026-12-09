@@ -25,18 +25,18 @@
   const F = { happy:['😄','happy'], okay:['🙂','okay'], sad:['😢','sad'], mad:['😠','mad'], disappointed:['😞','disappointed'], leftout:['😔','left out'],
     frustrated:['😣','frustrated'], tired:['😮‍💨','tired'], scared:['😨','scared'], worried:['😟','worried'], upset:['😤','upset'], jealous:['😒','jealous'],
     calm:['😌','calm'], excited:['🤩','excited'], wild:['🌪️','too wild'] };
-  const meterOf = faces => `<g id="meter"><rect x="150" y="300" width="600" height="150" rx="26" fill="#FFFFFF" stroke="${C}" stroke-width="6"/>` +
-    txt(450, 336, 'FEELINGS METER', 22, C, 700) +
-    faces.map((k, i) => `<text x="${225 + i * 150}" y="398" font-size="46" text-anchor="middle">${F[k][0]}</text>${txt(225 + i * 150, 432, F[k][1], 16, '#24324A', 700)}`).join('') + `</g>`;
-  const balloon = `<g id="balloonG"><path d="M450 560 q-6 40 4 80" stroke="#868E96" stroke-width="3" fill="none"/><g id="balloon" transform="translate(450 470) scale(.35)"><ellipse cx="0" cy="0" rx="90" ry="110" fill="#FF6B6B"/><ellipse cx="-30" cy="-40" rx="18" ry="30" fill="#FFFFFF" opacity=".45"/><path d="M-10 108 l10 14 l10 -14z" fill="#E03131"/></g></g>`;
-  const card = (n, title) => `<g id="labCard"><rect x="250" y="300" width="400" height="210" rx="22" fill="#FFFFFF" stroke="${C}" stroke-width="6"/>` +
-    `<rect x="250" y="300" width="400" height="56" rx="22" fill="${C}"/><rect x="250" y="330" width="400" height="26" fill="${C}"/>` +
-    txt(450, 340, '💛 FEELINGS ' + n, 28, '#FFFFFF', 700) + txt(450, 425, title, 30, '#24324A', 700) + txt(450, 470, 'Big Feelings at Play', 20, C, 600) + `</g>`;
-  const tipCard = `<g id="tipCard"><circle cx="640" cy="420" r="92" fill="#FFF0E6" stroke="${C}" stroke-width="8"/><text x="640" y="452" font-size="88" text-anchor="middle">💛</text>` +
-    `<rect x="530" y="522" width="220" height="44" rx="22" fill="${C}"/>${txt(640, 553, 'Feelings fact', 22, '#FFFFFF', 700)}</g>`;
-  const badge = (lbl) => `<g id="labBadge"><circle cx="450" cy="420" r="150" fill="${C}" opacity=".16"/>` +
-    `<circle cx="450" cy="420" r="96" fill="#FFD43B" stroke="#B8860B" stroke-width="8"/><circle cx="450" cy="420" r="70" fill="#FFF3B0"/><text x="450" y="448" font-size="72" text-anchor="middle">💛</text>` +
-    `<rect x="210" y="560" width="480" height="56" rx="28" fill="#24324A"/>${txt(450, 597, 'FEELINGS BADGE: ' + lbl, 22, '#FFD43B', 700)}</g>`;
+  const meterOf = faces => `<g id="meter"><rect x="150" y="232" width="600" height="124" rx="24" fill="#FFFFFF" stroke="${C}" stroke-width="6"/>` +
+    txt(450, 262, 'FEELINGS METER', 20, C, 700) +
+    faces.map((k, i) => `<text x="${225 + i * 150}" y="314" font-size="42" text-anchor="middle">${F[k][0]}</text>${txt(225 + i * 150, 344, F[k][1], 16, '#24324A', 700)}`).join('') + `</g>`;
+  const balloon = `<g id="balloonG"><path d="M550 450 q-6 30 4 60" stroke="#868E96" stroke-width="3" fill="none"/><g id="balloon" transform="translate(550 340) scale(.35)"><ellipse cx="0" cy="0" rx="90" ry="110" fill="#FF6B6B"/><ellipse cx="-30" cy="-40" rx="18" ry="30" fill="#FFFFFF" opacity=".45"/><path d="M-10 108 l10 14 l10 -14z" fill="#E03131"/></g></g>`;
+  const card = (n, title) => `<g id="labCard"><rect x="250" y="236" width="400" height="190" rx="22" fill="#FFFFFF" stroke="${C}" stroke-width="6"/>` +
+    `<rect x="250" y="236" width="400" height="56" rx="22" fill="${C}"/><rect x="250" y="266" width="400" height="26" fill="${C}"/>` +
+    txt(450, 276, '💛 FEELINGS ' + n, 28, '#FFFFFF', 700) + txt(450, 350, title, 30, '#24324A', 700) + txt(450, 395, 'Big Feelings at Play', 20, C, 600) + `</g>`;
+  const tipCard = `<g id="tipCard"><circle cx="540" cy="330" r="86" fill="#FFF0E6" stroke="${C}" stroke-width="8"/><text x="540" y="360" font-size="80" text-anchor="middle">💛</text>` +
+    `<rect x="430" y="428" width="220" height="44" rx="22" fill="${C}"/>${txt(540, 459, 'Feelings fact', 22, '#FFFFFF', 700)}</g>`;
+  const badge = (lbl) => `<g id="labBadge"><circle cx="520" cy="330" r="118" fill="${C}" opacity=".16"/>` +
+    `<circle cx="520" cy="330" r="86" fill="#FFD43B" stroke="#B8860B" stroke-width="8"/><circle cx="520" cy="330" r="62" fill="#FFF3B0"/><text x="520" y="356" font-size="64" text-anchor="middle">💛</text>` +
+    `<rect x="390" y="462" width="300" height="78" rx="22" fill="#24324A"/>${txt(540, 494, 'FEELINGS BADGE', 20, '#FFD43B', 700)}${txt(540, 524, lbl, 22, '#FFFFFF', 700)}</g>`;
   async function opener(E, n, title){ E.$('front').innerHTML = card(n, title); await E.say('title'); await E.say('case'); E.$('front').innerHTML = ''; }
   async function tip(E){ E.$('front').innerHTML = tipCard; E.sfx.beep(); await E.say('a_gadget'); E.$('front').innerHTML = ''; }
   async function finish(E, lbl){ await E.say('a_truth'); E.$('front').innerHTML = badge(lbl); E.sfx.cheer(); await E.say('a_badge'); E.$('front').innerHTML = ''; await E.say('a_super'); await E.say('a_tip'); }
@@ -44,15 +44,15 @@
   async function nameIt(E, faces, idx, key){
     E.$('front').innerHTML = meterOf(faces);
     E.scan('meter'); await sleep(500); E.scanOff();
-    await E.slider({ x:225, y:510, w:450, min:0, max:3, value:idx > 1 ? 0 : 3, goal:[idx - .25, idx + .25], color:C, left:F[faces[0]][1], right:F[faces[3]][1], showGoal:false }, key);
+    await E.slider({ x:430, y:420, w:240, min:0, max:3, value:idx > 1 ? 0 : 3, goal:[idx - .25, idx + .25], color:C, left:F[faces[0]][1], right:F[faces[3]][1], showGoal:false }, key);
     E.$('front').innerHTML = '';
   }
   async function breathe(E, key){
     E.$('front').innerHTML = balloon;
-    await E.slider({ x:225, y:720, w:450, min:0, max:100, value:0, goal:[88, 100], color:'#FF6B6B', left:'breathe in', right:'big!', showGoal:false,
-      onChange: v => tf(E, 'balloon', `translate(450 470) scale(${(.35 + v / 100 * .75).toFixed(3)})`) }, key);
+    await E.slider({ x:430, y:580, w:240, min:0, max:100, value:0, goal:[88, 100], color:'#FF6B6B', left:'breathe in', right:'big!', showGoal:false,
+      onChange: v => tf(E, 'balloon', `translate(550 340) scale(${(.35 + v / 100 * .6).toFixed(3)})`) }, key);
     await E.say('a_out');
-    await tween(1600, k => tf(E, 'balloon', `translate(450 470) scale(${(1.1 - k * .75).toFixed(3)})`));
+    await tween(1600, k => tf(E, 'balloon', `translate(550 340) scale(${(.95 - k * .6).toFixed(3)})`));
     E.$('front').innerHTML = '';
   }
   const opt = (e, lbl) => `<text x="38" y="66" font-size="44" text-anchor="middle">${e}</text>${label(38, 112, lbl)}`;
@@ -157,7 +157,7 @@
       crew(E, 'kestrel');
       await opener(E, 206, 'Kes’s Soccer Game');
       await E.drag([{ id:'ball', to:{ x:165, y:920 } }], 'k_pass');
-      show(E, 'ball', false); E.$('front').innerHTML = ballSvg('fb', 165, 920);
+      show(E, 'ball', false); E.$('front').innerHTML = ballSvg('fb', 165, 920).replace('<g ', '<g data-ok="1" ');
       await E.say('k_kick'); E.sfx.whoosh();
       await fly(E, 'fb', 165, 920, 700, 600, 1000, 160);
       E.$('front').innerHTML = ''; E.sfx.wrong();
@@ -246,7 +246,7 @@
     async run(E){
       crew(E, 'sanvi');
       await opener(E, 209, 'I Can’t Jump It Yet');
-      E.$('front').innerHTML = `<path id="rope" d="${ropeD(500)}" stroke="#E03131" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+      E.$('front').innerHTML = `<path id="rope" data-ok="1" d="${ropeD(500)}" stroke="#E03131" stroke-width="10" fill="none" stroke-linecap="round"/>`;
       for(let i = 0; i < 2; i++){
         await E.tap('evan', i ? 'c_again' : 's_tap');
         await swing(E, false, false);
@@ -257,7 +257,7 @@
       await E.say('a_yet');
       await kindPick(E, [['👎', 'I’m bad at it'], ['🌱', 'I can’t YET'], ['💢', 'throw the rope']], 1, 'a_which');
       await E.say('e_good');
-      E.$('front').innerHTML = `<path id="rope" d="${ropeD(500)}" stroke="#E03131" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+      E.$('front').innerHTML = `<path id="rope" data-ok="1" d="${ropeD(500)}" stroke="#E03131" stroke-width="10" fill="none" stroke-linecap="round"/>`;
       await E.say('s_again');
       await E.taps('evan', 3, 's_jump', async () => { await swing(E, true, true); });
       E.$('front').innerHTML = ''; E.sfx.cheer();
@@ -282,9 +282,9 @@
       await E.evanTo(330, 955, 600, true);
       E.sfx.hop(); await E.evanTo(330, 880, 500); E.sfx.hop(); await E.evanTo(330, 800, 500); E.sfx.hop(); await E.evanTo(330, 730, 500);
       await E.say('e_stuck');
-      await feel(E, ['happy', 'tired', 'scared', 'mad'], 1);
       await E.say('a_rest');
-      await E.evanTo(330, 955, 900); await E.evanTo(275, 955, 500, true);
+      await E.evanTo(330, 955, 900); await E.evanTo(275, 955, 500, true); await sleep(400);
+      await feel(E, ['happy', 'tired', 'scared', 'mad'], 1);
       await kindPick(E, [['😞', 'I’m no good'], ['💪', 'shaky climb'], ['🌟', 'I’m proud!']], 2, 'a_which');
       await E.say('e_good');
       await E.say('m_proud');
@@ -331,7 +331,7 @@
   });
 
   /* ================= 212 Scared of the Deep End ================= */
-  const water = `<g pointer-events="none"><rect x="360" y="860" width="380" height="140" fill="#3BA7E0" opacity=".8"/><path d="M360 860 q30 -10 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t20 0" stroke="#FFFFFF" stroke-width="5" fill="none" opacity=".8"/></g>`;
+  const water = `<g data-ok="1" pointer-events="none"><rect x="360" y="860" width="380" height="140" fill="#3BA7E0" opacity=".8"/><path d="M360 860 q30 -10 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t20 0" stroke="#FFFFFF" stroke-width="5" fill="none" opacity=".8"/></g>`;
   EPISODES.push({ n:212, season:18, title:'Scared of the Deep End', icon:'🏊', setting:'The pool',
     tip:'Only swim when a grown-up is watching, and stay where they can reach you.',
     grown:'Fear is the body trying to keep a child safe. Brave does not mean "not scared"; it means scared and trying, in small safe steps with a trusted adult close by. Never push a child into deep water; let them choose the next small step.',
@@ -369,7 +369,7 @@
       await E.drag([{ id:'hb', to:{ x:560, y:530 } }], 'o_shot');
       E.sfx.cheer(); show(E, 'hb', false);
       await E.say('e_score');
-      const ob = `<g id="ob" transform="translate(140 640)"><circle r="28" fill="#E8590C"/><path d="M-28 0 h56 M0 -28 v56" stroke="#5C2A00" stroke-width="3"/></g>`;
+      const ob = `<g id="ob" data-ok="1" transform="translate(140 640)"><circle r="28" fill="#E8590C"/><path d="M-28 0 h56 M0 -28 v56" stroke="#5C2A00" stroke-width="3"/></g>`;
       for(const k of ['o_mine', 'o_again', 'o_more']){
         E.$('front').innerHTML = ob; E.say(k).catch(() => {});
         await fly(E, 'ob', 140, 640, 560, 530, 900, 140); E.sfx.boop(); await sleep(500);
@@ -380,7 +380,7 @@
       await kindPick(E, [['📢', 'yell at Ori'], ['🗣️', 'my turn, please'], ['✊', 'grab the ball']], 1, 'a_which');
       await E.say('e_good');
       await E.say('o_sorry');
-      E.$('front').innerHTML = `<g id="ob" transform="translate(300 640)"><circle r="28" fill="#E8590C"/><path d="M-28 0 h56 M0 -28 v56" stroke="#5C2A00" stroke-width="3"/></g>`;
+      E.$('front').innerHTML = `<g id="ob" data-ok="1" transform="translate(300 640)"><circle r="28" fill="#E8590C"/><path d="M-28 0 h56 M0 -28 v56" stroke="#5C2A00" stroke-width="3"/></g>`;
       await fly(E, 'ob', 300, 640, 560, 530, 900, 140); E.sfx.cheer(); E.$('front').innerHTML = '';
       await tip(E);
       await finish(E, 'Fair Play');
@@ -388,8 +388,8 @@
   });
 
   /* ================= 214 The Trophy for Everyone ================= */
-  const medal = (id, x, y) => `<g id="${id}" transform="translate(${x} ${y})"><path d="M-14 -46 l14 30 l14 -30" stroke="#2F6FD6" stroke-width="8" fill="none"/><circle r="22" fill="#FFD43B" stroke="#B8860B" stroke-width="4"/><text y="8" font-size="22" text-anchor="middle">⭐</text></g>`;
-  const trophy = `<g id="trophy" transform="translate(450 600)"><path d="M-40 -60 h80 v20 q0 50 -40 60 q-40 -10 -40 -60z" fill="#FFD43B" stroke="#B8860B" stroke-width="4"/><path d="M-40 -48 q-28 0 -24 22 q4 16 24 16 M40 -48 q28 0 24 22 q-4 16 -24 16" stroke="#B8860B" stroke-width="6" fill="none"/><rect x="-8" y="20" width="16" height="22" fill="#B8860B"/><rect x="-30" y="42" width="60" height="16" rx="4" fill="#24324A"/></g>`;
+  const medal = (id, x, y) => `<g id="${id}" data-ok="1" transform="translate(${x} ${y})"><path d="M-14 -46 l14 30 l14 -30" stroke="#2F6FD6" stroke-width="8" fill="none"/><circle r="22" fill="#FFD43B" stroke="#B8860B" stroke-width="4"/><text y="8" font-size="22" text-anchor="middle">⭐</text></g>`;
+  const trophy = `<g id="trophy" data-ok="1" transform="translate(450 600)"><path d="M-40 -60 h80 v20 q0 50 -40 60 q-40 -10 -40 -60z" fill="#FFD43B" stroke="#B8860B" stroke-width="4"/><path d="M-40 -48 q-28 0 -24 22 q4 16 24 16 M40 -48 q28 0 24 22 q-4 16 -24 16" stroke="#B8860B" stroke-width="6" fill="none"/><rect x="-8" y="20" width="16" height="22" fill="#B8860B"/><rect x="-30" y="42" width="60" height="16" rx="4" fill="#24324A"/></g>`;
   EPISODES.push({ n:214, season:18, title:'The Trophy for Everyone', icon:'🏆', setting:'The season party',
     tip:'Hold trophies with two hands. Metal edges can be sharp.',
     grown:'Jealousy is normal and often sits right next to love for a friend. Children can learn that two feelings fit in one heart: "I wanted it, and I\'m happy for you." Saying congratulations out loud, even while jealous, is a big step in growing kindness.',
@@ -463,12 +463,13 @@
       await Promise.all([E.personTo('himu', 650, 945, 1500), (async () => { for(let i = 0; i < 3; i++){ E.sfx.hop(); await E.evanTo(275 + (i + 1) * 90, 905, 250); await E.evanTo(275 + (i + 1) * 90, 955, 250); } })()]);
       await E.say('h_win');
       await E.say('e_sad');
+      await Promise.all([E.evanTo(275, 955, 900, true), E.personOut('himu', 500)]);
       await nameIt(E, ['happy', 'okay', 'disappointed', 'mad'], 2, 'a_meter');
       await E.say('e_name');
       await breathe(E, 'a_breathe');
+      join(E, 'himu', 560);
       await E.say('e_good1');
       await leave(E, 'himu');
-      await E.evanTo(275, 955, 900, true);
       show(E, 'rope2', true);
       await E.say('r_tug');
       await E.slider({ x:225, y:420, w:450, min:0, max:100, value:0, goal:[90, 100], color:'#E03131', left:'pull', right:'win!', showGoal:false,

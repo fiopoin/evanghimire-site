@@ -22,6 +22,9 @@ Spec keys:
            look (Raj, Dec 9, 2026): full bleed scene, the website's real Evan and Aama
            cutouts from cast/ placed in it with imgs (Aama fully visible, sitting on a
            bench or ledge), and the facts on a wooden sign at the bottom.
+  people   scene mode: [[name, x, y, w, h], ...] boxes (1080x1350 canvas) around every person in the
+           scene (Evan, Aama, the inventor, anyone else). Required: the sign, title, badge, dial and
+           footer must not cover a face or more than 30% of anyone's body.
   photo    optional path (repo relative) to a time travel scene image of Evan and Aama
            at the place and year, made with Google Flow's free image model from the
            saved Evan and Aama characters. When set, it fills a framed panel under the
@@ -76,6 +79,20 @@ SCENE_CHECK = """() => {
     if (!i.complete || !i.naturalWidth) w.push('missing cast image ' + n);
     if (r.top < 300) w.push('character runs into the title: ' + n);
     if (r.bottom > s.top + 0.12 * r.height) w.push('more than a little of ' + n + ' is hidden by the sign'); });
+  /* standard check (Dec 9, 2026): the sign, title, badge, dial and footer never cover a character's face
+     or more than 30% of their body. Characters inside the photo scene are listed in spec "people". */
+  const w_ = w;
+  const ov = (a, b) => Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+  const coverCheck = (name, r, blocks) => { const H = r.bottom - r.top, W = r.right - r.left; if (W < 4 || H < 4) return;
+    const face = {left:r.left, right:r.right, top:r.top, bottom:r.top + H * .28};
+    blocks.forEach(([bn, b]) => { if (!b) return; const f = ov(face, b) / (W * H * .28), w = ov(r, b) / (W * H);
+      if (f > .05) w_.push(bn + ' covers the face of ' + name + ' (' + Math.round(f * 100) + '%); move it');
+      else if (w > .30) w_.push(bn + ' covers ' + Math.round(w * 100) + '% of ' + name + '; move it'); }); };
+  const blocks = [['the sign', s], ['the title', t], ['the badge', R('badge')], ['the year dial', d], ['the footer', R('foot')]];
+  document.querySelectorAll('img.cast').forEach(i => coverCheck(i.src.split('/').pop(), i.getBoundingClientRect(), blocks));
+  const ppl = PEOPLE;
+  if (!ppl.length) w.push('list every person in the scene in spec "people" ([name, x, y, w, h] boxes) so the blocks can be checked against them');
+  ppl.forEach(([n, x, y, pw, ph]) => coverCheck(n, {left:x, top:y, right:x + pw, bottom:y + ph}, blocks));
   return w;
 }"""
 
@@ -148,7 +165,8 @@ def main():
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1350})
         pg.goto('file://' + os.path.abspath(tmp)); pg.wait_for_timeout(900)
-        for w in pg.evaluate(SCENE_CHECK if scene else CHECK): print('LAYOUT WARNING:', w)
+        chk = SCENE_CHECK.replace('PEOPLE', json.dumps(spec.get('people', []))) if scene else CHECK
+        for w in pg.evaluate(chk): print('LAYOUT WARNING:', w)
         pg.screenshot(path=out); b.close()
     os.remove(tmp)
     print(out)

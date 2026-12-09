@@ -1,3 +1,14 @@
+## Standard check: no block covers a character (Raj, Dec 9, 2026)
+
+Every joke post, Time Fixers post, story, comic panel and game episode is checked so that no text block,
+sign, badge, bubble, tray, card, meter or slider covers a character's face, or more than 30% of their body.
+make_post.py and make_timefixers.py print a LAYOUT WARNING when it happens; fix and re-render until none print.
+In Time Fixers scene mode the people live inside the photo, so the spec must list every person in "people"
+as [name, x, y, w, h] boxes on the 1080x1350 canvas (Evan, Aama, the inventor and anyone else); the check
+warns when "people" is missing. A character drawn inside a joke's art goes in a <g data-person="name">.
+Then open the PNG and look: faces clear, bodies clear, nothing hidden behind the sign or bubble.
+For game episodes run tools/cover.py (serve play/ on localhost:8766 first) at phone, full and small sizes; it must print CLEAN.
+
 # Evan & Aama daily joke post
 
 One kids joke graphic a day, every day of the year, on the Evan & Aama Instagram (@evanandaama), Facebook Page, LinkedIn Page (evan-aama) and X (@evanaama, posted through Buffer once that account is connected there). X gets a shorter text under 280 characters.

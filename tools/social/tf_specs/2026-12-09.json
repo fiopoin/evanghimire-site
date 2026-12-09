@@ -23,5 +23,35 @@
  "scene_pos": "bottom",
  "sign_left": 500,
  "fact_size": 25,
- "try_size": 27
+ "try_size": 27,
+ "people": [
+  [
+   "Evan",
+   110,
+   560,
+   280,
+   600
+  ],
+  [
+   "Aama",
+   295,
+   600,
+   205,
+   350
+  ],
+  [
+   "Mary Anderson",
+   720,
+   470,
+   300,
+   540
+  ],
+  [
+   "streetcar driver",
+   590,
+   425,
+   180,
+   355
+  ]
+ ]
 }
