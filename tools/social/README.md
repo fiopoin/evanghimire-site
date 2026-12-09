@@ -15,11 +15,11 @@ Images are hosted at https://evanaama.com/social/daily/YYYY-MM-DD.png and storie
 
 # Evan & Aama Time Fixers (morning post)
 
-A second daily post, 12 hours after the joke post: Evan and Aama time travel to watch a great invention, place or moment in history. Posted at 4:00 AM Central (the joke posts at 4:00 PM).
+A second daily post: Evan and Aama time travel to watch a great invention, place or moment in history. Posted at 4:00 PM Central (the joke posts at 11:00 AM; Raj, Dec 9, 2026).
 
 - `make_timefixers.py spec.json out.png` renders the 1080x1350 post (TIME FIXERS badge, evanaama.com pill, year dial, title, 2 or 3 fact cards, a "Try it" question, cast on the right, footer "EVAN & AAMA TIME FIXERS"). It prints `LAYOUT WARNING` lines on any overlap.
 - `make_story.py spec.json post.png story.png` makes the story; set `"story_line": "Time travel every morning!"` in the spec.
-- Specs live in `tf_specs/YYYY-MM-DD.json` (see 2026-12-10.json, Mary Anderson). Images go to `social/timefixers/YYYY-MM-DD.png` and `-story.png`.
+- Specs live in `tf_specs/YYYY-MM-DD.json` (see 2026-12-09.json, Mary Anderson). Images go to `social/timefixers/YYYY-MM-DD.png` and `-story.png`.
 - `tf_log.json` records every topic posted. Never repeat a topic.
 - Weekday worlds: Monday inventors and inventions; Tuesday space innovation and the universe; Wednesday wonders of the world and architecture; Thursday how it works (engines, motorbikes, the internet, fuel, minerals and materials); Friday big history lessons; Saturday UNESCO World Heritage sites; Sunday geography and natural wonders. Nepal stops (Kathmandu Valley, Sagarmatha, Lumbini, Araniko) come up now and then.
 - Every fact is checked against at least two reliable sources (museum, university, official site, government or encyclopedia) and the URLs go in the spec's `sources`. Words a 5 year old can follow. Respectful of every culture and faith; no wars, weapons or scary scenes; no brands or living people as the subject.
