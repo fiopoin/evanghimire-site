@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "date": "2026-12-09",
+  "world": "Inventors",
+  "title": "Mary Anderson and the windshield wiper",
+  "year": "1903",
+  "picture": "canva",
+  "sources": [
+   "https://lemelson.mit.edu/resources/mary-anderson",
+   "https://www.history.com/this-day-in-history/mary-anderson-patents-windshield-wiper",
+   "https://www.npr.org/2017/07/25/536835744/alabama-woman-stuck-in-nyc-traffic-in-1902-invented-the-windshield-wiper"
+  ],
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": true
+ }
+]
