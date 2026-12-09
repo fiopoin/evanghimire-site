@@ -12,3 +12,14 @@ One kids joke graphic a day, every day of the year, on the Evan & Aama Instagram
 Rules: a clean, gentle joke a 3 to 9 year old gets, tied to a real episode (title, season and facts checked in episodes.json and play/episodesN.js). The answer is on the graphic. Bright colours, a big hand-drawn SVG prop with googly eyes or a silly face, one to three characters. Nobody looks fat; every character shows their name on their outfit (the cast images already do). Never mock anyone, no scary or gross jokes, no brands, no real people. On holidays, theme the joke on the holiday and change the badge (for example "HAPPY HOLIDAYS!"). No em or en dashes. Captions: joke, punchline with one emoji, one or two sentences about the episode, "Play it free at evanaama.com. No ads, no sign up.", then 3 hashtags starting with #EvanAndAama.
 
 Images are hosted at https://evanaama.com/social/daily/YYYY-MM-DD.png and stories at https://evanaama.com/social/daily/YYYY-MM-DD-story.png.
+
+# Evan & Aama Time Fixers (morning post)
+
+A second daily post, 12 hours after the joke post: Evan and Aama time travel to watch a great invention, place or moment in history. Posted at 4:00 AM Central (the joke posts at 4:00 PM).
+
+- `make_timefixers.py spec.json out.png` renders the 1080x1350 post (TIME FIXERS badge, evanaama.com pill, year dial, title, 2 or 3 fact cards, a "Try it" question, cast on the right, footer "EVAN & AAMA TIME FIXERS"). It prints `LAYOUT WARNING` lines on any overlap.
+- `make_story.py spec.json post.png story.png` makes the story; set `"story_line": "Time travel every morning!"` in the spec.
+- Specs live in `tf_specs/YYYY-MM-DD.json` (see 2026-12-10.json, Mary Anderson). Images go to `social/timefixers/YYYY-MM-DD.png` and `-story.png`.
+- `tf_log.json` records every topic posted. Never repeat a topic.
+- Weekday worlds: Monday inventors and inventions; Tuesday space innovation and the universe; Wednesday wonders of the world and architecture; Thursday how it works (engines, motorbikes, the internet, fuel, minerals and materials); Friday big history lessons; Saturday UNESCO World Heritage sites; Sunday geography and natural wonders. Nepal stops (Kathmandu Valley, Sagarmatha, Lumbini, Araniko) come up now and then.
+- Every fact is checked against at least two reliable sources (museum, university, official site, government or encyclopedia) and the URLs go in the spec's `sources`. Words a 5 year old can follow. Respectful of every culture and faith; no wars, weapons or scary scenes; no brands or living people as the subject.

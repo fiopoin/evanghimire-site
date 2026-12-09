@@ -22,7 +22,7 @@ body{{margin:0}}</style></head><body>
 <svg width="1080" height="1920" style="position:absolute;left:0;top:0">{confetti(p['day'])}<g transform="translate(0 920)">{confetti(p['day'] + 's')}</g></svg>
 <div style="position:absolute;left:52px;top:282px;width:960px;height:1200px;border-radius:36px;border:8px solid {edge};box-shadow:14px 14px 0 {edge};overflow:hidden"><img id="post" src="data:image/png;base64,{post_b64}" style="display:block;width:960px;height:1200px"></div>
 <div style="position:absolute;left:0;right:0;top:1535px;text-align:center;font-weight:700;font-size:50px;color:#1F2A44">
- <span style="background:#fff;border:6px solid #1F2A44;border-radius:40px;padding:8px 34px;display:inline-block;transform:rotate(-2deg)">New joke every day!</span></div>
+ <span style="background:#fff;border:6px solid #1F2A44;border-radius:40px;padding:8px 34px;display:inline-block;transform:rotate(-2deg)">{p.get('story_line','New joke every day!')}</span></div>
 </div></body></html>'''
 
 def main():

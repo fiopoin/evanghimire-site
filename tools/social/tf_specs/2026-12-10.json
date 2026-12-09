@@ -1,0 +1,35 @@
+{
+ "day": "2026-12-10",
+ "bg": "#CFE8FF",
+ "accent": "#E8612C",
+ "world": "Inventors",
+ "year": "1903",
+ "title": "Mary Anderson and the <span>windshield wiper</span>",
+ "facts": [
+  "Snow covered a streetcar window in New York. The driver could not see!",
+  "Mary drew a blade the driver could swing from inside with a handle.",
+  "She got a patent for her idea in 1903."
+ ],
+ "tryit": "What would you invent to clear a foggy mirror?",
+ "story_line": "Time travel every morning!",
+ "sources": [
+  "https://lemelson.mit.edu/resources/mary-anderson",
+  "https://www.history.com/this-day-in-history/mary-anderson-patents-windshield-wiper",
+  "https://www.npr.org/2017/07/25/536835744/alabama-woman-stuck-in-nyc-traffic-in-1902-invented-the-windshield-wiper"
+ ],
+ "art": "<g transform='translate(80 330) scale(0.8)'><rect x='0' y='60' width='560' height='330' rx='40' fill='#E8463A' stroke='#1F2A44' stroke-width='10'/><rect x='20' y='20' width='520' height='60' rx='26' fill='#FFC93C' stroke='#1F2A44' stroke-width='10'/><path d='M280 20 V-40 M240 -40 H320' stroke='#1F2A44' stroke-width='10' stroke-linecap='round'/><rect x='60' y='110' width='440' height='170' rx='22' fill='#EAF6FF' stroke='#1F2A44' stroke-width='10'/><path d='M280 110 V280' stroke='#1F2A44' stroke-width='8'/><g fill='#fff' stroke='#9FB7CC' stroke-width='3'><circle cx='110' cy='150' r='16'/><circle cx='170' cy='210' r='20'/><circle cx='100' cy='240' r='14'/><circle cx='215' cy='160' r='12'/><circle cx='240' cy='245' r='16'/></g><path d='M300 268 L470 140' stroke='#1F2A44' stroke-width='14' stroke-linecap='round'/><path d='M455 150 L495 120' stroke='#2B2B2B' stroke-width='22' stroke-linecap='round'/><circle cx='300' cy='268' r='14' fill='#FFC93C' stroke='#1F2A44' stroke-width='6'/><g fill='none' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'><path d='M330 210 q40 -60 110 -80'/><path d='M350 240 q50 -55 120 -70'/></g><circle cx='110' cy='420' r='46' fill='#1F2A44'/><circle cx='110' cy='420' r='18' fill='#B8C1CC'/><circle cx='450' cy='420' r='46' fill='#1F2A44'/><circle cx='450' cy='420' r='18' fill='#B8C1CC'/><rect x='40' y='300' width='480' height='40' rx='14' fill='#FFC93C' stroke='#1F2A44' stroke-width='8'/><g fill='#fff'><circle cx='560' cy='40' r='9'/><circle cx='-20' cy='120' r='8'/><circle cx='600' cy='170' r='11'/><circle cx='20' cy='-10' r='7'/></g></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   905,
+   150
+  ],
+  [
+   "evan",
+   850,
+   460,
+   200
+  ]
+ ]
+}
