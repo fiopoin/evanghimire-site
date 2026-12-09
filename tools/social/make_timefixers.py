@@ -17,6 +17,11 @@ Spec keys:
   art      SVG fragment on a 1080x1350 canvas (a big hand-drawn picture of the invention),
            kept between y 300 and y 700 and left of x 680; characters go on the right
   imgs     list of [cast_name, x, y, width] from cast/ (only when there is no photo)
+  scene    optional path (repo relative) to a PHOTOREALISTIC empty scene at the place and
+           year (Flow free image model, no children, an empty spot for the cast). Preferred
+           look (Raj, Dec 9, 2026): full bleed scene, the website's real Evan and Aama
+           cutouts from cast/ placed in it with imgs (Aama fully visible, sitting on a
+           bench or ledge), and the facts on a wooden sign at the bottom.
   photo    optional path (repo relative) to a time travel scene image of Evan and Aama
            at the place and year, made with Google Flow's free image model from the
            saved Evan and Aama characters. When set, it fills a framed panel under the
@@ -27,6 +32,52 @@ Prints LAYOUT WARNING lines when something overlaps or leaves the canvas.
 import json, sys, os
 from playwright.sync_api import sync_playwright
 from make_post import confetti, HERE
+
+
+def scene_html(p):
+    F = HERE + '/fonts'; root = os.path.dirname(os.path.dirname(HERE))
+    cast = ''.join(f'<img class="cast" src="{HERE}/cast/{n}.png" style="position:absolute;left:{x}px;top:{y}px;width:{w}px;filter:drop-shadow(0 14px 10px rgba(0,0,0,.45)) sepia(.10) saturate(.95) brightness(.97)">' for n, x, y, w in p.get('imgs', []))
+    facts = ''.join(f'<div class="f">{f}</div>' for f in p['facts'])
+    return f'''<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{{font-family:Fredoka;font-weight:700;src:url({F}/fredoka-latin-700-normal.woff2)}}
+@font-face{{font-family:Nunito;font-weight:800;src:url({F}/nunito-latin-800-normal.woff2)}}
+body{{margin:0}} #t span{{color:{p['accent']}}}
+.f{{font-family:Nunito;font-weight:800;font-size:27px;line-height:1.2;color:#FFF3D6;margin:0 0 6px;padding-left:26px;position:relative;text-shadow:0 2px 0 rgba(0,0,0,.35)}}
+.f:before{{content:"";position:absolute;left:4px;top:12px;width:11px;height:11px;border-radius:50%;background:#E9C46A}}
+.scr{{position:absolute;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,#b88a2e 60%,#6b4c12);box-shadow:0 1px 2px rgba(0,0,0,.6)}}
+</style></head><body>
+<div id="c" style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#2b1a0e;font-family:Fredoka">
+<img src="{os.path.join(root, p['scene'])}" style="position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover">
+<div style="position:absolute;left:0;top:0;right:0;height:330px;background:linear-gradient(rgba(20,14,8,.82),rgba(20,14,8,.55) 65%,rgba(20,14,8,0))"></div>
+{cast}
+<div style="position:absolute;left:56px;top:46px"><div id="badge" style="display:inline-block;background:{p['accent']};color:#fff;font-weight:700;font-size:34px;letter-spacing:3px;padding:10px 28px;border-radius:40px;border:5px solid #1F2A44;transform:rotate(-2deg)">TIME FIXERS</div></div>
+<div id="dial" style="position:absolute;right:56px;top:34px;width:190px;height:190px;border-radius:50%;background:#1F2A44;border:8px solid {p['accent']};display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 0 30px rgba(255,220,150,.55)">
+ <div style="font-family:Nunito;font-weight:800;font-size:22px;letter-spacing:2px;color:#A6DCCB">YEAR</div>
+ <div id="yr" style="font-weight:700;font-size:{48 if len(str(p['year']))<=4 else 36}px;white-space:nowrap">{p['year']}</div></div>
+<div id="t" style="position:absolute;left:56px;right:270px;top:130px;font-weight:700;font-size:60px;line-height:1.05;color:#fff;text-shadow:0 3px 8px rgba(0,0,0,.6)">{p['title']}</div>
+<div id="sign" style="position:absolute;left:44px;right:44px;bottom:142px;padding:22px 40px 18px;border-radius:14px;border:6px solid #3b230f;background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 3px,transparent 3px 9px),linear-gradient(#8a5a2e,#6e4421 55%,#5a361a);box-shadow:0 14px 24px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.18)">
+ <div class="scr" style="left:12px;top:12px"></div><div class="scr" style="right:12px;top:12px"></div><div class="scr" style="left:12px;bottom:12px"></div><div class="scr" style="right:12px;bottom:12px"></div>
+ <div id="facts">{facts}</div>
+ <div id="try" style="margin-top:12px;background:#F2E3B6;color:#3b230f;border-radius:10px;padding:10px 18px;font-weight:700;font-size:31px;line-height:1.12;text-align:center;border:3px solid #3b230f">Try it: {p['tryit']}</div>
+</div>
+<div id="foot" style="position:absolute;left:0;right:0;bottom:0;height:120px;background:#1F2A44;display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box">
+ <div style="color:#fff"><div style="font-family:Nunito;font-weight:800;font-size:24px;color:#A6DCCB;letter-spacing:1px">EVAN &amp; AAMA TIME FIXERS</div><div id="w" style="font-weight:700;font-size:36px;white-space:nowrap">{p['world']}</div></div>
+ <div style="text-align:right"><div style="font-weight:700;font-size:42px;color:#FFC93C">Evan &amp; Aama</div><div style="font-family:Nunito;font-weight:800;font-size:24px;color:#fff">Play free at evanaama.com</div></div>
+</div></div></body></html>'''
+
+
+SCENE_CHECK = """() => {
+  const R = id => document.getElementById(id).getBoundingClientRect();
+  const w = []; const t = R('t'), s = R('sign'), d = R('dial'), yr = R('yr');
+  if (t.bottom > 330) w.push('title runs too low; shorten it');
+  if (s.top < 860) w.push('sign is too tall (' + Math.round(s.top) + 'px); shorten the facts');
+  if (yr.width > d.width - 20) w.push('year text too wide for the dial');
+  document.querySelectorAll('img.cast').forEach(i => { const r = i.getBoundingClientRect(); const n = i.src.split('/').pop();
+    if (!i.complete || !i.naturalWidth) w.push('missing cast image ' + n);
+    if (r.top < 300) w.push('character runs into the title: ' + n);
+    if (r.bottom > s.top + 0.12 * r.height) w.push('more than a little of ' + n + ' is hidden by the sign'); });
+  return w;
+}"""
 
 
 def html(p):
@@ -51,8 +102,7 @@ body{{margin:0}} #t span{{color:{p['accent']}}}
 <svg width="1080" height="1350" style="position:absolute;left:0;top:0">{confetti(p['day'])}{p.get('art','')}</svg>
 {imgs}
 <div style="position:absolute;left:56px;top:46px;display:flex;gap:18px;align-items:center">
- <div id="badge" style="background:{p['accent']};color:#fff;font-weight:700;font-size:34px;letter-spacing:3px;padding:10px 28px;border-radius:40px;border:5px solid #1F2A44;transform:rotate(-2deg)">TIME FIXERS</div>
- <div id="brand" style="background:#fff;color:#1F2A44;font-weight:700;font-size:28px;padding:8px 20px;border-radius:30px;border:4px solid #1F2A44">evanaama.com</div></div>
+ <div id="badge" style="background:{p['accent']};color:#fff;font-weight:700;font-size:34px;letter-spacing:3px;padding:10px 28px;border-radius:40px;border:5px solid #1F2A44;transform:rotate(-2deg)">TIME FIXERS</div></div>
 <div id="dial" style="position:absolute;right:56px;top:34px;width:190px;height:190px;border-radius:50%;background:#1F2A44;border:8px solid {p['accent']};display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:8px 8px 0 rgba(31,42,68,.35)">
  <div style="font-family:Nunito;font-weight:800;font-size:22px;letter-spacing:2px;color:#A6DCCB">YEAR</div>
  <div id="yr" style="font-weight:700;font-size:{48 if len(str(p['year']))<=4 else 36}px;white-space:nowrap">{p['year']}</div></div>
@@ -79,7 +129,6 @@ CHECK = """() => {
   if (tb.bottom > f.top - 6) w.push('Try it band touches the footer; shorten it');
   if (tb.left < 30 || tb.right > 1050) w.push('Try it band too wide; shorten it');
   if (yr.width > d.width - 20) w.push('year text too wide for the dial');
-  if (R('brand').right > d.left - 10) w.push('brand pill runs into the year dial');
   if (wl.right > 640) w.push('world label too long for the footer');
   document.querySelectorAll('img.cast').forEach(i => { const r = i.getBoundingClientRect();
     if (!i.complete || !i.naturalWidth) w.push('missing cast image ' + i.src);
@@ -94,11 +143,12 @@ CHECK = """() => {
 
 def main():
     spec = json.load(open(sys.argv[1])); out = sys.argv[2]
-    tmp = out + '.html'; open(tmp, 'w').write(html(spec))
+    scene = bool(spec.get('scene'))
+    tmp = out + '.html'; open(tmp, 'w').write(scene_html(spec) if scene else html(spec))
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1350})
         pg.goto('file://' + os.path.abspath(tmp)); pg.wait_for_timeout(900)
-        for w in pg.evaluate(CHECK): print('LAYOUT WARNING:', w)
+        for w in pg.evaluate(SCENE_CHECK if scene else CHECK): print('LAYOUT WARNING:', w)
         pg.screenshot(path=out); b.close()
     os.remove(tmp)
     print(out)

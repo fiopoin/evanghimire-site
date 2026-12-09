@@ -21,16 +21,16 @@
  "imgs": [
   [
    "aama",
-   690,
-   905,
-   150
+   110,
+   650,
+   205
   ],
   [
    "evan",
-   850,
-   460,
-   200
+   455,
+   470,
+   190
   ]
  ],
- "photo": "social/timefixers/art/2026-12-09.jpg"
+ "scene": "social/timefixers/art/2026-12-09-scene.jpg"
 }
