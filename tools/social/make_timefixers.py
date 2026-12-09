@@ -58,7 +58,7 @@ body{{margin:0}} #t span{{color:{p['accent']}}}
 <div id="sign" style="position:absolute;left:{p.get('sign_left',44)}px;right:44px;bottom:142px;padding:22px 40px 18px;border-radius:14px;border:6px solid #3b230f;background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 3px,transparent 3px 9px),linear-gradient(#8a5a2e,#6e4421 55%,#5a361a);box-shadow:0 14px 24px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.18)">
  <div class="scr" style="left:12px;top:12px"></div><div class="scr" style="right:12px;top:12px"></div><div class="scr" style="left:12px;bottom:12px"></div><div class="scr" style="right:12px;bottom:12px"></div>
  <div id="facts">{facts}</div>
- <div id="try" style="margin-top:12px;background:#F2E3B6;color:#3b230f;border-radius:10px;padding:10px 18px;font-weight:700;font-size:{p.get('try_size',31)}px;line-height:1.12;text-align:center;border:3px solid #3b230f">Try it: {p['tryit']}</div>
+ <div id="try" style="margin-top:14px;background:#D62828;color:#fff;border-radius:12px;padding:12px 18px;font-weight:700;font-size:{p.get('try_size',31)}px;line-height:1.12;text-align:center;border:4px solid #fff;box-shadow:0 0 0 3px #7a0f0f,0 6px 14px rgba(0,0,0,.45);text-shadow:0 2px 0 rgba(0,0,0,.3)">Try it: {p['tryit']}</div>
 </div>
 <div id="foot" style="position:absolute;left:0;right:0;bottom:0;height:120px;background:#1F2A44;display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box">
  <div style="color:#fff"><div style="font-family:Nunito;font-weight:800;font-size:24px;color:#A6DCCB;letter-spacing:1px">EVAN &amp; AAMA TIME FIXERS</div><div id="w" style="font-weight:700;font-size:36px;white-space:nowrap">{p['world']}</div></div>
@@ -109,7 +109,7 @@ body{{margin:0}} #t span{{color:{p['accent']}}}
 <div id="t" style="position:absolute;left:56px;right:270px;top:130px;font-weight:700;font-size:62px;line-height:1.05;color:{ink}">{p['title']}</div>
 <div id="facts" style="position:absolute;left:56px;width:{fw}px;bottom:262px">{facts}</div>
 <div id="try" style="position:absolute;left:56px;right:56px;top:1104px;display:flex;justify-content:center">
- <div style="background:{p['accent']};color:#fff;border:6px solid #1F2A44;border-radius:30px;padding:14px 28px;font-weight:700;font-size:36px;line-height:1.1;text-align:center;transform:rotate(-1.5deg);box-shadow:8px 8px 0 #1F2A44">Try it: {p['tryit']}</div></div>
+ <div style="background:#D62828;color:#fff;border:6px solid #1F2A44;border-radius:30px;padding:14px 28px;font-weight:700;font-size:36px;line-height:1.1;text-align:center;transform:rotate(-1.5deg);box-shadow:8px 8px 0 #1F2A44">Try it: {p['tryit']}</div></div>
 <div id="foot" style="position:absolute;left:0;right:0;bottom:0;height:120px;background:#1F2A44;display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box">
  <div style="color:#fff"><div style="font-family:Nunito;font-weight:800;font-size:24px;color:#A6DCCB;letter-spacing:1px">EVAN &amp; AAMA TIME FIXERS</div><div id="w" style="font-weight:700;font-size:36px;white-space:nowrap">{p['world']}</div></div>
  <div style="text-align:right"><div style="font-weight:700;font-size:42px;color:#FFC93C">Evan &amp; Aama</div><div style="font-family:Nunito;font-weight:800;font-size:24px;color:#fff">Play free at evanaama.com</div></div>
