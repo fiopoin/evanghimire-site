@@ -6,6 +6,7 @@ Checks per episode:
   * start card shows, Play works, controls hidden on cards and shown during play
   * control buttons sit fully on screen, never on top of the picture, never on each other
   * pause shows the Paused card, Keep going resumes
+  * every drag or slider: start and goal inside the picture and clear of the controls; the test drags it home
   * every tap target: ring inside the picture, not under the speech bubble or a control,
     and a real click at its center lands on the game (not on a button or the bubble)
   * the episode reaches the end card; Next episode is fully visible and opens the next episode
@@ -17,7 +18,14 @@ from playwright.async_api import async_playwright
 VPS = {'phone': (390, 844), 'full': (1920, 1080), 'small': (820, 560)}
 import os
 URL = os.environ.get('UICHECK_URL', 'http://localhost:8766/index.html')
-LAST = 132
+def _last_episode():
+    """Highest episode number in play/*.js, so new seasons are picked up without editing this file."""
+    import glob, re
+    here = os.path.dirname(os.path.abspath(__file__))
+    nums = [int(m) for f in glob.glob(os.path.join(here, '..', 'play', '*.js'))
+            for m in re.findall(r'\bn:\s*(\d+)', open(f, encoding='utf-8').read())]
+    return max(nums)
+LAST = int(os.environ.get('UICHECK_LAST') or _last_episode())
 
 GEOM = """() => {
   const R = e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; };
@@ -41,6 +49,11 @@ STATE = """() => {
       return { id: t.id, ok: t.ok, rect: [a[0], a[1], b[0], b[1]], c, top: top ? (top.id || top.getAttribute('class') || top.tagName) : null,
         inSvg: !!(top && svg.contains(top)) };
     });
+  }
+  if(window.__drag && window.__drag.length){
+    out.drag = window.__drag.map(d => ({ id: d.id, ok: d.ok, from: pt(d.from[0], d.from[1]), to: d.to ? pt(d.to[0], d.to[1]) : null,
+      top: (() => { const f = pt(d.from[0], d.from[1]); const e = document.elementFromPoint(f[0], f[1]); return e ? (e.id || e.getAttribute('class') || e.tagName) : null; })(),
+      inSvg: (() => { const f = pt(d.from[0], d.from[1]); const e = document.elementFromPoint(f[0], f[1]); return !!(e && svg.contains(e)); })() }));
   }
   return out;
 }"""
@@ -126,6 +139,22 @@ async def full_run(ctx, n):
                 if sig == last_sig:
                     await pg.wait_for_timeout(700)
                 last_sig = sig
+            elif s.get('drag'):
+                pick = next((d for d in s['drag'] if d['ok'] and d['to']), None)
+                if pick:
+                    for pnt, nm in ((pick['from'], 'start'), (pick['to'], 'goal')):
+                        if not inside([pnt[0], pnt[1], pnt[0], pnt[1]], g['stage'], 3): issues.append(f"drag {pick['id']} {nm} outside the picture")
+                        for bid, br in g['btns']:
+                            if inside([pnt[0], pnt[1], pnt[0], pnt[1]], br, 0): issues.append(f"drag {pick['id']} {nm} under {bid}")
+                    if not pick['inSvg']: issues.append(f"drag on {pick['id']} starts on {pick['top']}, not the game")
+                    sig = json.dumps(pick)
+                    await pg.mouse.move(*pick['from']); await pg.mouse.down()
+                    await pg.mouse.move(*pick['to'], steps=12); await pg.mouse.up(); clicks += 1
+                    await pg.wait_for_timeout(600)
+                    if sig == last_sig: await pg.wait_for_timeout(700)
+                    last_sig = sig
+                else:
+                    await pg.wait_for_timeout(250)
             else:
                 await pg.wait_for_timeout(250)
         else:
