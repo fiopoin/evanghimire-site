@@ -42,12 +42,12 @@ def scene_html(p):
 @font-face{{font-family:Fredoka;font-weight:700;src:url({F}/fredoka-latin-700-normal.woff2)}}
 @font-face{{font-family:Nunito;font-weight:800;src:url({F}/nunito-latin-800-normal.woff2)}}
 body{{margin:0}} #t span{{color:{p['accent']}}}
-.f{{font-family:Nunito;font-weight:800;font-size:27px;line-height:1.2;color:#FFF3D6;margin:0 0 6px;padding-left:26px;position:relative;text-shadow:0 2px 0 rgba(0,0,0,.35)}}
+.f{{font-family:Nunito;font-weight:800;font-size:{p.get('fact_size',27)}px;line-height:1.2;color:#FFF3D6;margin:0 0 6px;padding-left:26px;position:relative;text-shadow:0 2px 0 rgba(0,0,0,.35)}}
 .f:before{{content:"";position:absolute;left:4px;top:12px;width:11px;height:11px;border-radius:50%;background:#E9C46A}}
 .scr{{position:absolute;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,#b88a2e 60%,#6b4c12);box-shadow:0 1px 2px rgba(0,0,0,.6)}}
 </style></head><body>
 <div id="c" style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#2b1a0e;font-family:Fredoka">
-<img src="{os.path.join(root, p['scene'])}" style="position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover">
+<img src="{os.path.join(root, p['scene'])}" style="position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;object-position:center {p.get('scene_pos','30%')}">
 <div style="position:absolute;left:0;top:0;right:0;height:330px;background:linear-gradient(rgba(20,14,8,.82),rgba(20,14,8,.55) 65%,rgba(20,14,8,0))"></div>
 {cast}
 <div style="position:absolute;left:56px;top:46px"><div id="badge" style="display:inline-block;background:{p['accent']};color:#fff;font-weight:700;font-size:34px;letter-spacing:3px;padding:10px 28px;border-radius:40px;border:5px solid #1F2A44;transform:rotate(-2deg)">TIME FIXERS</div></div>
@@ -55,10 +55,10 @@ body{{margin:0}} #t span{{color:{p['accent']}}}
  <div style="font-family:Nunito;font-weight:800;font-size:22px;letter-spacing:2px;color:#A6DCCB">YEAR</div>
  <div id="yr" style="font-weight:700;font-size:{48 if len(str(p['year']))<=4 else 36}px;white-space:nowrap">{p['year']}</div></div>
 <div id="t" style="position:absolute;left:56px;right:270px;top:130px;font-weight:700;font-size:60px;line-height:1.05;color:#fff;text-shadow:0 3px 8px rgba(0,0,0,.6)">{p['title']}</div>
-<div id="sign" style="position:absolute;left:44px;right:44px;bottom:142px;padding:22px 40px 18px;border-radius:14px;border:6px solid #3b230f;background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 3px,transparent 3px 9px),linear-gradient(#8a5a2e,#6e4421 55%,#5a361a);box-shadow:0 14px 24px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.18)">
+<div id="sign" style="position:absolute;left:{p.get('sign_left',44)}px;right:44px;bottom:142px;padding:22px 40px 18px;border-radius:14px;border:6px solid #3b230f;background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 3px,transparent 3px 9px),linear-gradient(#8a5a2e,#6e4421 55%,#5a361a);box-shadow:0 14px 24px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.18)">
  <div class="scr" style="left:12px;top:12px"></div><div class="scr" style="right:12px;top:12px"></div><div class="scr" style="left:12px;bottom:12px"></div><div class="scr" style="right:12px;bottom:12px"></div>
  <div id="facts">{facts}</div>
- <div id="try" style="margin-top:12px;background:#F2E3B6;color:#3b230f;border-radius:10px;padding:10px 18px;font-weight:700;font-size:31px;line-height:1.12;text-align:center;border:3px solid #3b230f">Try it: {p['tryit']}</div>
+ <div id="try" style="margin-top:12px;background:#F2E3B6;color:#3b230f;border-radius:10px;padding:10px 18px;font-weight:700;font-size:{p.get('try_size',31)}px;line-height:1.12;text-align:center;border:3px solid #3b230f">Try it: {p['tryit']}</div>
 </div>
 <div id="foot" style="position:absolute;left:0;right:0;bottom:0;height:120px;background:#1F2A44;display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box">
  <div style="color:#fff"><div style="font-family:Nunito;font-weight:800;font-size:24px;color:#A6DCCB;letter-spacing:1px">EVAN &amp; AAMA TIME FIXERS</div><div id="w" style="font-weight:700;font-size:36px;white-space:nowrap">{p['world']}</div></div>
@@ -70,7 +70,7 @@ SCENE_CHECK = """() => {
   const R = id => document.getElementById(id).getBoundingClientRect();
   const w = []; const t = R('t'), s = R('sign'), d = R('dial'), yr = R('yr');
   if (t.bottom > 330) w.push('title runs too low; shorten it');
-  if (s.top < 860) w.push('sign is too tall (' + Math.round(s.top) + 'px); shorten the facts');
+  if (s.top < (document.querySelectorAll('img.cast').length ? 860 : 700)) w.push('sign is too tall (' + Math.round(s.top) + 'px); shorten the facts');
   if (yr.width > d.width - 20) w.push('year text too wide for the dial');
   document.querySelectorAll('img.cast').forEach(i => { const r = i.getBoundingClientRect(); const n = i.src.split('/').pop();
     if (!i.complete || !i.naturalWidth) w.push('missing cast image ' + n);
