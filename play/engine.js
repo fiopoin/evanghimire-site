@@ -65,7 +65,7 @@
   const RATIO = {"arjun": 0.3592, "baba": 0.3175, "buwa": 0.3041, "dallu": 0.3066, "gaama": 0.3408, "habba": 0.3196, "kaka": 0.3078, "kaki": 0.2824, "kestrel": 0.4486, "maa": 0.284, "orion": 0.3038, "papa": 0.3049, "ruby": 0.4947, "shivu": 0.3018, "shivusp":0.4027, "orionsp":0.4488, "kestrelsp":0.4444, "fupu":0.2791, "fupa":0.3378, "sanvi":0.2922, "anvi":0.3014, "himu":0.3118, "guru":0.3342, "myra":0.3, "veena":0.3158};
   const HEIGHT = { baba:570, dallu:530, habba:540, buwa:575, gaama:505, maa:525, papa:570, kaka:570, kaki:535, shivu:480, orion:490, kestrel:375, ruby:415, arjun:405, shivusp:540, orionsp:495, kestrelsp:385, fupu:520, fupa:570, sanvi:495, anvi:440, himu:425, guru:575, myra:445, veena:530 };
 
-  const S = { muted:false, ac:null, ep:null, token:0, auto:false, buffers:{} };
+  const S = { muted:false, ac:null, ep:null, token:0, auto:false, buffers:{}, said:new Set() };
   const Abort = new Error('abort');
   const alive = t => { if(t !== S.token) throw Abort; };
 
@@ -177,15 +177,17 @@
   }
   function say(key){
     const t = S.token;
+    S.said.add(key);
     const found = lineOf(key);
     if(!found) return Promise.resolve();
     const [e, [who, text]] = found;
     setBubble(who, text);
     stopVoice();
-    Object.keys(PEOPLE).forEach(k => talking(k, false)); talking(who, true); setTalker(who);
+    Object.keys(PEOPLE).forEach(k => talking(k, false)); talking('evan', false); talking(who, true); setTalker(who);
+    { const md = moodOf(text); if(md || who !== 'aama') react(who, md); } listen(who);
     return new Promise(res => {
       let done = false, tm;
-      const fin = () => { if(done) return; done = true; clearTimeout(tm); talking(who, false); setTalker(null); setTimeout(res, 250); };
+      const fin = () => { if(done) return; done = true; clearTimeout(tm); talking(who, false); setTalker(null); listen(null); setTimeout(res, 250); };
       const readMs = text.length * 58 + 1200;
       const buf = S.buffers[e + '/' + key], a = S.ac;
       if(!S.muted && buf && a){
@@ -314,8 +316,8 @@
     const h = Math.round((HEIGHT[im] || 500) * (opts.scale || 1)), w = Math.round(h * (RATIO[im] || .35));
     if(!p){
       const g = el('g', { id:'p_' + k, class:'person' }, $('people'));
-      g.innerHTML = '<g class="pwalk"><g class="ptalk"><ellipse cx="0" cy="0" rx="' + (w*.42) + '" ry="10" fill="#000" opacity=".13"/><g class="pbreath" style="animation-delay:-' + (Math.random()*3).toFixed(2) + 's"><g class="pimg"' + (opts.flip ? ' transform="scale(-1 1)"' : '') + '>' +
-        '<image href="cast/' + im + '.webp" x="' + (-w/2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" filter="url(#shadowF)"/></g></g></g></g>';
+      g.innerHTML = '<g class="pwalk"><g class="plean"><g class="pmood"><g class="ptalk"><ellipse cx="0" cy="0" rx="' + (w*.42) + '" ry="10" fill="#000" opacity=".13"/><g class="pbreath" style="animation-delay:-' + (Math.random()*3).toFixed(2) + 's"><g class="pimg"' + (opts.flip ? ' transform="scale(-1 1)"' : '') + '>' +
+        '<image href="cast/' + im + '.webp" x="' + (-w/2) + '" y="' + (-h) + '" width="' + w + '" height="' + h + '" filter="url(#shadowF)"/></g></g></g></g></g></g>';
       p = PEOPLE[k] = { g, x, y, h, w };
       buildRig(g.querySelector('.pimg'), k, im, -w/2, -h, w, h);
     }
@@ -339,7 +341,35 @@
   }
   function personDrop(k){ const p = PEOPLE[k]; if(p){ p.g.remove(); delete PEOPLE[k]; } }
   function people(list, opts){ list.forEach(([k, x, y, o]) => person(k, x, y, Object.assign({}, opts || {}, o || {}))); }
-  function talking(who, on){ const p = PEOPLE[who]; if(p) p.g.querySelector('.ptalk').classList.toggle('talk', on); }
+  function talking(who, on){ const p = PEOPLE[who]; if(p) p.g.querySelector('.ptalk').classList.toggle('talk', on); if(who === 'evan') $('evanTalk').classList.toggle('talk', on); }
+  /* ---------- body language: every character reacts to what they say, and listens ---------- */
+  const MOODS = [
+    ['mad', /\b(mad|not fair|no fair|angry|your fault|flip the|frustrated|too hard|can'?t do it|i quit|grr)\b/i],
+    ['scared', /\b(scared|afraid|so deep|butterflies|nervous|scary)\b|\bmy \w+ (is|are|feels?) (wobbly|shaking)/i],
+    ['sad', /\b(sad|disappointed|i lost|we lost|team lost|left out|i missed|oh no|nobody|didn'?t mean|tired|jealous|i wanted it|lonely|it hurts)\b/i],
+    ['happy', /\b(yay|woohoo|hooray|i did it|we did it|i won|i win|goal!|i made it|awesome|thanks|thank you|good game|congrats|we all get|i feel better|go team)\b/i],
+    ['proud', /\b(proud|i'?m learning|brave|i'?ll try|i can(?!'|not))\b/i],
+    ['wow', /\b(whoa|wow|ooh)\b/i]];
+  const moodTimers = {};
+  function moodEl(who){ if(who === 'evan') return $('evanMood'); const p = PEOPLE[who]; return p ? p.g.querySelector('.pmood') : null; }
+  function leanEl(who){ if(who === 'evan') return $('evanLeanG'); const p = PEOPLE[who]; return p ? p.g.querySelector('.plean') : null; }
+  function xOf(who){ if(who === 'evan') return EV.x; if(who === 'aama') return AA.x; const p = PEOPLE[who]; return p ? p.x : null; }
+  function react(who, kind){
+    if(who === 'aama'){ if(kind === 'happy' || kind === 'proud'){ const a = $('aamaSpin'); a.classList.remove('wiggle'); void a.getBBox; requestAnimationFrame(() => a.classList.add('wiggle')); } return; }
+    const m = moodEl(who); if(!m) return;
+    clearTimeout(moodTimers[who]);
+    m.className.baseVal = 'pmood';
+    if(!kind) return;
+    void m.getBoundingClientRect(); m.className.baseVal = 'pmood m-' + kind;
+    const hold = { sad:9000, scared:7000, mad:3500, proud:4000 }[kind] || 1300;
+    moodTimers[who] = setTimeout(() => { m.className.baseVal = 'pmood'; }, hold);
+  }
+  function moodOf(text){ for(const [k, re] of MOODS) if(re.test(text)) return k; return null; }
+  function listen(who){
+    const sx = xOf(who);
+    ['evan'].concat(Object.keys(PEOPLE)).forEach(k => { const l = leanEl(k); if(!l) return;
+      const x = xOf(k); l.style.transform = (who && k !== who && sx != null && x != null && Math.abs(sx - x) > 40) ? 'rotate(' + (sx > x ? 1.6 : -1.6) + 'deg)' : ''; });
+  }
 
   /* scanning */
   let scanAnim = null;
@@ -555,16 +585,16 @@
       const p = { done(){}, rej(){} }; pending = p;
       clearHint(); $('hint').style.display = '';
       const g = el('g', {}, $('hintExtra')), X = val => o.x + (val - o.min) / (o.max - o.min) * o.w;
-      el('rect', { x:o.x - 30, y:o.y - 52, width:o.w + 60, height:104, rx:52, fill:'#FFFFFF', 'fill-opacity':'.92', stroke:'#24324A', 'stroke-opacity':'.15', 'stroke-width':3 }, g);
+      el('rect', { x:o.x - 34, y:o.y - 44, width:o.w + 68, height:112, rx:44, fill:'#FFFFFF', 'fill-opacity':'.92', stroke:'#24324A', 'stroke-opacity':'.15', 'stroke-width':3 }, g);
       el('rect', { x:o.x, y:o.y - 11, width:o.w, height:22, rx:11, fill:'#D9E1EC' }, g);
       if(o.showGoal !== false) el('rect', { x:X(o.goal[0]), y:o.y - 11, width:X(o.goal[1]) - X(o.goal[0]), height:22, rx:11, fill:'#2FBF71', 'fill-opacity':'.55' }, g);
       const fill = el('rect', { x:o.x, y:o.y - 11, width:0, height:22, rx:11, fill:o.color || '#2F6FD6' }, g);
-      if(o.left) { const tx = el('text', { x:o.x - 4, y:o.y + 42, 'font-size':20, 'font-weight':700, fill:'#24324A', 'font-family':'Fredoka,sans-serif', 'text-anchor':'start' }, g); tx.textContent = o.left; }
-      if(o.right){ const tx = el('text', { x:o.x + o.w + 4, y:o.y + 42, 'font-size':20, 'font-weight':700, fill:'#24324A', 'font-family':'Fredoka,sans-serif', 'text-anchor':'end' }, g); tx.textContent = o.right; }
+      if(o.left) { const tx = el('text', { x:o.x - 6, y:o.y + 54, 'font-size':20, 'font-weight':700, fill:'#24324A', 'font-family':'Fredoka,sans-serif', 'text-anchor':'start' }, g); tx.textContent = o.left; }
+      if(o.right){ const tx = el('text', { x:o.x + o.w + 6, y:o.y + 54, 'font-size':20, 'font-weight':700, fill:'#24324A', 'font-family':'Fredoka,sans-serif', 'text-anchor':'end' }, g); tx.textContent = o.right; }
       const knob = el('g', {}, g);
-      el('circle', { cx:0, cy:4, r:34, fill:'#000', opacity:'.18' }, knob);
-      el('circle', { cx:0, cy:0, r:32, fill:'#FFFFFF', stroke:o.color || '#2F6FD6', 'stroke-width':8 }, knob);
-      el('path', { d:'M-10 -9 l-9 9 l9 9 M10 -9 l9 9 l-9 9', stroke:o.color || '#2F6FD6', 'stroke-width':5, fill:'none', 'stroke-linecap':'round', 'stroke-linejoin':'round' }, knob);
+      el('circle', { cx:0, cy:3, r:25, fill:'#000', opacity:'.18' }, knob);
+      el('circle', { cx:0, cy:0, r:23, fill:'#FFFFFF', stroke:o.color || '#2F6FD6', 'stroke-width':6 }, knob);
+      el('path', { d:'M-6 -7 l-7 7 l7 7 M6 -7 l7 7 l-7 7', stroke:o.color || '#2F6FD6', 'stroke-width':5, fill:'none', 'stroke-linecap':'round', 'stroke-linejoin':'round' }, knob);
       const hit = el('rect', { x:o.x - 40, y:o.y - 60, width:o.w + 80, height:120, fill:'transparent', 'pointer-events':'all', class:'hit', style:'cursor:grab;touch-action:none' }, $('hits'));
       const goalMid = (o.goal[0] + o.goal[1]) / 2;
       const set = val => { v = Math.max(o.min, Math.min(o.max, val)); knob.setAttribute('transform', `translate(${X(v)} ${o.y})`); fill.setAttribute('width', X(v) - o.x); if(o.onChange) o.onChange(v);
@@ -611,11 +641,11 @@
   function show(id, on){ $(id).classList.toggle('hidden', !on); syncCtrls(); }
   function resetStage(){
     setPaused(false); evanSuit(false);
-    S.token++;
+    S.token++; S.said = new Set();
     stopVoice(); clearHint(); scanOff(); loops.slice().forEach(h => h.stop()); timers.forEach(clearInterval); timers = [];
     clearInterval(reprompt); pending = null;
     $('drops').innerHTML = ''; $('front').innerHTML = ''; $('scene').innerHTML = ''; $('people').innerHTML = ''; Object.keys(PEOPLE).forEach(k => delete PEOPLE[k]);
-    evanHold(null); evanLean(0); evanHide(false); aamaHide(false);
+    evanHold(null); evanLean(0); evanHide(false); aamaHide(false); react('evan', null); listen(null);
     $('evanWalk').className.baseVal = ''; $('evanJump').classList.remove('jump'); $('aamaSpin').classList.remove('wiggle');
     evanSet(200, 955); aamaSet(734, 945);
     $('bubble').classList.add('hidden'); cast([]);
@@ -669,7 +699,7 @@
     try{
       await e.run(API);
       celebrate();
-      for(const k of (e.outro || ['a_super'])) await say(k);
+      for(const k of (e.outro || ['a_super'])) if(!S.said.has(k)) await say(k);
       await wait(1400);
       $('tipText').textContent = e.tip;
       $('grownText').textContent = e.grown || ''; $('grownBox').classList.toggle('hidden', !e.grown); $('end').classList.toggle('hasGrown', !!e.grown);
@@ -677,7 +707,7 @@
       show('end', true);
       try{ localStorage.setItem('ea_done_' + e.n, '1'); }catch(err){}
       if(!S.auto) T.hit(S.ep + '-finish');
-      await say(e.tipKey || 'a_tip');
+      if(!S.said.has(e.tipKey || 'a_tip')) await say(e.tipKey || 'a_tip');
       if(window.__onEnd) window.__onEnd(e.n);
     }catch(err){ if(err !== Abort){ console.error(err); T.err('error-' + S.ep + '-' + clean(err && err.message || err)); } }
   }
@@ -713,7 +743,7 @@
     if(m) openEpisode(parseInt(m[1], 10), !!m[2]); else goHome();
   }
 
-  const API = { $, node, el, NS, svg, say, wait, anim, tap, choice, taps, drag, slider, tone, scan, scanOff, evanTo, evanSet, evanLean, evanHold, evanHide,
+  const API = { $, node, el, NS, svg, say, react, wait, anim, tap, choice, taps, drag, slider, tone, scan, scanOff, evanTo, evanSet, evanLean, evanHold, evanHide,
     aamaTo, aamaSet, aamaHide, evanSuit, cast, person, personTo, personOut, personDrop, people, celebrate, sfx, loop, every, bbox, get EV(){ return EV; }, get AA(){ return AA; }, get auto(){ return S.auto; } };
 
   window.Game = {

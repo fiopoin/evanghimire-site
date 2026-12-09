@@ -28,7 +28,7 @@
   const meterOf = faces => `<g id="meter"><rect x="150" y="232" width="600" height="124" rx="24" fill="#FFFFFF" stroke="${C}" stroke-width="6"/>` +
     txt(450, 262, 'FEELINGS METER', 20, C, 700) +
     faces.map((k, i) => `<text x="${225 + i * 150}" y="314" font-size="42" text-anchor="middle">${F[k][0]}</text>${txt(225 + i * 150, 344, F[k][1], 16, '#24324A', 700)}`).join('') + `</g>`;
-  const balloon = `<g id="balloonG"><path d="M550 450 q-6 30 4 60" stroke="#868E96" stroke-width="3" fill="none"/><g id="balloon" transform="translate(550 340) scale(.35)"><ellipse cx="0" cy="0" rx="90" ry="110" fill="#FF6B6B"/><ellipse cx="-30" cy="-40" rx="18" ry="30" fill="#FFFFFF" opacity=".45"/><path d="M-10 108 l10 14 l10 -14z" fill="#E03131"/></g></g>`;
+  const balloon = `<g id="balloonG"><path d="M586 360 q-6 24 4 48" stroke="#868E96" stroke-width="3" fill="none"/><g id="balloon" transform="translate(586 280) scale(.3)"><ellipse cx="0" cy="0" rx="90" ry="110" fill="#FF6B6B"/><ellipse cx="-30" cy="-40" rx="18" ry="30" fill="#FFFFFF" opacity=".45"/><path d="M-10 108 l10 14 l10 -14z" fill="#E03131"/></g></g>`;
   const card = (n, title) => `<g id="labCard"><rect x="250" y="236" width="400" height="190" rx="22" fill="#FFFFFF" stroke="${C}" stroke-width="6"/>` +
     `<rect x="250" y="236" width="400" height="56" rx="22" fill="${C}"/><rect x="250" y="266" width="400" height="26" fill="${C}"/>` +
     txt(450, 276, '💛 FEELINGS ' + n, 28, '#FFFFFF', 700) + txt(450, 350, title, 30, '#24324A', 700) + txt(450, 395, 'Big Feelings at Play', 20, C, 600) + `</g>`;
@@ -49,10 +49,10 @@
   }
   async function breathe(E, key){
     E.$('front').innerHTML = balloon;
-    await E.slider({ x:430, y:580, w:240, min:0, max:100, value:0, goal:[88, 100], color:'#FF6B6B', left:'breathe in', right:'big!', showGoal:false,
-      onChange: v => tf(E, 'balloon', `translate(550 340) scale(${(.35 + v / 100 * .6).toFixed(3)})`) }, key);
+    await E.slider({ x:486, y:470, w:200, min:0, max:100, value:0, goal:[88, 100], color:'#FF6B6B', left:'breathe in', right:'big!', showGoal:false,
+      onChange: v => tf(E, 'balloon', `translate(586 280) scale(${(.3 + v / 100 * .5).toFixed(3)})`) }, key);
     await E.say('a_out');
-    await tween(1600, k => tf(E, 'balloon', `translate(550 340) scale(${(.95 - k * .6).toFixed(3)})`));
+    await tween(1600, k => tf(E, 'balloon', `translate(586 280) scale(${(.8 - k * .5).toFixed(3)})`));
     E.$('front').innerHTML = '';
   }
   const opt = (e, lbl) => `<text x="38" y="66" font-size="44" text-anchor="middle">${e}</text>${label(38, 112, lbl)}`;
@@ -344,7 +344,7 @@
       await E.say('a_brave');
       await kindPick(E, [['🤸', 'jump in alone'], ['🚫', 'never swim'], ['🪜', 'one step with San']], 2, 'a_which');
       await E.say('e_good');
-      await Promise.all([E.personTo('sanvi', 640, 1090, 1300), E.evanTo(410, 955, 1200, true)]);
+      await Promise.all([E.personTo('sanvi', 640, 1090, 1300), E.evanTo(410, 955, 1200, true)]); await sleep(400);
       E.$('front').innerHTML = water;
       await E.slider({ x:120, y:420, w:300, min:0, max:100, value:0, goal:[90, 100], color:'#3BA7E0', left:'deck', right:'in!', showGoal:false,
         onChange: v => E.evanSet(410 + v * .4, 955 + v * .8) }, 's_steps');

@@ -89,6 +89,19 @@
   .ptalk.talk{animation:talk .55s ease-in-out infinite alternate}
   @keyframes talk{to{transform:translateY(-6px) scaleY(1.01)}}
   .pwalk.walking{animation:step .32s ease-in-out infinite alternate}
+  /* body language: moods from what a character says, and listeners turning toward the speaker */
+  .plean,.pmood{transform-box:fill-box;transform-origin:50% 100%;transition:transform .45s ease}
+  .pmood.m-sad{transform:translateY(8px) rotate(-2.5deg) scale(.98)}
+  .pmood.m-happy{animation:hop .42s ease-out 2}
+  @keyframes hop{50%{transform:translateY(-24px) scale(1.02,.98)}}
+  .pmood.m-mad{transform:scale(1.015,.99);animation:mshake .11s linear 6}
+  @keyframes mshake{25%{transform:translateX(-6px) scale(1.015,.99)}75%{transform:translateX(6px) scale(1.015,.99)}}
+  .pmood.m-scared{animation:tremble .1s linear infinite}
+  @keyframes tremble{0%,100%{transform:translate(-2px,5px) scale(.97)}50%{transform:translate(2px,5px) scale(.97)}}
+  .pmood.m-wow{animation:pop .4s ease-out 1}
+  @keyframes pop{40%{transform:translateY(-16px) scale(1.03)}}
+  .pmood.m-proud{transform:translateY(-5px) scale(1.025)}
+  @media (prefers-reduced-motion:reduce){.pmood,.plean{animation:none!important;transition:none}}
 
   #muteBtn,#homeBtn,#pauseBtn,#skipBtn{width:var(--b);height:var(--b);flex:0 0 var(--b);border-radius:50%;border:none;background:#fff;
     font-size:calc(var(--b) * .46);box-shadow:0 3px 0 rgba(0,0,0,.15);cursor:pointer;padding:0;font-family:inherit}
@@ -144,11 +157,11 @@
   <g id="drops"></g>
   <g id="people"></g>
   <g id="evanPos" style="transform:translate(200px,955px)">
-    <g id="evanJump"><g id="evanWalk">
+    <g id="evanJump"><g id="evanLeanG" class="plean"><g id="evanMood" class="pmood"><g id="evanTalk" class="ptalk"><g id="evanBreath" class="pbreath"><g id="evanWalk">
       <ellipse cx="0" cy="0" rx="80" ry="12" fill="#000" opacity=".12"/>
       <image id="evanImg" href="evan.webp" x="-172" y="-430" width="344" height="430" filter="url(#shadowF)"/>
       <g id="evanHeld"></g>
-    </g></g>
+    </g></g></g></g></g></g>
     <ellipse class="hit" data-k="evan" cx="0" cy="-215" rx="105" ry="220" fill="transparent" pointer-events="all"/>
   </g>
   <g id="aamaPos" style="transform:translate(734px,945px)">
@@ -215,10 +228,10 @@
 </div>
 </div>
 
-<script src="lines.js?v=1797510000"></script>
+<script src="lines.js?v=1797530000"></script>
 <script src="scene1.js?v=1796016000"></script>
 <script src="faces.js?v=1796016000"></script>
-<script src="engine.js?v=1797500000"></script>
+<script src="engine.js?v=1797530000"></script>
 <script src="episodes.js?v=1797000000"></script>
 <script src="episodes2.js?v=1797000000"></script>
 <script src="episodes3.js?v=1796016000"></script>
@@ -236,7 +249,7 @@
 <script src="episodes15.js?v=1797100000"></script>
 <script src="episodes16.js?v=1797200000"></script>
 <script src="episodes17.js?v=1797300000"></script>
-<script src="episodes18.js?v=1797520000"></script>
+<script src="episodes18.js?v=1797530100"></script>
 <script>Game.boot();</script>
 </body>
 </html>

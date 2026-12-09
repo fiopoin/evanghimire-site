@@ -12204,7 +12204,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Everybody feels disappointed when they lose. Even grown-ups! The feeling gets smaller when you name it. Beep boop!"
+"Feelings fact! Everybody feels disappointed when they lose. Even grown-ups! The feeling gets smaller when you name it."
 ],
 "a_truth": [
 "aama",
@@ -12212,7 +12212,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Good Sport Badge! Beep boop!"
+"You earned the Good Sport Badge!"
 ],
 "a_super": [
 "aama",
@@ -12290,7 +12290,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! When a friend feels sad, just being next to them helps. You don't have to fix it! Beep boop!"
+"Feelings fact! When a friend feels sad, just being next to them helps. You don't have to fix it!"
 ],
 "a_truth": [
 "aama",
@@ -12298,7 +12298,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Cheer Up Badge! Beep boop!"
+"You earned the Cheer Up Badge!"
 ],
 "a_super": [
 "aama",
@@ -12376,7 +12376,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! When we feel mad, we want someone to blame. Mad is okay. Blaming hurts our friends. Beep boop!"
+"Feelings fact! When we feel mad, we want someone to blame. Mad is okay. Blaming hurts our friends."
 ],
 "a_truth": [
 "aama",
@@ -12384,7 +12384,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Team Player Badge! Beep boop!"
+"You earned the Team Player Badge!"
 ],
 "a_super": [
 "aama",
@@ -12470,7 +12470,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Everybody feels left out sometimes. Remember that feeling, and you'll know when to invite someone in. Beep boop!"
+"Feelings fact! Everybody feels left out sometimes. Remember that feeling, and you'll know when to invite someone in."
 ],
 "a_truth": [
 "aama",
@@ -12478,7 +12478,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Invite In Badge! Beep boop!"
+"You earned the Invite In Badge!"
 ],
 "a_super": [
 "aama",
@@ -12564,7 +12564,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Your brain grows stronger every time you practice something hard. Beep boop!"
+"Feelings fact! Your brain grows stronger every time you practice something hard."
 ],
 "a_truth": [
 "aama",
@@ -12572,7 +12572,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Not Yet Power Badge! Beep boop!"
+"You earned the Not Yet Power Badge!"
 ],
 "a_super": [
 "aama",
@@ -12662,7 +12662,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Feeling proud of small steps gives you energy to try again. Beep boop!"
+"Feelings fact! Feeling proud of small steps gives you energy to try again."
 ],
 "a_truth": [
 "aama",
@@ -12670,7 +12670,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Brave Climber Badge! Beep boop!"
+"You earned the Brave Climber Badge!"
 ],
 "a_super": [
 "aama",
@@ -12748,7 +12748,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Taking a break is a strong choice. Your body calms down, and the game will still be there. Beep boop!"
+"Feelings fact! Taking a break is a strong choice. Your body calms down, and the game will still be there."
 ],
 "a_truth": [
 "aama",
@@ -12756,7 +12756,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Cool Down Badge! Beep boop!"
+"You earned the Cool Down Badge!"
 ],
 "a_super": [
 "aama",
@@ -12842,7 +12842,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Fear is your body trying to keep you safe. Small steps show it you're okay. Beep boop!"
+"Feelings fact! Fear is your body trying to keep you safe. Small steps show it you're okay."
 ],
 "a_truth": [
 "aama",
@@ -12850,7 +12850,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Brave Swimmer Badge! Beep boop!"
+"You earned the Brave Swimmer Badge!"
 ],
 "a_super": [
 "aama",
@@ -12928,7 +12928,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Calm words work better than yelling. People listen more when you speak slowly. Beep boop!"
+"Feelings fact! Calm words work better than yelling. People listen more when you speak slowly."
 ],
 "a_truth": [
 "aama",
@@ -12936,7 +12936,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Fair Play Badge! Beep boop!"
+"You earned the Fair Play Badge!"
 ],
 "a_super": [
 "aama",
@@ -13022,7 +13022,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Being happy for a friend makes your own heart feel bigger. Beep boop!"
+"Feelings fact! Being happy for a friend makes your own heart feel bigger."
 ],
 "a_truth": [
 "aama",
@@ -13030,7 +13030,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Happy for You Badge! Beep boop!"
+"You earned the Happy for You Badge!"
 ],
 "a_super": [
 "aama",
@@ -13116,7 +13116,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Excited is a great feeling! A calm body can still be happy inside. Beep boop!"
+"Feelings fact! Excited is a great feeling! A calm body can still be happy inside."
 ],
 "a_truth": [
 "aama",
@@ -13124,7 +13124,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Calm Body Badge! Beep boop!"
+"You earned the Calm Body Badge!"
 ],
 "a_super": [
 "aama",
@@ -13202,7 +13202,7 @@ window.LINES={
 ],
 "a_gadget": [
 "aama",
-"Feelings fact! Everyone has big feelings at field day. Using your feelings tools gets easier every time. Beep boop!"
+"Feelings fact! Everyone has big feelings at field day. Using your feelings tools gets easier every time."
 ],
 "a_truth": [
 "aama",
@@ -13210,7 +13210,7 @@ window.LINES={
 ],
 "a_badge": [
 "aama",
-"You earned the Feelings Champion Badge! Beep boop!"
+"You earned the Feelings Champion Badge!"
 ],
 "a_super": [
 "aama",
