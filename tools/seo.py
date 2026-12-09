@@ -39,6 +39,10 @@ for p in pages:
         ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Evan & Aama", "alternateName": ["Evan and Aama", "evanaama"],
               "url": SITE, "description": "Fix-it adventures for kids 3 and up with Evan and his robot friend Aama."}
         tags.append(f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+        if CFG.get("social"):  # the show's social accounts, so search engines link them to the site (Dec 8, 2026)
+            org = {"@context": "https://schema.org", "@type": "Organization", "name": "Evan & Aama", "url": SITE,
+                   "logo": SITE + "img/share.jpg", "sameAs": list(CFG["social"].values())}
+            tags.append(f'<script type="application/ld+json">{json.dumps(org, ensure_ascii=False)}</script>')
     block = START + "".join(tags) + END
     if "</head>" not in s:
         continue
