@@ -345,9 +345,9 @@
   /* ---------- body language: every character reacts to what they say, and listens ---------- */
   const MOODS = [
     ['mad', /\b(mad|not fair|no fair|angry|your fault|flip the|frustrated|too hard|can'?t do it|i quit|grr)\b/i],
-    ['scared', /\b(scared|afraid|so deep|butterflies|nervous|scary)\b|\bmy \w+ (is|are|feels?) (wobbly|shaking)/i],
-    ['sad', /\b(sad|disappointed|i lost|we lost|team lost|left out|i missed|oh no|nobody|didn'?t mean|tired|jealous|i wanted it|lonely|it hurts)\b/i],
-    ['happy', /\b(yay|woohoo|hooray|i did it|we did it|i won|i win|goal!|i made it|awesome|thanks|thank you|good game|congrats|we all get|i feel better|go team)\b/i],
+    ['scared', /\b(scared|afraid|so deep|butterflies|nervous|scary|worried|too much|so loud)\b|\bmy \w+ (is|are|feels?) (wobbly|shaking)/i],
+    ['sad', /\b(sad|disappointed|shy|bored|i miss|i lost|we lost|team lost|left out|i missed|oh no|nobody|didn'?t mean|tired|jealous|i wanted it|lonely|it hurts)\b/i],
+    ['happy', /\b(yay|woohoo|hooray|i'?m winning|yes!|wahoo|it works|it'?s working|i got it|we got it|i did it|we did it|i won|i win|goal!|i made it|awesome|thanks|thank you|good game|congrats|we all get|i feel better|go team)\b/i],
     ['proud', /\b(proud|i'?m learning|brave|i'?ll try|i can(?!'|not))\b/i],
     ['wow', /\b(whoa|wow|ooh)\b/i]];
   const moodTimers = {};
@@ -359,10 +359,25 @@
     const m = moodEl(who); if(!m) return;
     clearTimeout(moodTimers[who]);
     m.className.baseVal = 'pmood';
+    if(who === 'evan') evanFace(kind);
     if(!kind) return;
     void m.getBoundingClientRect(); m.className.baseVal = 'pmood m-' + kind;
-    const hold = { sad:9000, scared:7000, mad:3500, proud:4000 }[kind] || 1300;
-    moodTimers[who] = setTimeout(() => { m.className.baseVal = 'pmood'; }, hold);
+    const hold = { sad:9000, scared:7000, mad:4500, proud:4000, happy:3500, wow:2500 }[kind] || 1300;
+    moodTimers[who] = setTimeout(() => { m.className.baseVal = 'pmood'; if(who === 'evan') evanFace(null); }, hold);
+  }
+  /* Evan's face follows his mood (only in his everyday outfit) */
+  const EVAN_FACE = { happy:'evan_happy.webp', proud:'evan_happy.webp', sad:'evan_sad.webp', mad:'evan_mad.webp', scared:'evan_scared.webp', wow:'evan_wow.webp' };
+  Object.values(EVAN_FACE).forEach(f => { const i = new Image(); i.src = f; });
+  let evanBase = null;
+  function evanFace(kind){
+    const im = $('evanImg'); if(!im) return;
+    const cur = im.getAttribute('href');
+    if(evanBase === null || !Object.values(EVAN_FACE).includes(cur)) evanBase = cur;
+    if(evanBase !== 'evan.webp') return;
+    const want = (kind && EVAN_FACE[kind]) || 'evan.webp';
+    if(cur === want) return;
+    im.setAttribute('href', want);
+    const jaw = document.querySelector('#evanWalk .rig .jaw'); if(jaw) jaw.setAttribute('href', want);
   }
   function moodOf(text){ for(const [k, re] of MOODS) if(re.test(text)) return k; return null; }
   function listen(who){
@@ -721,7 +736,7 @@
       if(sn !== lastSeason){
         lastSeason = sn;
         const h = document.createElement('div'); h.className = 'season';
-        h.innerHTML = sn === 1 ? '<b>Season 1</b><span>Fixing things at home</span>' : sn === 2 ? '<b>Season 2</b><span>The Trip to Nepal</span>' : sn === 3 ? '<b>Season 3</b><span>Mission to the Planets</span>' : sn === 4 ? '<b>Season 4</b><span>Frosty Moon: First Principles</span>' : sn === 5 ? '<b>Season 5</b><span>Big Ideas</span>' : sn === 6 ? '<b>Season 6</b><span>Cousin Week at the Lake</span>' : sn === 7 ? '<b>Season 7</b><span>The Spy Club Next Door</span>' : sn === 8 ? '<b>Season 8</b><span>Treasure Map West</span>' : sn === 9 ? '<b>Season 9</b><span>Time Gate Rome</span>' : sn === 10 ? '<b>Season 10</b><span>Castles and Codes</span>' : sn === 11 ? '<b>Season 11</b><span>Spies of Space and Time</span>' : sn === 12 ? '<b>Season 12</b><span>Evan\'s Build Lab</span>' : sn === 13 ? '<b>Season 13</b><span>Kitchen Lab</span>' : sn === 14 ? '<b>Season 14</b><span>Inside Me</span>' : sn === 15 ? '<b>Season 15</b><span>Planet Lab</span>' : sn === 16 ? '<b>Season 16</b><span>Animal Detectives</span>' : sn === 17 ? '<b>Season 17</b><span>Money and Numbers</span>' : '<b>Season 18</b><span>Big Feelings at Play</span>';
+        h.innerHTML = sn === 1 ? '<b>Season 1</b><span>Fixing things at home</span>' : sn === 2 ? '<b>Season 2</b><span>The Trip to Nepal</span>' : sn === 3 ? '<b>Season 3</b><span>Mission to the Planets</span>' : sn === 4 ? '<b>Season 4</b><span>Frosty Moon: First Principles</span>' : sn === 5 ? '<b>Season 5</b><span>Big Ideas</span>' : sn === 6 ? '<b>Season 6</b><span>Cousin Week at the Lake</span>' : sn === 7 ? '<b>Season 7</b><span>The Spy Club Next Door</span>' : sn === 8 ? '<b>Season 8</b><span>Treasure Map West</span>' : sn === 9 ? '<b>Season 9</b><span>Time Gate Rome</span>' : sn === 10 ? '<b>Season 10</b><span>Castles and Codes</span>' : sn === 11 ? '<b>Season 11</b><span>Spies of Space and Time</span>' : sn === 12 ? '<b>Season 12</b><span>Evan\'s Build Lab</span>' : sn === 13 ? '<b>Season 13</b><span>Kitchen Lab</span>' : sn === 14 ? '<b>Season 14</b><span>Inside Me</span>' : sn === 15 ? '<b>Season 15</b><span>Planet Lab</span>' : sn === 16 ? '<b>Season 16</b><span>Animal Detectives</span>' : sn === 17 ? '<b>Season 17</b><span>Money and Numbers</span>' : sn === 18 ? '<b>Season 18</b><span>Big Feelings at Play</span>' : '<b>Season 19</b><span>Shivu’s Big Visit</span>';
         g.appendChild(h);
       }
       let done = false; try{ done = localStorage.getItem('ea_done_' + e.n) === '1'; }catch(err){}

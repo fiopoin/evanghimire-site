@@ -13288,5 +13288,1097 @@ window.LINES={
 "aama",
 "Evan, you used every feelings tool today. You named it, you breathed, and you were kind!"
 ]
+},
+"ep217": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred seventeen. Season nineteen. Welcome to Shivu's Big Visit! Waiting at arrivals."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Waiting feels longer when you just stare at the clock. A game or a song makes time go faster!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When waiting is hard, name the feeling, breathe, and give the waiting a job."
+],
+"a_badge": [
+"aama",
+"You earned the Good Waiter Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Mom! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! At the airport, hold a grown-up's hand and stay behind the rope."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"dallu",
+"Evan, Papa, Maa and Shivu are flying all the way from Nepal today!"
+],
+"mo_sign": [
+"dallu",
+"Drag the welcome sign up front, so Shivu sees it first."
+],
+"e_where": [
+"evan",
+"Where are they? Let's check the board!"
+],
+"a_delay": [
+"aama",
+"The board says delayed. Their plane will land a little later."
+],
+"e_worry": [
+"evan",
+"Delayed? Are they okay? I'm worried. And I don't want to wait!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan worried?"
+],
+"e_name": [
+"evan",
+"I feel worried."
+],
+"a_body": [
+"aama",
+"Where do you feel worried in your body?"
+],
+"e_body": [
+"evan",
+"My tummy feels tight, and my feet won't stay still."
+],
+"e_calm": [
+"evan",
+"My tummy feels softer now."
+],
+"mo_safe": [
+"dallu",
+"Planes wait safely in the sky when the airport is busy. They're okay, sweetie."
+],
+"a_which": [
+"aama",
+"How can Evan wait well? Tap it!"
+],
+"e_good": [
+"evan",
+"Let's sing a waiting song! One little plane, two little planes!"
+],
+"a_landed": [
+"aama",
+"Look! The board says landed!"
+],
+"s_hi": [
+"shivu",
+"Evan! We're here! I missed you so much!"
+],
+"e_yay": [
+"evan",
+"Shivu! Yay! You're here!"
+]
+},
+"ep218": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred eighteen. Shy hello."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Lots of kids feel shy with family they haven't seen for a long time. The shy feeling melts as you play together."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Shy is okay. Take a breath, then pick a hello that feels right."
+],
+"a_badge": [
+"aama",
+"You earned the Brave Hello Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Maa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Grown-ups ask before a hug. You can wave, say namaste or give a high five instead."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"maa",
+"Evan! Look how tall you've grown! Come say hello to Maa and Papa."
+],
+"p_hi": [
+"papa",
+"Hello, Evan! Do you remember me? I'm Papa!"
+],
+"e_hide": [
+"evan",
+"I'll just hide behind Aama for a bit."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan shy?"
+],
+"e_name": [
+"evan",
+"I feel shy."
+],
+"a_body": [
+"aama",
+"Where do you feel shy in your body?"
+],
+"e_body": [
+"evan",
+"My cheeks feel hot, and I want to hide my face."
+],
+"e_calm": [
+"evan",
+"I feel a little braver now."
+],
+"a_warm": [
+"aama",
+"You don't have to hug. You can pick a hello that feels right to you."
+],
+"a_which": [
+"aama",
+"What brave hello can Evan pick? Tap it!"
+],
+"e_good": [
+"evan",
+"Namaste, Maa! Namaste, Papa!"
+],
+"m_namaste": [
+"maa",
+"Namaste, Evan! That was a lovely hello."
+],
+"m_flowers": [
+"maa",
+"We brought you marigold flowers from Nepal. Drag the garland to me, and I'll show you how to wear it!"
+],
+"m_thanks": [
+"maa",
+"Beautiful! Thank you, Evan."
+]
+},
+"ep219": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred nineteen. Mine!"
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Saying mine is often a worried feeling. Turns and a timer help everyone feel safe."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When sharing feels scary, use turns and a timer. You'll get it back!"
+],
+"a_badge": [
+"aama",
+"You earned the Turn Taker Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Toys with small batteries stay with grown-ups for battery changes."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"shivu",
+"Evan, is that your new robot? It's so cool!"
+],
+"s_ask": [
+"shivu",
+"Can I play with it, please?"
+],
+"e_mine": [
+"evan",
+"No! It's mine! You might break it!"
+],
+"s_sad": [
+"shivu",
+"Oh. Okay."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan worried?"
+],
+"e_name": [
+"evan",
+"I feel worried he'll break it."
+],
+"a_body": [
+"aama",
+"Where do you feel worried in your body?"
+],
+"e_body": [
+"evan",
+"My hands are holding the robot really tight."
+],
+"e_calm": [
+"evan",
+"My hands feel looser now."
+],
+"a_turns": [
+"aama",
+"Here's a trick. Take turns with a timer. When the timer ends, the toy comes back."
+],
+"a_which": [
+"aama",
+"What can Evan do? Tap it!"
+],
+"e_good": [
+"evan",
+"Shivu, you can have a turn. Five minutes on the timer, okay?"
+],
+"a_give": [
+"aama",
+"Drag the robot to Shivu for his turn."
+],
+"s_back": [
+"shivu",
+"Time's up! Here you go, Evan. Thanks for sharing!"
+],
+"e_fun": [
+"evan",
+"Sharing was fun! Want to build a robot garage together?"
+]
+},
+"ep220": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty. Broken rocket."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Accidents happen to everyone. Saying sorry and fixing it together makes friends even closer."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. A real sorry says what happened and offers to help. Forgiving is a kind choice."
+],
+"a_badge": [
+"aama",
+"You earned the Big Forgiver Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Build block towers away from doorways, so nobody trips on them."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"shivu",
+"Evan, what are you building?"
+],
+"e_build": [
+"evan",
+"A rocket! Drag the blocks to build it, bottom to top!"
+],
+"e_tall": [
+"evan",
+"My rocket is ready to blast off!"
+],
+"s_oops": [
+"shivu",
+"Oops! My elbow bumped it!"
+],
+"e_hurt": [
+"evan",
+"My rocket! Shivu, you broke it!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan sad?"
+],
+"e_name": [
+"evan",
+"I feel sad. And hurt."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My eyes feel wet, and my chest feels heavy."
+],
+"e_calm": [
+"evan",
+"The heavy feeling is lighter now."
+],
+"s_sorry": [
+"shivu",
+"Evan, I'm sorry I knocked your rocket down. It was an accident. Can I help you build it again?"
+],
+"a_which": [
+"aama",
+"What can Evan say to Shivu? Tap it!"
+],
+"e_good": [
+"evan",
+"I forgive you, Shivu. Let's build it again, together!"
+],
+"s_better": [
+"shivu",
+"This one's even taller! Three, two, one, blast off!"
+]
+},
+"ep221": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty one. The big family dinner."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Big, happy, noisy dinners can feel like too much. A quiet break helps your body reset."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When everything feels too much, ask for a short quiet break, then come back."
+],
+"a_badge": [
+"aama",
+"You earned the Quiet Corner Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Maa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Hot dishes stay in the middle of the table. Let a grown-up serve them."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"maa",
+"Dinner time! Everyone is here tonight!"
+],
+"m_dinner": [
+"maa",
+"Dal, rice, momos and Habba's favorite potatoes!"
+],
+"e_loud": [
+"evan",
+"It's so loud! Everybody is talking at once! It's too much!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is it all too much for Evan?"
+],
+"e_name": [
+"evan",
+"It feels like too much."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My ears feel full, and I want to cover them."
+],
+"e_calm": [
+"evan",
+"My ears feel calmer now."
+],
+"a_which": [
+"aama",
+"What can Evan do? Tap it!"
+],
+"e_good": [
+"evan",
+"Maa, can I take a quiet break, please?"
+],
+"m_corner": [
+"maa",
+"Of course. Let's make a quiet corner."
+],
+"m_pillow": [
+"maa",
+"Drag the soft pillow to the quiet corner."
+],
+"e_better": [
+"evan",
+"It's nice and quiet here. I feel better."
+],
+"m_back": [
+"maa",
+"Come back to the table whenever you're ready. We saved you some momos!"
+]
+},
+"ep222": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty two. Long car ride."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Your brain loves a little game when you're bored. Spotting things outside wakes it right up!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When you feel bored, name it, then turn the waiting into a game."
+],
+"a_badge": [
+"aama",
+"You earned the Road Trip Star Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Ride in your car seat with the straps snug, every trip, even short ones."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"papa",
+"Road trip to the big waterfall! Quick stop to stretch our legs."
+],
+"p_stop": [
+"papa",
+"We're halfway there. One more hour to go."
+],
+"e_bored": [
+"evan",
+"One more hour? I'm so bored! Are we there yet?"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan bored?"
+],
+"e_name": [
+"evan",
+"I feel bored. And cranky."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My legs want to kick, and I keep sighing."
+],
+"e_calm": [
+"evan",
+"My legs feel calmer now."
+],
+"a_which": [
+"aama",
+"What can Evan do on the long ride? Tap it!"
+],
+"e_good": [
+"evan",
+"Papa, let's play I spy!"
+],
+"p_spy": [
+"papa",
+"I spy with my little eye, something red! Tap it!"
+],
+"e_stop": [
+"evan",
+"The stop sign! I got it!"
+],
+"p_more": [
+"papa",
+"Great spying! Your turn next, all the way to the waterfall."
+]
+},
+"ep223": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty three. Habba's slow walk."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! When you slow down, you notice more: birds, flowers and stories!"
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Walking at someone else's pace is a kind way to show respect."
+],
+"a_badge": [
+"aama",
+"You earned the Patient Walker Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Habba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Walk on the path, not the road, and stop at every corner with your grown-up."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"habba",
+"Evan, let's walk slowly to the pond today."
+],
+"h_walk": [
+"habba",
+"My legs move slowly, Evan. Walk with me."
+],
+"e_fast": [
+"evan",
+"Come on, Habba! Hurry! I'm already here!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan impatient?"
+],
+"e_name": [
+"evan",
+"I feel impatient."
+],
+"a_body": [
+"aama",
+"Where do you feel impatient in your body?"
+],
+"e_body": [
+"evan",
+"My legs want to run, and I keep bouncing."
+],
+"e_calm": [
+"evan",
+"My legs feel slower now."
+],
+"a_pace": [
+"aama",
+"Habba's knees are older and slower. Walking together is a way to say I love you."
+],
+"a_which": [
+"aama",
+"What can Evan do? Tap it!"
+],
+"e_good": [
+"evan",
+"Habba, I'll hold your hand. We'll walk together."
+],
+"a_slide": [
+"aama",
+"Slide slowly to walk with Habba to the pond."
+],
+"h_duck": [
+"habba",
+"Look, Evan! Baby ducks. If we ran, we'd have missed them."
+],
+"e_duck": [
+"evan",
+"Slow walks are the best, Habba!"
+]
+},
+"ep224": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty four. Maa's big work call."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Helping a grown-up by waiting quietly is a real way to show love."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When a grown-up is busy, a quiet job helps the time pass. Then it's your turn."
+],
+"a_badge": [
+"aama",
+"You earned the Quiet Helper Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Maa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Laptop cords stay tucked away so nobody trips over them."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"maa",
+"Evan, I have a big work call with my team in Nepal."
+],
+"m_call": [
+"maa",
+"It will take twenty minutes. Can you play quietly while I talk?"
+],
+"e_show": [
+"evan",
+"But I want to show you my drawing right now!"
+],
+"m_wait": [
+"maa",
+"Shh, I'm on the call now, sweetheart. Right after, I promise."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Does Evan feel left out?"
+],
+"e_name": [
+"evan",
+"I feel left out."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My lip wobbles, and I want to pull Maa's arm."
+],
+"e_calm": [
+"evan",
+"I feel okay now. I can wait."
+],
+"a_which": [
+"aama",
+"What can Evan do? Tap it!"
+],
+"e_good": [
+"evan",
+"I'll play quietly with my puzzle."
+],
+"a_puzzle": [
+"aama",
+"Drag the puzzle pieces into place, nice and quiet."
+],
+"m_done": [
+"maa",
+"All done! Thank you for being so quiet, Evan. Now show me that drawing!"
+],
+"e_hug": [
+"evan",
+"Here it is! It's you, me and Shivu at the pond!"
+]
+},
+"ep225": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty five. I want that toy."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Wanting something is okay. Waiting for it can make it feel even more special."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Hearing no is hard. Name the feeling, breathe, and save the wish for later."
+],
+"a_badge": [
+"aama",
+"You earned the Wish Lister Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! In a store, stay where your grown-up can see you, and hold the cart."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"papa",
+"We're here to buy a birthday present for your friend Ruby."
+],
+"e_want": [
+"evan",
+"Papa, look! The Mega Racer! Can I have it? Please?"
+],
+"p_no": [
+"papa",
+"Not today, Evan. Today we're shopping for Ruby."
+],
+"e_but": [
+"evan",
+"But I want it! I really, really want it!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan disappointed?"
+],
+"e_name": [
+"evan",
+"I feel disappointed."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My face is frowning, and I want to stomp."
+],
+"e_calm": [
+"evan",
+"The stompy feeling is gone."
+],
+"a_which": [
+"aama",
+"What can Evan do? Tap it!"
+],
+"e_good": [
+"evan",
+"Can I put it on my wish list for my birthday?"
+],
+"p_wish": [
+"papa",
+"Great idea! Drag the picture onto your wish list."
+],
+"p_proud": [
+"papa",
+"I'm proud of you, Evan. That was very grown-up."
+]
+},
+"ep226": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty six. Evan's school show."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Nervous feelings mean your body is getting ready. A slow breath tells it you're safe."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Brave means doing it even when you're nervous. Find a friendly face, breathe, and start small."
+],
+"a_badge": [
+"aama",
+"You earned the Brave Singer Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! On a stage, watch for the edge and walk, never run."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"shivu",
+"Evan, Papa, Maa and I are in the front row! Go Evan!"
+],
+"s_cheer": [
+"shivu",
+"We'll cheer the loudest!"
+],
+"a_mic": [
+"aama",
+"Drag the microphone over to Evan."
+],
+"e_nervous": [
+"evan",
+"So many people are watching. My knees are wobbly!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan nervous?"
+],
+"e_name": [
+"evan",
+"I feel nervous."
+],
+"a_body": [
+"aama",
+"Where do you feel nervous in your body?"
+],
+"e_body": [
+"evan",
+"My heart is racing, and my hands are sweaty."
+],
+"e_calm": [
+"evan",
+"My heart is slowing down."
+],
+"a_which": [
+"aama",
+"What can Evan do? Tap it!"
+],
+"e_good": [
+"evan",
+"I see Shivu, Papa and Maa smiling at me. I can do it!"
+],
+"a_sing": [
+"aama",
+"Tap Evan to sing! One note at a time."
+],
+"s_wow": [
+"shivu",
+"That was amazing, Evan!"
+],
+"e_did": [
+"evan",
+"I was nervous, and I did it anyway!"
+]
+},
+"ep227": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty seven. Shivu's turn to choose."
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Fair doesn't mean you always win. It means everybody gets a turn."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. When you want different things, use words, listen, and find a fair way."
+],
+"a_badge": [
+"aama",
+"You earned the Fair Chooser Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Play cricket with a soft ball, and stand back when someone is batting."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"shivu",
+"Evan, what should we play in the backyard?"
+],
+"e_tag": [
+"evan",
+"Tag! We always play tag!"
+],
+"s_cricket": [
+"shivu",
+"But I want to teach you cricket! Everyone plays it in Nepal."
+],
+"e_frus": [
+"evan",
+"No! I want tag! You never listen!"
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan frustrated?"
+],
+"e_name": [
+"evan",
+"I feel frustrated."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My hands are tight, and my voice wants to get loud."
+],
+"e_calm": [
+"evan",
+"My voice feels calm now."
+],
+"a_which": [
+"aama",
+"What can Evan say? Tap it!"
+],
+"e_good": [
+"evan",
+"Let's take turns choosing. Flip a coin to see who picks first?"
+],
+"s_flip": [
+"shivu",
+"Good idea! Tap the coin to flip it!"
+],
+"s_first": [
+"shivu",
+"The bat side! Cricket first, then tag. Deal?"
+],
+"e_stumps": [
+"evan",
+"Deal! Drag the stumps to set up the wicket!"
+],
+"s_next": [
+"shivu",
+"Next game, you choose, Evan. Fair is fair!"
+]
+},
+"ep228": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty eight. Missing Shivu. The season finale!"
+],
+"a_gadget": [
+"aama",
+"Feelings fact! Sad goodbyes mean happy times happened. Memories help you feel close, even far away."
+],
+"a_truth": [
+"aama",
+"Remember, feelings friends. Missing someone shows how much you love them. Keep the memories, and plan the next call."
+],
+"a_badge": [
+"aama",
+"You earned the Family Heart Badge!"
+],
+"a_super": [
+"aama",
+"Super kind, Evan and Mom! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Video calls happen with a grown-up close by, and only with people you know."
+],
+"a_out": [
+"aama",
+"Now let the air out slowly. Whoosh."
+],
+"a_breathe": [
+"aama",
+"Let's take a balloon breath. Slide slowly to fill the balloon, and breathe in."
+],
+"case": [
+"dallu",
+"Good morning, Evan. Papa, Maa and Shivu flew home to Nepal last night."
+],
+"e_miss": [
+"evan",
+"The house is so quiet. I miss Shivu already."
+],
+"a_meter": [
+"aama",
+"Slide the feelings meter. Is Evan sad?"
+],
+"e_name": [
+"evan",
+"I feel sad. I miss Shivu."
+],
+"a_body": [
+"aama",
+"Where do you feel it in your body?"
+],
+"e_body": [
+"evan",
+"My chest feels empty, and my eyes are a little wet."
+],
+"e_calm": [
+"evan",
+"I feel a little better."
+],
+"mo_box": [
+"dallu",
+"Let's make a memory box, so your best moments stay close."
+],
+"mo_drag": [
+"dallu",
+"Drag the photo, the cricket bat and the marigold into the box."
+],
+"a_which": [
+"aama",
+"What can Evan do when he misses someone? Tap it!"
+],
+"e_good": [
+"evan",
+"Can we call Shivu, Mom?"
+],
+"mo_tap": [
+"dallu",
+"Of course! Tap the tablet to call."
+],
+"s_call": [
+"shivu",
+"Evan! I miss you too! Let's play cricket again next summer!"
+],
+"e_call": [
+"evan",
+"Deal! And next time, I'll visit you in Nepal!"
+],
+"a_season": [
+"aama",
+"What a visit! You waited, shared, forgave, and said a brave hello. See you next season!"
+]
 }
 };
