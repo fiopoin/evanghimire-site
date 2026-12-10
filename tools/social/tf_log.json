@@ -16,5 +16,25 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-10",
+  "world": "How It Works",
+  "title": "Cai Lun's paper recipe",
+  "year": "105",
+  "picture": "canva",
+  "sources": [
+   "https://www.britannica.com/biography/Cai-Lun",
+   "https://www.cabinet.ox.ac.uk/node/7013",
+   "https://paper.gatech.edu/index.php/early-papermaking",
+   "https://content.lib.washington.edu/historicalbookartsweb/paper.html"
+  ],
+  "note": "Chrome not connected this run; scene made with the Canva connector (generate-image, three references) instead of Flow plus Canva AI in Chrome",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
