@@ -15044,5 +15044,705 @@ window.LINES={
 "baba",
 "Next time, we'll visit the oilfield of today, and the new ideas still coming."
 ]
+},
+"ep241": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty one. Season twenty one. Welcome to Time Fixers: Fracking and New Water! Locked in the Rock."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Shale is a tight rock. Its tiny spaces hold oil and gas, but they barely connect, so nothing flows."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Some oil and gas are locked in tight rock, and it takes a clever idea to let them out."
+],
+"a_badge": [
+"aama",
+"You earned the Rock Detective Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Never climb on oilfield tanks, pipes or equipment. Look from behind the fence."
+],
+"case": [
+"aama",
+"Our oilfield crew is back! This season we follow one big idea, and the water that comes with it."
+],
+"p_puzzle": [
+"papa",
+"Here's a puzzle, Evan. There is gas down there, but the well brings up almost nothing."
+],
+"a_window": [
+"aama",
+"Let's look underground through my window. The deep gray layer is tight rock called shale."
+],
+"a_zoom": [
+"aama",
+"Tap the rock three times to zoom in close."
+],
+"e_stuck": [
+"evan",
+"I see little gas bubbles! But they're stuck in tiny spaces."
+],
+"p_sponge": [
+"papa",
+"It's like a sponge with no holes between the bubbles. The gas can't get out by itself."
+],
+"a_quiz": [
+"aama",
+"Why can't the gas flow out? Tap it!"
+],
+"e_good": [
+"evan",
+"The tiny spaces aren't connected! We need to open a path."
+]
+},
+"ep242": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty two. The First Frac."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In nineteen forty seven, at the Klepper well in Kansas, a company called Stanolind tried the first fracturing test."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Pushing liquid hard enough can crack tight rock and open a path for gas."
+],
+"a_badge": [
+"aama",
+"You earned the Frac Pioneer Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! High pressure lines are for trained crews only. Kids stay far back with a grown up."
+],
+"case": [
+"aama",
+"Time dial set! Kansas, nineteen forty seven."
+],
+"b_idea": [
+"baba",
+"These engineers have a new idea. What if we push liquid down the well so hard that the rock cracks?"
+],
+"a_push": [
+"aama",
+"They pumped about a thousand gallons of thick liquid down the well."
+],
+"a_pressure": [
+"aama",
+"Slide to push up the pressure, and watch the rock."
+],
+"e_crack": [
+"evan",
+"It cracked! Now the gas has a little road to the well."
+],
+"b_name": [
+"baba",
+"They called it hydraulic fracturing. Hydraulic means pushing with liquid. People say fracking for short."
+],
+"a_quiz": [
+"aama",
+"How does fracturing open the rock? Tap it!"
+],
+"e_good": [
+"evan",
+"Push liquid really hard to crack the rock!"
+]
+},
+"ep243": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty three. Sand Holds the Door."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Grains that hold a crack open are called proppant. The nineteen forty seven test used sand from the Arkansas River."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Tiny grains of sand hold the cracks open, so the gas can keep flowing."
+],
+"a_badge": [
+"aama",
+"You earned the Sand Propper Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Sand at a work site is not a sandbox. Play in sand only where grown ups say it is safe."
+],
+"case": [
+"aama",
+"We are still in Kansas, nineteen forty seven. Watch the crack."
+],
+"s_shut": [
+"shivu",
+"Uh oh! When the pumps stop, the rock squeezes the crack shut again."
+],
+"a_grains": [
+"aama",
+"Here's the trick. Mix sand into the liquid. The grains get stuck in the crack and hold it open, like a door stop."
+],
+"a_sand": [
+"aama",
+"Drag the sand bag down into the well."
+],
+"e_open": [
+"evan",
+"The sand is holding the door open! The gas can keep coming."
+],
+"s_river": [
+"shivu",
+"And this sand came from the Arkansas River!"
+],
+"a_quiz": [
+"aama",
+"What holds the cracks open? Tap it!"
+],
+"e_good": [
+"evan",
+"Sand grains! Tiny, but super strong."
+]
+},
+"ep244": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty four. The nine hundred dollar job."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! On March seventeenth, nineteen forty nine, Halliburton crews did the first two fracturing jobs for customers. In the first year, crews treated three hundred thirty two wells."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. A good idea grows when a team brings it to lots of people."
+],
+"a_badge": [
+"aama",
+"You earned the Frac Crew Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Big trucks can't see small kids. Stay on the sidewalk and far from where trucks turn."
+],
+"case": [
+"aama",
+"Next stop, Oklahoma, nineteen forty nine."
+],
+"p_first": [
+"papa",
+"Today is a big day. Halliburton crews are doing the very first fracturing jobs for real customers."
+],
+"a_trucks": [
+"aama",
+"They need a pump truck and a sand truck at the well."
+],
+"a_drive": [
+"aama",
+"Drag each truck to its spot by the well."
+],
+"e_pump": [
+"evan",
+"Pumps on! Sand in! Crack the rock!"
+],
+"p_cost": [
+"papa",
+"This job near Duncan cost nine hundred dollars. Another one in Texas, that same day, cost one thousand."
+],
+"a_quiz": [
+"aama",
+"When were the first fracturing jobs for customers? Tap it!"
+],
+"e_good": [
+"evan",
+"Nineteen forty nine!"
+]
+},
+"ep245": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty five. Mitchell Keeps Trying."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! George Mitchell's company drilled its first Barnett Shale well in nineteen eighty one, and kept testing new ideas for more than fifteen years."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Big ideas often take many tries. Keep testing, keep learning."
+],
+"a_badge": [
+"aama",
+"You earned the Never Give Up Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! When something is hard, ask a grown up for help. Trying again is brave."
+],
+"case": [
+"aama",
+"Time dial set for north Texas, nineteen eighty one."
+],
+"b_mitchell": [
+"baba",
+"This is George Mitchell's well. He believes there is lots of gas in this shale rock."
+],
+"e_tiny": [
+"evan",
+"But only a tiny puff comes out."
+],
+"a_try": [
+"aama",
+"Tap the try button to test again. And again. And again!"
+],
+"b_years": [
+"baba",
+"Mitchell's teams tried for years. Some people called it a waste of money. He didn't give up."
+],
+"e_again": [
+"evan",
+"I don't give up either. Like when I learned to tie my boots!"
+],
+"a_quiz": [
+"aama",
+"What helped Mitchell in the end? Tap it!"
+],
+"e_good": [
+"evan",
+"He kept trying new ideas!"
+]
+},
+"ep246": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty six. Slippery Water."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In nineteen ninety seven, engineer Nick Steinsberger tried slickwater. It cost about half as much, and the wells did as well or better."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Sometimes the simpler idea works better, and costs less."
+],
+"a_badge": [
+"aama",
+"You earned the Slickwater Scientist Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Spills make floors slippery. Walk slowly and tell a grown up about a spill."
+],
+"case": [
+"aama",
+"Our dial says north Texas, nineteen ninety seven."
+],
+"s_gel": [
+"shivu",
+"The crews use thick, sticky gel to crack the rock. It's very expensive!"
+],
+"a_nick": [
+"aama",
+"An engineer named Nick had an idea. Use mostly water, with a tiny bit of something slippery, so it zooms down the well."
+],
+"a_pick": [
+"aama",
+"Which one did Nick try? Tap it!"
+],
+"a_pump": [
+"aama",
+"Slide to pump the slippery water."
+],
+"e_gas": [
+"evan",
+"Whoa, the gas is coming! Slippery water works!"
+],
+"s_water": [
+"shivu",
+"But one well used about one point two million gallons of water. That's a lot of water!"
+],
+"e_good": [
+"evan",
+"So where does all that water come from? We need to fix that too."
+]
+},
+"ep247": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty seven. Drilling Sideways."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! After two thousand two, crews joined slickwater with sideways drilling. By two thousand eight, almost every new Barnett well went sideways."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Drilling sideways through the rock lets one well reach much more of it."
+],
+"a_badge": [
+"aama",
+"You earned the Sideways Driller Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Pipes and holes on a work site are covered for a reason. Never lift a cover or a lid."
+],
+"case": [
+"aama",
+"Still in north Texas, now in two thousand two."
+],
+"p_down": [
+"papa",
+"A straight down well only touches a tiny bit of the shale layer."
+],
+"a_turn": [
+"aama",
+"So the drill turns and goes sideways, right along the shale, for a long, long way."
+],
+"a_steer": [
+"aama",
+"Drag the drill bit to steer it sideways along the yellow line."
+],
+"e_long": [
+"evan",
+"Now the well touches so much more rock! More cracks, more gas."
+],
+"p_count": [
+"papa",
+"In two thousand eight, crews finished two thousand nine hundred sideways wells here, and fewer than two hundred straight ones."
+],
+"a_quiz": [
+"aama",
+"How do these new wells go? Tap it!"
+],
+"e_good": [
+"evan",
+"Down, then sideways!"
+]
+},
+"ep248": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty eight. Water Comes Up Too."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Water that comes up with oil and gas is called produced water. In the Permian Basin, it's more than twenty million barrels every day."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Wells bring up much more water than oil, and every barrel needs a plan."
+],
+"a_badge": [
+"aama",
+"You earned the Water Counter Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Oilfield water is not for touching, splashing or drinking. Stay away from pits and tanks."
+],
+"case": [
+"aama",
+"Back to today! We are in the Permian Basin in West Texas."
+],
+"b_comes": [
+"baba",
+"Here's something surprising. When oil comes up, lots of water comes up with it."
+],
+"a_count": [
+"aama",
+"Let's count. For one barrel of oil, how many barrels of water?"
+],
+"a_fill": [
+"aama",
+"Slide to fill the water barrels. Many wells here make about four."
+],
+"e_wow": [
+"evan",
+"Four barrels of water for one barrel of oil? Whoa!"
+],
+"b_million": [
+"baba",
+"All together, the Permian makes more than twenty million barrels of this water every single day."
+],
+"a_quiz": [
+"aama",
+"What comes up with the oil? Tap it!"
+],
+"e_good": [
+"evan",
+"Salty water, called produced water!"
+]
+},
+"ep249": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty nine. Saltier Than the Sea."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! The ocean is salty, but water from Permian wells is often three to six times saltier."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Produced water is much saltier than the sea, so salt is the big thing to solve."
+],
+"a_badge": [
+"aama",
+"You earned the Salt Scientist Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Never taste a liquid to find out what it is. Ask a grown up."
+],
+"case": [
+"aama",
+"We are still in the Permian. Today we test the water."
+],
+"s_taste": [
+"shivu",
+"Is it salty like the beach? Should we taste it?"
+],
+"a_never": [
+"aama",
+"No tasting! Scientists use a salt meter instead."
+],
+"a_meter": [
+"aama",
+"Slide the salt meter all the way to oilfield water."
+],
+"e_salty": [
+"evan",
+"It's way past the ocean! Three to six times saltier!"
+],
+"a_hard": [
+"aama",
+"Taking out all that salt is the hardest, most expensive part of cleaning this water."
+],
+"a_quiz": [
+"aama",
+"Which water is the saltiest? Tap it!"
+],
+"e_good": [
+"evan",
+"Oilfield water! Even saltier than the sea."
+]
+},
+"ep250": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred fifty. Clean It, Use It Again."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Many crews now clean produced water and use it again for the next frac, millions of barrels every day."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Using water again saves fresh water for people, farms and animals."
+],
+"a_badge": [
+"aama",
+"You earned the Water Recycler Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Save water at home too. Turn off the tap while you brush your teeth."
+],
+"case": [
+"aama",
+"Let's visit a water recycling site."
+],
+"p_old": [
+"papa",
+"Fracking used to take lots of fresh water from the ground. Fresh water is precious out here."
+],
+"a_reuse": [
+"aama",
+"So crews clean the produced water, then use it again for the next frac."
+],
+"a_clean": [
+"aama",
+"Drag the used water into the cleaner."
+],
+"e_again": [
+"evan",
+"It's clean enough for the next frac! Used again!"
+],
+"p_save": [
+"papa",
+"Every barrel we use again is a barrel of fresh water saved for people and farms."
+],
+"a_quiz": [
+"aama",
+"What's the smart thing to do with used water? Tap it!"
+],
+"e_good": [
+"evan",
+"Clean it and use it again!"
+]
+},
+"ep251": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred fifty one. Making New Water."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Texas scientists say cleaning ten million barrels a day could make about four hundred twenty million gallons of fresh water a day."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Cleaned the right way, and tested to be safe, produced water could become new water."
+],
+"a_badge": [
+"aama",
+"You earned the New Water Maker Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Only drink water a grown up says is safe, from the tap or a clean bottle."
+],
+"case": [
+"aama",
+"Our last stop today is a water test site."
+],
+"b_toomuch": [
+"baba",
+"There is more produced water than the oilfield can use. Most still goes back deep underground."
+],
+"a_steps": [
+"aama",
+"Scientists are testing a new way. Three steps can turn it into new water."
+],
+"a_oil": [
+"aama",
+"Step one. Tap to take out the oil."
+],
+"a_salt": [
+"aama",
+"Step two. Tap to take out the salt."
+],
+"a_polish": [
+"aama",
+"Step three. Tap to polish it clean."
+],
+"e_new": [
+"evan",
+"Salty oilfield water became new water!"
+],
+"b_test": [
+"baba",
+"Texas is still testing it on grassland and checking if it is safe for rivers. Testing comes first."
+],
+"a_quiz": [
+"aama",
+"What must happen before new water is used? Tap it!"
+],
+"e_good": [
+"evan",
+"Test it to be sure it's safe!"
+]
+},
+"ep252": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred fifty two. New Water for the Next Generation."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Treated produced water might one day help farms, grassland and rivers in dry places, once tests show it is safe."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Fracking opened up lots of energy, and new water is the next big fix. That's a job for your generation."
+],
+"a_badge": [
+"aama",
+"You earned the Water Fixer of Tomorrow Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Every drop counts. Fix drips, fill a cup, and tell a grown up about a leak."
+],
+"case": [
+"aama",
+"Let's peek at tomorrow. My dial has a question mark today!"
+],
+"p_dry": [
+"papa",
+"West Texas is dry country. New water could make a big difference here."
+],
+"a_where": [
+"aama",
+"Where could safe new water go one day?"
+],
+"a_drops": [
+"aama",
+"Drag each drop to farms, grassland, the river, and a future lab."
+],
+"s_green": [
+"shivu",
+"Look! Everything is turning green!"
+],
+"e_grow": [
+"evan",
+"When I grow up, I want to be a water fixer, and make new water!"
+],
+"a_you": [
+"aama",
+"You can, Evan. And so can every kid watching. The next big fix is yours."
+]
 }
 };
