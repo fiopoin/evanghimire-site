@@ -1,3 +1,7 @@
+## Jokes page on the website (Raj, Dec 10, 2026)
+
+evanaama.com/jokes.html shows every joke, Time Fixers post and holiday post that went out, newest first. It is built by tools/build_posts.py from log.json, tf_log.json and specials.json, and the "Jokes page" GitHub workflow rebuilds it on every push that changes those files. So always log each post (log.json or tf_log.json) and commit its PNG; nothing else is needed. A one off holiday post goes in specials.json with its image path.
+
 ## Standard check: no block covers a character (Raj, Dec 9, 2026)
 
 Every joke post, Time Fixers post, story, comic panel and game episode is checked so that no text block,

@@ -1,0 +1,42 @@
+name: Jokes page
+# Rebuild jokes.html whenever a joke, Time Fixers post or holiday post is logged.
+on:
+  push:
+    branches: [main]
+    paths:
+      - tools/social/log.json
+      - tools/social/tf_log.json
+      - tools/social/specials.json
+      - tools/build_posts.py
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: posts-page
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build jokes.html
+        run: |
+          python3 tools/build_posts.py
+          python3 tools/seo.py
+      - name: Commit if changed
+        run: |
+          git config user.name "fiopoin"
+          git config user.email "noreply@fiopoin.com"
+          git add -A jokes.html sitemap.xml robots.txt llms.txt tools/seo_state.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Jokes page: add the latest posts"
+          git pull --rebase origin main
+          git push origin main
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+        id: commit
+      - name: Ask GitHub Pages to publish the new page
+        if: steps.commit.outputs.pushed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || echo "Pages will publish on the next push" 
