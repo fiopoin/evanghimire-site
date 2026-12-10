@@ -1,0 +1,32 @@
+{
+ "day": "2026-12-10",
+ "bg": "#FFE8C2",
+ "accent": "#FFB703",
+ "world": "How It Works",
+ "year": "105",
+ "title": "Cai Lun's <span>paper recipe</span>",
+ "facts": [
+  "Cai Lun mashed bark, hemp, rags and old fishing nets.",
+  "The mush went into water, then onto a screen to dry.",
+  "In 105 he showed the emperor, who praised him."
+ ],
+ "tryit": "What can you make from one sheet of paper?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://www.britannica.com/biography/Cai-Lun",
+  "https://www.cabinet.ox.ac.uk/node/7013",
+  "https://paper.gatech.edu/index.php/early-papermaking",
+  "https://content.lib.washington.edu/historicalbookartsweb/paper.html"
+ ],
+ "imgs": [],
+ "scene": "social/timefixers/art/2026-12-10-scene.jpg",
+ "scene_pos": "top",
+ "sign_left": 500,
+ "fact_size": 25,
+ "try_size": 27,
+ "people": [
+  ["Evan", 20, 645, 230, 570],
+  ["Aama", 212, 690, 198, 350],
+  ["Cai Lun", 430, 385, 345, 440]
+ ]
+}
