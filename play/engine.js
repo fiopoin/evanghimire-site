@@ -62,8 +62,8 @@
     veena:   {name:'Veena',  color:'#285AAA'}
   };
   /* Season 2 people: real cutouts, each wears a name patch */
-  const RATIO = {"arjun": 0.3592, "baba": 0.3175, "buwa": 0.3041, "dallu": 0.3066, "gaama": 0.3408, "habba": 0.3196, "kaka": 0.3078, "kaki": 0.2824, "kestrel": 0.4486, "maa": 0.284, "orion": 0.3038, "papa": 0.3049, "ruby": 0.4947, "shivu": 0.3018, "shivusp":0.4027, "orionsp":0.4488, "kestrelsp":0.4444, "fupu":0.2791, "fupa":0.3378, "sanvi":0.2922, "anvi":0.3014, "himu":0.3118, "guru":0.3342, "myra":0.3, "veena":0.3158};
-  const HEIGHT = { baba:570, dallu:530, habba:540, buwa:575, gaama:505, maa:525, papa:570, kaka:570, kaki:535, shivu:480, orion:490, kestrel:375, ruby:415, arjun:405, shivusp:540, orionsp:495, kestrelsp:385, fupu:520, fupa:570, sanvi:495, anvi:440, himu:425, guru:575, myra:445, veena:530 };
+  const RATIO = {"arjun": 0.3592, "baba": 0.3175, "buwa": 0.3041, "dallu": 0.3066, "gaama": 0.3408, "habba": 0.3196, "kaka": 0.3078, "kaki": 0.2824, "kestrel": 0.4486, "maa": 0.284, "orion": 0.3038, "papa": 0.3049, "ruby": 0.4947, "shivu": 0.3018, "shivusp":0.4027, "orionsp":0.4488, "kestrelsp":0.4444, "fupu":0.2791, "fupa":0.3378, "sanvi":0.2922, "anvi":0.3014, "himu":0.3118, "guru":0.3342, "myra":0.3, "veena":0.3158, "shivuppe":0.3329, "papappe":0.3408, "babappe":0.3526};
+  const HEIGHT = { baba:570, dallu:530, habba:540, buwa:575, gaama:505, maa:525, papa:570, kaka:570, kaki:535, shivu:480, orion:490, kestrel:375, ruby:415, arjun:405, shivusp:540, orionsp:495, kestrelsp:385, fupu:520, fupa:570, sanvi:495, anvi:440, himu:425, guru:575, myra:445, veena:530, shivuppe:480, papappe:570, babappe:570 };
 
   const S = { muted:false, ac:null, ep:null, token:0, auto:false, buffers:{}, said:new Set() };
   const Abort = new Error('abort');
@@ -257,6 +257,12 @@
     const im = $('evanImg');
     if(on){ im.setAttribute('href','evan_space.webp'); im.setAttribute('x',-97); im.setAttribute('width',194); im.setAttribute('y',-430); im.setAttribute('height',430); }
     else { im.setAttribute('href','evan.webp'); im.setAttribute('x',-172); im.setAttribute('width',344); im.setAttribute('y',-430); im.setAttribute('height',430); }
+    rigEvan();
+  }
+  /* oilfield gear: hard hat, safety glasses, fire resistant coveralls, steel toe boots */
+  function evanPPE(on){
+    const im = $('evanImg');
+    im.setAttribute('href', on ? 'evan_ppe.webp' : 'evan.webp'); im.setAttribute('x',-172); im.setAttribute('width',344); im.setAttribute('y',-430); im.setAttribute('height',430);
     rigEvan();
   }
   function evanHide(h){ $('evanPos').style.display = h ? 'none' : ''; }
@@ -736,7 +742,7 @@
       if(sn !== lastSeason){
         lastSeason = sn;
         const h = document.createElement('div'); h.className = 'season';
-        h.innerHTML = sn === 1 ? '<b>Season 1</b><span>Fixing things at home</span>' : sn === 2 ? '<b>Season 2</b><span>The Trip to Nepal</span>' : sn === 3 ? '<b>Season 3</b><span>Mission to the Planets</span>' : sn === 4 ? '<b>Season 4</b><span>Frosty Moon: First Principles</span>' : sn === 5 ? '<b>Season 5</b><span>Big Ideas</span>' : sn === 6 ? '<b>Season 6</b><span>Cousin Week at the Lake</span>' : sn === 7 ? '<b>Season 7</b><span>The Spy Club Next Door</span>' : sn === 8 ? '<b>Season 8</b><span>Treasure Map West</span>' : sn === 9 ? '<b>Season 9</b><span>Time Gate Rome</span>' : sn === 10 ? '<b>Season 10</b><span>Castles and Codes</span>' : sn === 11 ? '<b>Season 11</b><span>Spies of Space and Time</span>' : sn === 12 ? '<b>Season 12</b><span>Evan\'s Build Lab</span>' : sn === 13 ? '<b>Season 13</b><span>Kitchen Lab</span>' : sn === 14 ? '<b>Season 14</b><span>Inside Me</span>' : sn === 15 ? '<b>Season 15</b><span>Planet Lab</span>' : sn === 16 ? '<b>Season 16</b><span>Animal Detectives</span>' : sn === 17 ? '<b>Season 17</b><span>Money and Numbers</span>' : sn === 18 ? '<b>Season 18</b><span>Big Feelings at Play</span>' : '<b>Season 19</b><span>Shivu’s Big Visit</span>';
+        h.innerHTML = sn === 1 ? '<b>Season 1</b><span>Fixing things at home</span>' : sn === 2 ? '<b>Season 2</b><span>The Trip to Nepal</span>' : sn === 3 ? '<b>Season 3</b><span>Mission to the Planets</span>' : sn === 4 ? '<b>Season 4</b><span>Frosty Moon: First Principles</span>' : sn === 5 ? '<b>Season 5</b><span>Big Ideas</span>' : sn === 6 ? '<b>Season 6</b><span>Cousin Week at the Lake</span>' : sn === 7 ? '<b>Season 7</b><span>The Spy Club Next Door</span>' : sn === 8 ? '<b>Season 8</b><span>Treasure Map West</span>' : sn === 9 ? '<b>Season 9</b><span>Time Gate Rome</span>' : sn === 10 ? '<b>Season 10</b><span>Castles and Codes</span>' : sn === 11 ? '<b>Season 11</b><span>Spies of Space and Time</span>' : sn === 12 ? '<b>Season 12</b><span>Evan\'s Build Lab</span>' : sn === 13 ? '<b>Season 13</b><span>Kitchen Lab</span>' : sn === 14 ? '<b>Season 14</b><span>Inside Me</span>' : sn === 15 ? '<b>Season 15</b><span>Planet Lab</span>' : sn === 16 ? '<b>Season 16</b><span>Animal Detectives</span>' : sn === 17 ? '<b>Season 17</b><span>Money and Numbers</span>' : sn === 18 ? '<b>Season 18</b><span>Big Feelings at Play</span>' : sn === 19 ? '<b>Season 19</b><span>Shivu’s Big Visit</span>' : '<b>Season 20</b><span>Time Fixers: Oil Through Time</span>';
         g.appendChild(h);
       }
       let done = false; try{ done = localStorage.getItem('ea_done_' + e.n) === '1'; }catch(err){}
@@ -759,7 +765,7 @@
   }
 
   const API = { $, node, el, NS, svg, say, react, wait, anim, tap, choice, taps, drag, slider, tone, scan, scanOff, evanTo, evanSet, evanLean, evanHold, evanHide,
-    aamaTo, aamaSet, aamaHide, evanSuit, cast, person, personTo, personOut, personDrop, people, celebrate, sfx, loop, every, bbox, get EV(){ return EV; }, get AA(){ return AA; }, get auto(){ return S.auto; } };
+    aamaTo, aamaSet, aamaHide, evanSuit, evanPPE, cast, person, personTo, personOut, personDrop, people, celebrate, sfx, loop, every, bbox, get EV(){ return EV; }, get AA(){ return AA; }, get auto(){ return S.auto; } };
 
   window.Game = {
     API,

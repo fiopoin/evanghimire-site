@@ -14380,5 +14380,669 @@ window.LINES={
 "aama",
 "What a visit! You waited, shared, forgave, and said a brave hello. See you next season!"
 ]
+},
+"ep229": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred twenty nine. Season twenty. Welcome to Time Fixers: Oil Through Time! Time Machine Hard Hats."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Every oilfield worker wears a hard hat, safety glasses, fire resistant clothes and steel toe boots."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Gear goes on before anyone steps on the site."
+],
+"a_badge": [
+"aama",
+"You earned the Safety Gear Pro Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! On a work site, kids stay behind the safety line with a grown up, always."
+],
+"case": [
+"aama",
+"My time dial is ready! We will visit the people who found oil and gas, and the clever ideas they had."
+],
+"p_hi": [
+"papa",
+"Look at us! Hard hats, safety glasses and boots. The oilfield crew is here!"
+],
+"b_check": [
+"baba",
+"Before every job we do a gear check. Drag the hat, the glasses and the boots onto the board."
+],
+"e_ready": [
+"evan",
+"Hard hat on. Glasses on. Boots laced. I'm ready, Baba!"
+],
+"a_dial": [
+"aama",
+"I don't need gear. I'm a robot! But you all do."
+],
+"a_quiz": [
+"aama",
+"Which shoes keep your toes safe on a work site? Tap it!"
+],
+"e_good": [
+"evan",
+"Steel toe boots! Heavy things can't squish my toes."
+]
+},
+"ep230": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty. Black Gold of Ancient Iraq."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Long ago, people in Mesopotamia used sticky tar from the ground to keep water out of boats and baskets."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. People have used oil for thousands of years, long before cars."
+],
+"a_badge": [
+"aama",
+"You earned the Tar Explorer Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Natural tar and oil are hot and sticky. Never touch a seep. Look with a grown up."
+],
+"case": [
+"aama",
+"We are going back five thousand years, to the river town of Hit."
+],
+"s_wow": [
+"shivu",
+"Whoa! The ground has a black puddle bubbling up!"
+],
+"a_tar": [
+"aama",
+"That is a tar spring. Oil seeps up from deep below and gets thick and sticky."
+],
+"e_leak": [
+"evan",
+"Look, that reed boat has holes between the reeds. Water is getting in!"
+],
+"a_seal": [
+"aama",
+"People here painted tar on boats to make them waterproof. Tap each gap to seal it."
+],
+"s_float": [
+"shivu",
+"It floats! Sticky tar works like glue and a raincoat."
+],
+"a_quiz": [
+"aama",
+"What did people in ancient Iraq use tar for? Tap it!"
+],
+"e_good": [
+"evan",
+"To waterproof boats! That's the oldest oil job ever."
+]
+},
+"ep231": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty one. Bamboo Drillers of Zigong."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! Almost a thousand years ago, workers in China drilled deep wells with bamboo and piped natural gas through bamboo tubes."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. A good idea, like a bamboo cable, can help you go deeper than ever."
+],
+"a_badge": [
+"aama",
+"You earned the Bamboo Driller Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Natural gas has no smell of its own. If you smell rotten eggs at home, tell a grown up and go outside."
+],
+"case": [
+"aama",
+"Next stop, Zigong in China, about a thousand years ago."
+],
+"p_salt": [
+"papa",
+"These workers want salt. The salty water is deep, deep under the ground."
+],
+"a_drill": [
+"aama",
+"They hang a heavy drill bit on a long bamboo cable and bounce it, so it chips the rock a little at a time."
+],
+"a_bounce": [
+"aama",
+"Slide to bounce the bit down, deeper and deeper."
+],
+"e_gas": [
+"evan",
+"Hey, something is bubbling out with the salty water. It's natural gas!"
+],
+"p_fire": [
+"papa",
+"They send the gas through bamboo pipes to a fire, and the fire boils the water. What's left is salt."
+],
+"a_quiz": [
+"aama",
+"What did the gas fire do in Zigong? Tap it!"
+],
+"e_good": [
+"evan",
+"It boiled the salty water into salt! So smart."
+]
+},
+"ep232": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty two. The Kerosene Lamp."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1853, a pharmacist named Ignacy Lukasiewicz made a kerosene lamp. Soon it lit a hospital at night."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Cleaning crude oil into kerosene gave people bright, safer light."
+],
+"a_badge": [
+"aama",
+"You earned the Lamp Lighter Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Lamps and candles stay where little hands and pets can't knock them over."
+],
+"case": [
+"aama",
+"We are in the city of Lviv, in the year eighteen fifty three."
+],
+"b_dark": [
+"baba",
+"It's so dark in here. Candles are dim, and some lamp oils are smoky."
+],
+"a_ignacy": [
+"aama",
+"A pharmacist named Ignacy learned to clean crude oil into a clear fuel called kerosene. He and a tinsmith built a lamp for it."
+],
+"a_light": [
+"aama",
+"Tap the lamp to light it."
+],
+"e_bright": [
+"evan",
+"Wow! It's so bright, and it doesn't smoke!"
+],
+"b_hospital": [
+"baba",
+"That summer, kerosene lamps helped doctors at the hospital work at night."
+],
+"a_quiz": [
+"aama",
+"What fuel did the new lamp burn? Tap it!"
+],
+"e_good": [
+"evan",
+"Kerosene! Made from oil."
+]
+},
+"ep233": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty three. Baku's First Well."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1846, near Baku by the Caspian Sea, people drilled one of the first oil wells in the world."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Drilling a well, instead of digging a pit, opened a new way to find oil."
+],
+"a_badge": [
+"aama",
+"You earned the Well Digger Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Old wells and holes in the ground are dangerous. Stay far back and tell a grown up."
+],
+"case": [
+"aama",
+"Time dial set! Baku, eighteen forty six."
+],
+"s_derricks": [
+"shivu",
+"Look at all the wooden towers by the sea!"
+],
+"p_deep": [
+"papa",
+"Here they drilled a well twenty one meters deep. That's taller than a six story building, but going down!"
+],
+"a_meters": [
+"aama",
+"Slide to drill all the way to twenty one meters."
+],
+"e_oil": [
+"evan",
+"We reached the oil! Baku did it before almost anyone."
+],
+"a_quiz": [
+"aama",
+"Where was one of the first drilled oil wells? Tap it!"
+],
+"e_good": [
+"evan",
+"Baku, in eighteen forty six!"
+]
+},
+"ep234": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty four. Drake's Drive Pipe."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1859, Edwin Drake's crew pushed iron pipe into the ground to stop the sand from caving in. Wells still use steel casing today."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. When the walls keep caving in, line the hole with pipe."
+],
+"a_badge": [
+"aama",
+"You earned the Pipe Pioneer Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Sand and dirt walls can cave in. Never dig deep holes or play in trenches."
+],
+"case": [
+"aama",
+"We are at Oil Creek in Pennsylvania, in eighteen fifty nine."
+],
+"b_cave": [
+"baba",
+"Uh oh. Every time they drill, the wet sand slides back into the hole."
+],
+"a_drake": [
+"aama",
+"Edwin Drake had an idea. Push iron pipe down first, then drill inside the pipe."
+],
+"a_pipe": [
+"aama",
+"Drag each pipe into the hole."
+],
+"e_strong": [
+"evan",
+"The sand can't fall in now! And look, oil at sixty nine feet!"
+],
+"b_today": [
+"baba",
+"Today's wells are lined with steel pipe called casing. It started right here."
+],
+"a_quiz": [
+"aama",
+"What did Drake use to hold the sand back? Tap it!"
+],
+"e_good": [
+"evan",
+"Iron pipe! A simple fix for a big problem."
+]
+},
+"ep235": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty five. The Oil Ship Zoroaster."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1878, the Nobel brothers launched the Zoroaster, a steel ship with tanks built inside to carry oil."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Moving oil safely is as important as finding it."
+],
+"a_badge": [
+"aama",
+"You earned the Tanker Captain Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! On a boat, always wear a life jacket that fits."
+],
+"case": [
+"aama",
+"Back to the Caspian Sea. This time it's eighteen seventy eight."
+],
+"p_barrels": [
+"papa",
+"Wooden barrels are heavy, and they drip. Moving oil this way takes forever."
+],
+"a_nobel": [
+"aama",
+"The Nobel brothers built a steel ship with oil tanks inside the hull. Its name was Zoroaster."
+],
+"a_load": [
+"aama",
+"Drag the barrels onto the ship to load the oil."
+],
+"e_sail": [
+"evan",
+"Bye bye, ship! One ship carries so much more than a cart."
+],
+"a_quiz": [
+"aama",
+"What was the new way to carry oil across the sea? Tap it!"
+],
+"e_good": [
+"evan",
+"A steel tanker ship!"
+]
+},
+"ep236": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty six. Spindletop Gusher."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1901, the Spindletop well in Texas shot oil more than a hundred feet high. Today, blowout preventers keep wells under control."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Big discoveries need big safety ideas too."
+],
+"a_badge": [
+"aama",
+"You earned the Gusher Tamer Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Big machines and pipes are for trained grown ups. Watch from far away."
+],
+"case": [
+"aama",
+"Hold on to your hard hats! Spindletop, Texas, nineteen oh one."
+],
+"s_gush": [
+"shivu",
+"Whoa! Oil is shooting up higher than the tower!"
+],
+"b_nine": [
+"baba",
+"This gusher flowed for nine days before the crew could cap it. About a hundred thousand barrels a day!"
+],
+"a_cap": [
+"aama",
+"Tap the red valve to close it, turn by turn."
+],
+"e_capped": [
+"evan",
+"We did it! The gusher stopped."
+],
+"a_bop": [
+"aama",
+"Today, every well has a giant safety valve called a blowout preventer, so gushers don't happen."
+],
+"a_quiz": [
+"aama",
+"About how much oil did Spindletop flow each day? Tap it!"
+],
+"e_good": [
+"evan",
+"A hundred thousand barrels a day!"
+]
+},
+"ep237": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty seven. The Hard Boiled Hat."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1919, Edward Bullard made the Hard Boiled Hat from steamed canvas. It became the first hard hat sold for workers."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Inventors keep workers safe, not just machines working."
+],
+"a_badge": [
+"aama",
+"You earned the Safety Inventor Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Papa! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! A hard hat only works when it's on your head with the strap snug."
+],
+"case": [
+"aama",
+"Our dial says San Francisco, nineteen nineteen."
+],
+"p_falling": [
+"papa",
+"In mines and on rigs, tools and rocks can fall from up high. Workers need something tough on their heads."
+],
+"a_bullard": [
+"aama",
+"Edward Bullard soaked canvas, steamed it and glued it into a strong shell. He called it the Hard Boiled Hat."
+],
+"a_steam": [
+"aama",
+"Slide to steam the canvas from soft to hard."
+],
+"e_hat": [
+"evan",
+"It's hard now! That's the great great grandpa of my hard hat."
+],
+"a_quiz": [
+"aama",
+"What is a hard hat for? Tap it!"
+],
+"e_good": [
+"evan",
+"To protect your head!"
+]
+},
+"ep238": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty eight. Listening to Rocks."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1921, near Oklahoma City, scientists sent sound into the ground and recorded the echoes from rock layers."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Listening to echoes underground helps people know where to drill."
+],
+"a_badge": [
+"aama",
+"You earned the Rock Listener Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Loud work sites need ear protection. Cover your ears and stay back."
+],
+"case": [
+"aama",
+"We are on a farm near Oklahoma City, in nineteen twenty one."
+],
+"b_where": [
+"baba",
+"Here's the big question. Where should we drill? We can't see under the ground."
+],
+"a_echo": [
+"aama",
+"These scientists send a thump of sound into the ground. It bounces off rock layers like an echo, and a machine listens."
+],
+"a_thump": [
+"aama",
+"Tap the thumper three times and listen."
+],
+"e_layers": [
+"evan",
+"I see the layers! The oil rock is way down there."
+],
+"a_quiz": [
+"aama",
+"How did they see under the ground? Tap it!"
+],
+"e_good": [
+"evan",
+"With sound echoes!"
+]
+},
+"ep239": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred thirty nine. Out of Sight of Land."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! In 1947, Kerr McGee drilled the first oil well out of sight of land, in the Gulf of Mexico."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Brave teams keep finding new places to work, and new ways to stay safe there."
+],
+"a_badge": [
+"aama",
+"You earned the Offshore Explorer Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Shivu! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Offshore workers practice emergency drills often. Practice your home fire drill too."
+],
+"case": [
+"aama",
+"Splash! The Gulf of Mexico, nineteen forty seven."
+],
+"s_noland": [
+"shivu",
+"Where's the beach? I only see water all around!"
+],
+"p_legs": [
+"papa",
+"This crew is building a platform out at sea. It stands on strong steel legs."
+],
+"a_legs": [
+"aama",
+"Drag the steel legs under the platform."
+],
+"e_stand": [
+"evan",
+"It's standing tall in the sea! The first well out of sight of land."
+],
+"a_quiz": [
+"aama",
+"Where was this well drilled? Tap it!"
+],
+"e_good": [
+"evan",
+"Out of sight of land!"
+]
+},
+"ep240": {
+"title": [
+"aama",
+"Evan and Aama! Episode two hundred forty. Oil Through Time."
+],
+"a_gadget": [
+"aama",
+"Innovation fact! From tar boats to offshore platforms, people kept inventing better and safer ways to find and use oil and gas."
+],
+"a_truth": [
+"aama",
+"Remember, Time Fixers. Every big step came from someone solving a problem, and each new tool came with new safety rules."
+],
+"a_badge": [
+"aama",
+"You earned the Oil Historian Badge!"
+],
+"a_super": [
+"aama",
+"Great time fixing, Evan and Baba! Beep boop!"
+],
+"a_tip": [
+"aama",
+"Safety rule! Visiting a museum or work site? Stay with your group and follow the signs."
+],
+"case": [
+"aama",
+"Our time trip is over. Let's put the whole story in order at the museum."
+],
+"p_museum": [
+"papa",
+"What a trip! Tar boats, bamboo drills, iron pipe, a gusher and a sea platform."
+],
+"a_order": [
+"aama",
+"Drag each picture to its place on the timeline, oldest first."
+],
+"s_fav": [
+"shivu",
+"My favorite was the bamboo drill. Who knew bamboo could dig so deep?"
+],
+"e_fav": [
+"evan",
+"Mine was the hard hat. Because I'm wearing one right now!"
+],
+"b_next": [
+"baba",
+"Next time, we'll visit the oilfield of today, and the new ideas still coming."
+]
 }
 };
