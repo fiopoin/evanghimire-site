@@ -116,5 +116,17 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-10",
+  "q": "What time does a tooth go to the dentist?",
+  "a": "Tooth-hurty! (2:30)",
+  "ep": "Sparkly Teeth",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
