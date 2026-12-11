@@ -36,5 +36,24 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-11",
+  "world": "Big History",
+  "title": "Araniko and the White Stupa",
+  "year": "1279",
+  "picture": "fallback",
+  "sources": [
+   "https://rubinmuseum.org/projecthimalayanart/essays/white-stupa-attributed-to-nepalese-artist-anige/",
+   "https://nepalitimes.com/the-life-and-times-of-arniko",
+   "https://www.scmp.com/magazines/post-magazine/long-reads/article/2122813/chinas-cultural-debt-nepalese-artist-13th-century"
+  ],
+  "note": "Chrome not connected. Canva connector made a photoreal scene (media MAHddc3xEE8) but this session's network blocks canva.com downloads, so the art plus real cutouts fallback was used. First Nepal stop.",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
