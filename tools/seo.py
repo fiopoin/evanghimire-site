@@ -114,7 +114,9 @@ lines = ["# Evan & Aama", "",
          f"- [Watch]({SITE}watch.html): episode videos",
          f"- [All episodes]({SITE}episodes/)",
          f"- [Meet the crew]({SITE}crew.html): Evan, Aama and friends",
-         f"- [For grown-ups]({SITE}grown-ups.html): what children learn, safety and privacy", ""]
+         f"- [For grown-ups]({SITE}grown-ups.html): what children learn, safety and privacy",
+         f"- [Jokes]({SITE}jokes.html): every joke of the day and Time Fixers post in one place",
+         f"- [Shop]({SITE}shop.html): Evan & Aama shop", ""]
 season = None
 for se, n, t, d, u in rows:
     if se != season:
