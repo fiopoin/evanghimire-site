@@ -1,0 +1,37 @@
+{
+ "day": "2026-12-11",
+ "bg": "#FFE3B3",
+ "accent": "#C1121F",
+ "world": "Big History",
+ "year": "1279",
+ "title": "Araniko's <span>White Stupa</span>",
+ "facts": [
+  "Araniko was a young artist from Nepal's Kathmandu Valley.",
+  "As a teen, he crossed the high mountains to build far away.",
+  "His White Stupa in Beijing was done in 1279. It still stands!"
+ ],
+ "tryit": "Can you build a tall tower with cups or blocks?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://rubinmuseum.org/projecthimalayanart/essays/white-stupa-attributed-to-nepalese-artist-anige/",
+  "https://nepalitimes.com/the-life-and-times-of-arniko",
+  "https://www.scmp.com/magazines/post-magazine/long-reads/article/2122813/chinas-cultural-debt-nepalese-artist-13th-century"
+ ],
+ "art": "<g transform='translate(115 255) scale(.68)'><g>\n<circle cx='360' cy='330' r='70' fill='#FFE08A' opacity='.55'/>\n<rect x='110' y='640' width='500' height='60' rx='8' fill='#C9B79A' stroke='#1F2A44' stroke-width='8'/>\n<rect x='150' y='590' width='420' height='56' rx='8' fill='#E9DFCF' stroke='#1F2A44' stroke-width='8'/>\n<rect x='190' y='545' width='340' height='50' rx='8' fill='#F6F1E7' stroke='#1F2A44' stroke-width='8'/>\n<path d='M235 545 C205 470 235 395 290 380 L430 380 C485 395 515 470 485 545 Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='9'/>\n<path d='M262 520 C250 470 268 420 300 405' fill='none' stroke='#D9E4EE' stroke-width='10' stroke-linecap='round'/>\n<rect x='300' y='355' width='120' height='30' rx='6' fill='#F6F1E7' stroke='#1F2A44' stroke-width='8'/>\n<path d='M318 355 L340 180 L380 180 L402 355 Z' fill='#F6F1E7' stroke='#1F2A44' stroke-width='8'/>\n<g stroke='#1F2A44' stroke-width='5'><line x1='322' y1='320' x2='398' y2='320'/><line x1='326' y1='290' x2='394' y2='290'/><line x1='330' y1='260' x2='390' y2='260'/><line x1='334' y1='230' x2='386' y2='230'/><line x1='337' y1='205' x2='383' y2='205'/></g>\n<path d='M290 182 Q360 140 430 182 Z' fill='#D4A537' stroke='#1F2A44' stroke-width='8'/>\n<g fill='#D4A537' stroke='#1F2A44' stroke-width='4'><circle cx='300' cy='196' r='8'/><circle cx='330' cy='200' r='8'/><circle cx='390' cy='200' r='8'/><circle cx='420' cy='196' r='8'/></g>\n<path d='M360 150 L360 110' stroke='#1F2A44' stroke-width='8' stroke-linecap='round'/><circle cx='360' cy='104' r='12' fill='#D4A537' stroke='#1F2A44' stroke-width='6'/>\n<g fill='#fff'><circle cx='150' cy='380' r='8'/><circle cx='590' cy='420' r='10'/><circle cx='560' cy='300' r='7'/><circle cx='130' cy='520' r='7'/></g>\n</g></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
