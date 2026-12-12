@@ -55,5 +55,23 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-12",
+  "world": "UNESCO World Heritage",
+  "title": "Machu Picchu's stone walls",
+  "year": "1450",
+  "picture": "fallback",
+  "sources": [
+   "https://www.worldhistory.org/Machu_Picchu/",
+   "https://www.history.com/articles/machu-picchu-construction"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; canva.com downloads are blocked from this session. Used the art plus real cutouts fallback.",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
