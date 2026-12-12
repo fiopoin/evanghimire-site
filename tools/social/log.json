@@ -140,5 +140,17 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-12",
+  "q": "What did one Hanukkah candle say to the other?",
+  "a": "Let's go out tonight!",
+  "ep": "The Candle Clock",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
