@@ -152,5 +152,17 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-13",
+  "q": "Why is the ocean so friendly?",
+  "a": "It always waves!",
+  "ep": "The Tide Pool Clue",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": true
  }
 ]
