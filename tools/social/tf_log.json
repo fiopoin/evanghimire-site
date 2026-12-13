@@ -73,5 +73,25 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-13",
+  "world": "Geography and Nature",
+  "title": "Mount Kilimanjaro",
+  "year": "1889",
+  "picture": "fallback",
+  "sources": [
+   "https://whc.unesco.org/en/list/403",
+   "https://en.wikipedia.org/wiki/Hans_Meyer_(geographer)",
+   "https://www.climbmountkilimanjaro.com/about-the-mountain/history/kilimanjaro-conquered/",
+   "https://en.wikipedia.org/wiki/Ludwig_Purtscheller"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Instagram feed, Instagram story and Facebook photo failed: Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user' on both Zapier Instagram connections and the Facebook Pages connection. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7537999882003984384; X https://twitter.com/evanaama/status/2132234223201226758",
+  "ig": false,
+  "fb": false,
+  "li": true,
+  "x": true,
+  "ig_story": false,
+  "fb_story": false
  }
 ]
