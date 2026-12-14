@@ -93,5 +93,25 @@
   "x": true,
   "ig_story": false,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-14",
+  "world": "Inventors",
+  "title": "Al Jazari's elephant clock",
+  "year": "1206",
+  "picture": "fallback",
+  "sources": [
+   "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics",
+   "https://artsandculture.google.com/story/al-jazari-s-elephant-clock-an-amazing-feat-of-early-engineering-1001-inventions/pAXRB_VVgvZHKw",
+   "https://en.wikipedia.org/wiki/Elephant_clock",
+   "https://www.cabinet.ox.ac.uk/node/9789"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Instagram feed (both Zapier connections), Instagram story and Facebook photo failed with the Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user'. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7538362332448559105; X https://twitter.com/evanaama/status/2132596719242121698",
+  "ig": false,
+  "fb": false,
+  "li": true,
+  "x": true,
+  "ig_story": false,
+  "fb_story": false
  }
 ]
