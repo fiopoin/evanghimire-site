@@ -164,5 +164,18 @@
   "x": true,
   "ig_story": true,
   "fb_story": true
+ },
+ {
+  "date": "2026-12-14",
+  "q": "Why did the cookie go to the doctor?",
+  "a": "It felt crummy!",
+  "ep": "The Case of the Missing Cookies",
+  "ig": false,
+  "fb": false,
+  "li": true,
+  "x": true,
+  "ig_story": false,
+  "fb_story": false,
+  "note": "Instagram feed, Instagram story and Facebook photo failed: Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user' on both Zapier Instagram connections and the Facebook Pages connection. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7538286780291276800; X https://twitter.com/evanaama/status/2132521221300375922"
  }
 ]
