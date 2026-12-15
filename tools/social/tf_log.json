@@ -113,5 +113,23 @@
   "x": true,
   "ig_story": false,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-15",
+  "world": "Space and the Universe",
+  "title": "Aryabhata and the spinning Earth",
+  "year": "499",
+  "picture": "fallback",
+  "sources": [
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
+   "https://www.schoolsobservatory.org/learn/history/biographies/aryabhata"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Instagram feed (both Zapier connections), Instagram story and Facebook photo failed with the Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user'. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7538724658473316353; X https://twitter.com/evanaama/status/2132958992968081596",
+  "ig": false,
+  "fb": false,
+  "li": true,
+  "x": true,
+  "ig_story": false,
+  "fb_story": false
  }
 ]
