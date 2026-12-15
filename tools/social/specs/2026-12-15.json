@@ -1,0 +1,27 @@
+{
+ "day": "2026-12-15",
+ "bg": "#D0EBFF",
+ "accent": "#7048E8",
+ "season": "Season 3 \u00b7 Mission to the Planets",
+ "ep": "Rings of Ice",
+ "q": "How do you call <span>Saturn</span> on the phone?",
+ "a": "You give it a ring!",
+ "dark": false,
+ "art": "\n<ellipse cx=\"545\" cy=\"975\" rx=\"280\" ry=\"18\" fill=\"#1F2A44\" opacity=\".13\"/>\n<g transform=\"rotate(-12 540 690)\">\n <path d=\"M250 690 A290 78 0 0 1 830 690\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"44\" stroke-linecap=\"round\"/>\n <path d=\"M250 690 A290 78 0 0 1 830 690\" fill=\"none\" stroke=\"#FFD8A8\" stroke-width=\"30\" stroke-linecap=\"round\"/>\n <path d=\"M282 690 A258 62 0 0 1 798 690\" fill=\"none\" stroke=\"#F59F00\" stroke-width=\"8\" opacity=\".7\"/>\n</g>\n<circle cx=\"540\" cy=\"690\" r=\"175\" fill=\"#FFC078\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n<path d=\"M392 600 q148 -40 296 0\" stroke=\"#FFA94D\" stroke-width=\"22\" fill=\"none\" opacity=\".8\"/>\n<path d=\"M372 760 q168 40 336 0\" stroke=\"#FFA94D\" stroke-width=\"22\" fill=\"none\" opacity=\".8\"/>\n<circle cx=\"480\" cy=\"640\" r=\"50\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/><circle cx=\"600\" cy=\"632\" r=\"56\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n<circle cx=\"494\" cy=\"656\" r=\"20\" fill=\"#1F2A44\"/><circle cx=\"582\" cy=\"612\" r=\"23\" fill=\"#1F2A44\"/>\n<circle cx=\"499\" cy=\"650\" r=\"6\" fill=\"#fff\"/><circle cx=\"589\" cy=\"605\" r=\"7\" fill=\"#fff\"/>\n<path d=\"M436 578 q30 -24 64 -10\" stroke=\"#1F2A44\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M560 562 q40 -20 76 4\" stroke=\"#1F2A44\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/>\n<ellipse cx=\"432\" cy=\"720\" rx=\"30\" ry=\"16\" fill=\"#FF8FAB\" opacity=\".8\"/><ellipse cx=\"652\" cy=\"716\" rx=\"30\" ry=\"16\" fill=\"#FF8FAB\" opacity=\".8\"/>\n<path d=\"M480 730 Q545 810 610 726 Q545 752 480 730 Z\" fill=\"#B02A5B\" stroke=\"#1F2A44\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<path d=\"M520 762 q24 14 46 -2\" fill=\"#FF8FA3\" stroke=\"#FF8FA3\" stroke-width=\"6\"/>\n<g transform=\"rotate(-12 540 690)\">\n <path d=\"M250 690 A290 78 0 0 0 830 690\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"44\" stroke-linecap=\"round\"/>\n <path d=\"M250 690 A290 78 0 0 0 830 690\" fill=\"none\" stroke=\"#FFD8A8\" stroke-width=\"30\" stroke-linecap=\"round\"/>\n <path d=\"M282 690 A258 62 0 0 0 798 690\" fill=\"none\" stroke=\"#F59F00\" stroke-width=\"8\" opacity=\".7\"/>\n <g fill=\"#E7F5FF\" stroke=\"#1F2A44\" stroke-width=\"4\"><circle cx=\"330\" cy=\"732\" r=\"9\"/><circle cx=\"460\" cy=\"762\" r=\"7\"/><circle cx=\"620\" cy=\"764\" r=\"10\"/><circle cx=\"760\" cy=\"736\" r=\"7\"/></g>\n</g>\n<path d=\"M705 650 q60 -40 70 -120\" stroke=\"#1F2A44\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M705 650 q60 -40 70 -120\" stroke=\"#FFC078\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n<g transform=\"rotate(28 760 470)\">\n <rect x=\"690\" y=\"440\" width=\"150\" height=\"44\" rx=\"20\" fill=\"#FA5252\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n <rect x=\"676\" y=\"420\" width=\"46\" height=\"70\" rx=\"18\" fill=\"#FA5252\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n <rect x=\"808\" y=\"420\" width=\"46\" height=\"70\" rx=\"18\" fill=\"#FA5252\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n <path d=\"M700 448 v30 M830 448 v30\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\".6\"/>\n</g>\n<circle cx=\"775\" cy=\"525\" r=\"22\" fill=\"#FFC078\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n<g stroke=\"#7048E8\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\">\n <path d=\"M872 396 q22 24 0 48\"/><path d=\"M902 374 q38 44 0 92\"/>\n</g>\n<g font-family=\"Fredoka\" font-weight=\"700\" fill=\"#7048E8\" stroke=\"#1F2A44\" stroke-width=\"2.5\">\n <text x=\"245\" y=\"525\" font-size=\"50\" transform=\"rotate(-10 245 525)\">RING!</text>\n <text x=\"520\" y=\"455\" font-size=\"46\" transform=\"rotate(-6 520 455)\">RING!</text>\n</g>\n<g fill=\"#FFD43B\" stroke=\"#1F2A44\" stroke-width=\"5\" stroke-linejoin=\"round\">\n <path d=\"M300 860 l9 22 l22 9 l-22 9 l-9 22 l-9 -22 l-22 -9 l22 -9 Z\"/>\n <path d=\"M800 870 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 Z\"/>\n <path d=\"M210 900 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 Z\"/>\n</g>\n",
+ "imgs": [
+  [
+   "evan_space",
+   22,
+   640,
+   150
+  ],
+  [
+   "shivu_space",
+   892,
+   556,
+   170
+  ]
+ ],
+ "cap": "How do you call Saturn on the phone?\n\nYou give it a ring! \ud83e\ude90\n\nIn \"Rings of Ice\", Evan, Shivu and Aama fly past Saturn, sort ring pieces of ice and rock from tiny to as big as a house, and fix a bumped antenna just in time for a call from Ori and Kes on Earth. Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #KidsJokes #SpaceJokes",
+ "x": "How do you call Saturn on the phone?\n\nYou give it a ring! \ud83e\ude90\n\nPlay it free at evanaama.com\n\n#EvanAndAama #KidsJokes"
+}
