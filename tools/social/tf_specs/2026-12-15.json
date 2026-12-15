@@ -1,0 +1,26 @@
+{
+ "day": "2026-12-15",
+ "bg": "#DCE4FF",
+ "accent": "#3B4FC4",
+ "world": "Space and the Universe",
+ "year": "499",
+ "title": "Aryabhata and the <span>spinning Earth</span>",
+ "facts": [
+  "At 23, Aryabhata wrote a big book about the sky.",
+  "He said Earth spins, so the stars only seem to move.",
+  "He said the Moon shines with light from the Sun."
+ ],
+ "tryit": "Spin slowly. Does the room seem to move?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
+  "https://www.schoolsobservatory.org/learn/history/biographies/aryabhata"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#14204A' stroke='#1F2A44' stroke-width='8'/><g fill='#FFF6C8'><circle cx='60' cy='50' r='5'/><circle cx='140' cy='110' r='4'/><circle cx='230' cy='40' r='6'/><circle cx='330' cy='90' r='4'/><circle cx='560' cy='60' r='5'/><circle cx='590' cy='170' r='4'/><circle cx='40' cy='200' r='4'/><circle cx='110' cy='330' r='5'/><circle cx='560' cy='360' r='5'/><circle cx='470' cy='30' r='3'/></g><g stroke='#1F2A44' stroke-width='8'><circle cx='250' cy='240' r='120' fill='#3B8FD9'/><path d='M170 170 q40 -30 80 0 q30 30 -10 60 q-40 20 -60 -10 z M260 270 q50 -20 70 20 q10 40 -40 50 q-40 0 -30 -70 z' fill='#4CAF6A'/><circle cx='500' cy='150' r='48' fill='#E9E6DA'/></g><circle cx='488' cy='138' r='9' fill='#CFCABA'/><circle cx='515' cy='170' r='7' fill='#CFCABA'/><path d='M100 250 A160 60 0 0 0 400 250' fill='none' stroke='#FFC93C' stroke-width='10' stroke-linecap='round'/><path d='M390 238 L410 256 L386 266 Z' fill='#FFC93C'/><path d='M560 400 L540 210' stroke='#FFC93C' stroke-width='4' stroke-dasharray='10 10'/></g>",
+ "imgs": [
+  ["aama", 690, 820, 185],
+  ["evan", 860, 500, 185]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
