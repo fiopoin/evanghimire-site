@@ -190,5 +190,18 @@
   "ig_story": false,
   "fb_story": false,
   "note": "Instagram feed, Instagram story and Facebook photo not posted: Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user' on both Zapier Instagram connections and the Facebook Pages connection. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7538647240249290753; X https://twitter.com/evanaama/status/2132881694352969822"
+ },
+ {
+  "date": "2026-12-16",
+  "q": "Why did the race car take a nap?",
+  "a": "It was wheely tired!",
+  "ep": "Ramp Racers",
+  "ig": false,
+  "fb": false,
+  "li": true,
+  "x": true,
+  "ig_story": false,
+  "fb_story": false,
+  "note": "Instagram feed, Instagram story and Facebook photo failed: Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user' on both Zapier Instagram connections and the Facebook Pages connection. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7539011560086876160; X https://twitter.com/evanaama/status/2133245902147965244"
  }
 ]
