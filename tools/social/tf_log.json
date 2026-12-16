@@ -131,5 +131,24 @@
   "x": true,
   "ig_story": false,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-16",
+  "world": "Wonders of the World",
+  "title": "Chichen Itza's 365 steps",
+  "year": "1000",
+  "picture": "fallback",
+  "sources": [
+   "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/chichen_itza.htm",
+   "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+   "https://www.nationalgeographic.com/travel/world-heritage/chichen-itza/"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Instagram feed (both Zapier connections), Instagram story and Facebook photo failed with the Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user'. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7539087084037459968; X https://twitter.com/evanaama/status/2133321440552198253",
+  "ig": false,
+  "fb": false,
+  "li": true,
+  "x": true,
+  "ig_story": false,
+  "fb_story": false
  }
 ]
