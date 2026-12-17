@@ -150,5 +150,23 @@
   "x": true,
   "ig_story": false,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-17",
+  "world": "How It Works",
+  "title": "Bertha Benz's big car trip",
+  "year": "1888",
+  "picture": "fallback",
+  "sources": [
+   "https://dpma.de/english/our_office/publications/ingeniouswomen/berthabenz/index.html",
+   "https://www.germany.travel/en/nature-outdoor-activities/bertha-benz-memorial-route.html"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18132613046297460; Instagram story 18137478169707154; Facebook post 1548922474963489_122114343327561487; LinkedIn urn:li:share:7539449589817311232 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2133683933824926115",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
