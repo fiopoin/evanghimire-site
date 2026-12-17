@@ -203,5 +203,18 @@
   "ig_story": false,
   "fb_story": false,
   "note": "Instagram feed, Instagram story and Facebook photo failed: Meta token error 'Sessions for the user are not allowed because the user is not a confirmed user' on both Zapier Instagram connections and the Facebook Pages connection. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. LinkedIn urn:li:share:7539011560086876160; X https://twitter.com/evanaama/status/2133245902147965244"
+ },
+ {
+  "date": "2026-12-17",
+  "q": "Why did the clock get in trouble at school?",
+  "a": "It tocked too much!",
+  "ep": "What Time Is It?",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18034185212879727; Instagram story 17972864901333435; Facebook post 1548922474963489_122114266047561487; LinkedIn urn:li:share:7539374065300647936 (first call returned 'Could not find entity' but posted; the retry failed with the same error and did not post); X https://twitter.com/evanaama/status/2133608402878169570"
  }
 ]
