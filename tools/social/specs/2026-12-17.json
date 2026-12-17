@@ -1,0 +1,27 @@
+{
+ "day": "2026-12-17",
+ "bg": "#D3F9D8",
+ "accent": "#1971C2",
+ "season": "Season 17 \u00b7 Money and Numbers",
+ "ep": "What Time Is It?",
+ "q": "Why did the <span>clock</span> get in<br>trouble at school?",
+ "a": "It tocked too much!",
+ "dark": false,
+ "art": "\n<ellipse cx=\"530\" cy=\"955\" rx=\"230\" ry=\"18\" fill=\"#1F2A44\" opacity=\".15\"/>\n<g stroke=\"#1F2A44\" stroke-width=\"12\" stroke-linecap=\"round\"><path d=\"M430 860 L385 945\"/><path d=\"M630 860 L675 945\"/></g>\n<ellipse cx=\"380\" cy=\"948\" rx=\"44\" ry=\"18\" fill=\"#FF922B\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n<ellipse cx=\"680\" cy=\"948\" rx=\"44\" ry=\"18\" fill=\"#FF922B\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n<g transform=\"rotate(-14 405 500)\"><path d=\"M330 520 A80 80 0 0 1 480 520 Z\" fill=\"#FFD43B\" stroke=\"#1F2A44\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"405\" cy=\"436\" r=\"12\" fill=\"#1F2A44\"/></g>\n<g transform=\"rotate(14 655 500)\"><path d=\"M580 520 A80 80 0 0 1 730 520 Z\" fill=\"#FFD43B\" stroke=\"#1F2A44\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"655\" cy=\"436\" r=\"12\" fill=\"#1F2A44\"/></g>\n<path d=\"M505 520 L530 470 L555 520\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<g stroke=\"#1971C2\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M300 470 l-35 -25\"/><path d=\"M290 520 l-45 -5\"/><path d=\"M760 470 l35 -25\"/><path d=\"M770 520 l45 -5\"/></g>\n<circle cx=\"530\" cy=\"700\" r=\"197\" fill=\"#1971C2\" stroke=\"#1F2A44\" stroke-width=\"10\"/>\n<circle cx=\"530\" cy=\"700\" r=\"175\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"6\"/>\n<path d=\"M614 554 L608 566\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M676 616 L664 622\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><text x=\"671\" y=\"713\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"42\" text-anchor=\"middle\" fill=\"#1F2A44\">3</text><path d=\"M676 784 L664 778\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M614 846 L608 834\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M530 869 L530 855\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M446 846 L452 834\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M384 784 L396 778\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><text x=\"389\" y=\"713\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"42\" text-anchor=\"middle\" fill=\"#1F2A44\">9</text><path d=\"M384 616 L396 622\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M445 554 L452 566\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linecap=\"round\"/><text x=\"530\" y=\"572\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"42\" text-anchor=\"middle\" fill=\"#1F2A44\">12</text>\n<circle cx=\"470\" cy=\"645\" r=\"44\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"7\"/><circle cx=\"590\" cy=\"645\" r=\"48\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n<circle cx=\"485\" cy=\"630\" r=\"19\" fill=\"#1F2A44\"/><circle cx=\"607\" cy=\"628\" r=\"21\" fill=\"#1F2A44\"/>\n<circle cx=\"491\" cy=\"623\" r=\"6\" fill=\"#fff\"/><circle cx=\"614\" cy=\"620\" r=\"7\" fill=\"#fff\"/>\n<path d=\"M435 590 Q470 572 505 590\" stroke=\"#1F2A44\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M552 586 Q592 566 632 586\" stroke=\"#1F2A44\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M530 700 L530 620\" stroke=\"#E03131\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<path d=\"M530 700 L482 728\" stroke=\"#1F2A44\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n<circle cx=\"530\" cy=\"700\" r=\"10\" fill=\"#1F2A44\"/>\n<path d=\"M465 740 Q530 735 595 740 Q590 830 530 832 Q470 830 465 740 Z\" fill=\"#7A1F2B\" stroke=\"#1F2A44\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<path d=\"M478 742 h104 v18 h-104 Z\" fill=\"#fff\"/>\n<ellipse cx=\"530\" cy=\"808\" rx=\"34\" ry=\"16\" fill=\"#FF8FA3\"/>\n<ellipse cx=\"420\" cy=\"770\" rx=\"24\" ry=\"12\" fill=\"#FFB3C1\"/><ellipse cx=\"640\" cy=\"770\" rx=\"24\" ry=\"12\" fill=\"#FFB3C1\"/>\n<g font-family=\"Fredoka\" font-weight=\"700\" stroke=\"#1F2A44\" stroke-width=\"3\">\n <text x=\"725\" y=\"650\" font-size=\"50\" fill=\"#E03131\" transform=\"rotate(10 725 650)\">TOCK!</text>\n <text x=\"735\" y=\"760\" font-size=\"58\" fill=\"#7048E8\" transform=\"rotate(-6 735 760)\">TOCK!</text>\n <text x=\"715\" y=\"865\" font-size=\"44\" fill=\"#F08C00\" transform=\"rotate(8 715 865)\">TOCK!</text>\n</g>\n",
+ "imgs": [
+  [
+   "himu",
+   22,
+   540,
+   168
+  ],
+  [
+   "aama",
+   870,
+   770,
+   200
+  ]
+ ],
+ "cap": "Why did the clock get in trouble at school?\n\nIt tocked too much! \u23f0\n\nIn \"What Time Is It?\", Evan and Himu turn the big clock at the corner market from three o'clock snack time to eight o'clock bedtime, and learn that the short hand shows the hour. Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #KidsJokes #ClockJokes",
+ "x": "Why did the clock get in trouble at school?\n\nIt tocked too much! \u23f0\n\nPlay it free at evanaama.com\n\n#EvanAndAama #KidsJokes"
+}
