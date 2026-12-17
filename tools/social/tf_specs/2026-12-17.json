@@ -1,0 +1,36 @@
+{
+ "day": "2026-12-17",
+ "bg": "#DDF1E4",
+ "accent": "#2A9D8F",
+ "world": "How It Works",
+ "year": "1888",
+ "title": "Bertha Benz's <span>big car trip</span>",
+ "facts": [
+  "Bertha drove her two sons about 100 km in an early motor car.",
+  "The fuel ran out, so she bought more at a pharmacy!",
+  "A fuel pipe got clogged. She cleaned it with her hat pin."
+ ],
+ "tryit": "What would you pack for a long car trip?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://dpma.de/english/our_office/publications/ingeniouswomen/berthabenz/index.html",
+  "https://www.germany.travel/en/nature-outdoor-activities/bertha-benz-memorial-route.html"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#CFEAF7' stroke='#1F2A44' stroke-width='8'/><circle cx='550' cy='70' r='40' fill='#FFC93C' stroke='#1F2A44' stroke-width='6'/><g fill='#fff' opacity='.9'><ellipse cx='110' cy='60' rx='62' ry='20'/><ellipse cx='330' cy='45' rx='50' ry='16'/></g><path d='M4 250 Q120 170 240 235 Q360 160 480 225 Q560 190 616 215 V400 H4 Z' fill='#8CC084'/><path d='M4 300 Q150 270 300 300 T616 290 V396 Q616 426 586 426 H34 Q4 426 4 396 Z' fill='#6FA35F'/><path d='M4 372 H616 V396 Q616 426 586 426 H34 Q4 426 4 396 Z' fill='#C9A877' stroke='#1F2A44' stroke-width='5'/><g transform='translate(150 150)'><rect x='70' y='70' width='200' height='70' rx='14' fill='#2E2E3A' stroke='#1F2A44' stroke-width='6'/><rect x='95' y='40' width='120' height='34' rx='10' fill='#A0522D' stroke='#1F2A44' stroke-width='6'/><path d='M80 40 V10 H230 V40' fill='none' stroke='#1F2A44' stroke-width='6'/><path d='M60 10 H250' stroke='#1F2A44' stroke-width='8' stroke-linecap='round'/><path d='M235 70 L300 25' stroke='#1F2A44' stroke-width='8' stroke-linecap='round'/><circle cx='300' cy='25' r='10' fill='#FFC93C' stroke='#1F2A44' stroke-width='5'/><circle cx='120' cy='110' r='18' fill='#9AA5B1' stroke='#1F2A44' stroke-width='5'/><path d='M120 110 L60 160' stroke='#1F2A44' stroke-width='5'/><g fill='none' stroke='#1F2A44' stroke-width='7'><circle cx='110' cy='160' r='62'/><circle cx='330' cy='190' r='34'/></g><g stroke='#1F2A44' stroke-width='3'><path d='M110 98 V222 M48 160 H172 M66 116 L154 204 M154 116 L66 204'/><path d='M330 156 V224 M296 190 H364'/></g><circle cx='110' cy='160' r='9' fill='#1F2A44'/><circle cx='330' cy='190' r='7' fill='#1F2A44'/><path d='M270 120 L330 190' stroke='#1F2A44' stroke-width='6'/></g><g fill='#fff' opacity='.8'><circle cx='120' cy='330' r='10'/><circle cx='96' cy='318' r='7'/><circle cx='78' cy='332' r='5'/></g><rect x='552' y='300' width='44' height='60' rx='6' fill='#E63946' stroke='#1F2A44' stroke-width='5'/><rect x='560' y='290' width='14' height='14' fill='#1F2A44'/></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
