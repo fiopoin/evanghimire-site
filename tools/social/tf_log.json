@@ -168,5 +168,23 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-18",
+  "world": "Big History",
+  "title": "Fatima al-Fihri's school in Fez",
+  "year": "859",
+  "picture": "fallback",
+  "sources": [
+   "https://www.worldhistory.org/article/2662/fatima-al-fihri-and-al-qarawiyyin-university/",
+   "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17878781574639128; Instagram story 18116769638188525; Facebook post 1548922474963489_122114674887561487; LinkedIn urn:li:share:7539811922398048256 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2134046255059726573",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
