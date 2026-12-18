@@ -1,0 +1,23 @@
+{
+ "day": "2026-12-18",
+ "bg": "#FBEBD3",
+ "accent": "#1E7F6E",
+ "world": "Big History",
+ "year": "859",
+ "title": "Fatima al-Fihri's <span>school in Fez</span>",
+ "facts": [
+  "Fatima al-Fihri used her family money to build a mosque.",
+  "It grew into a big school where people came to learn.",
+  "It is in Fez, Morocco, and students still learn there!"
+ ],
+ "tryit": "What would you learn at your own school?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://www.worldhistory.org/article/2662/fatima-al-fihri-and-al-qarawiyyin-university/",
+  "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#BFE3F2' stroke='#1F2A44' stroke-width='8'/><circle cx='560' cy='64' r='36' fill='#FFC93C' stroke='#1F2A44' stroke-width='6'/><g fill='#fff' opacity='.9'><ellipse cx='120' cy='55' rx='60' ry='18'/><ellipse cx='360' cy='40' rx='46' ry='14'/></g><rect x='40' y='110' width='540' height='262' fill='#F1D3A1' stroke='#1F2A44' stroke-width='6'/><path d='M30 112 L310 80 L590 112 Z' fill='#2A9D8F' stroke='#1F2A44' stroke-width='6'/><g stroke='#1F6F62' stroke-width='3'><path d='M90 106 L310 82 M150 108 L310 88 M470 108 L310 88 M530 106 L310 82'/></g><g fill='#7A4A2A' stroke='#1F2A44' stroke-width='5'><path d='M70 372 V220 Q70 165 115 165 Q160 165 160 220 V372 Z'/><path d='M190 372 V220 Q190 165 235 165 Q280 165 280 220 V372 Z'/><path d='M340 372 V220 Q340 165 385 165 Q430 165 430 220 V372 Z'/><path d='M460 372 V220 Q460 165 505 165 Q550 165 550 220 V372 Z'/></g><g fill='#F7E7C4' opacity='.35'><path d='M84 372 V224 Q84 182 115 182 Q146 182 146 224 V372 Z'/><path d='M204 372 V224 Q204 182 235 182 Q266 182 266 224 V372 Z'/><path d='M354 372 V224 Q354 182 385 182 Q416 182 416 224 V372 Z'/><path d='M474 372 V224 Q474 182 505 182 Q536 182 536 224 V372 Z'/></g><g fill='none' stroke='#2A9D8F' stroke-width='5'><path d='M60 140 H560'/></g><g fill='#E9C46A' stroke='#1F2A44' stroke-width='3'><path d='M80 128 l8 -8 l8 8 l-8 8z M140 128 l8 -8 l8 8 l-8 8z M200 128 l8 -8 l8 8 l-8 8z M260 128 l8 -8 l8 8 l-8 8z M320 128 l8 -8 l8 8 l-8 8z M380 128 l8 -8 l8 8 l-8 8z M440 128 l8 -8 l8 8 l-8 8z M500 128 l8 -8 l8 8 l-8 8z'/></g><path d='M4 372 H616 V396 Q616 426 586 426 H34 Q4 426 4 396 Z' fill='#2A9D8F' stroke='#1F2A44' stroke-width='5'/><g fill='#fff' opacity='.55'><path d='M30 384 l10 10 l-10 10 l-10 -10z M90 384 l10 10 l-10 10 l-10 -10z M150 384 l10 10 l-10 10 l-10 -10z M210 384 l10 10 l-10 10 l-10 -10z M270 384 l10 10 l-10 10 l-10 -10z M330 384 l10 10 l-10 10 l-10 -10z M390 384 l10 10 l-10 10 l-10 -10z M450 384 l10 10 l-10 10 l-10 -10z M510 384 l10 10 l-10 10 l-10 -10z M570 384 l10 10 l-10 10 l-10 -10z'/></g><g transform='translate(310 330)'><ellipse cx='0' cy='38' rx='70' ry='16' fill='#2A9D8F' stroke='#1F2A44' stroke-width='5'/><rect x='-14' y='-4' width='28' height='40' fill='#F1D3A1' stroke='#1F2A44' stroke-width='5'/><path d='M0 -6 Q-30 -40 -46 20 M0 -6 Q30 -40 46 20' fill='none' stroke='#6EC6E8' stroke-width='6' stroke-linecap='round'/></g><g fill='#3F7D3A' stroke='#1F2A44' stroke-width='4'><circle cx='30' cy='350' r='22'/><circle cx='590' cy='350' r='22'/></g></g>",
+ "imgs": [["aama", 690, 820, 185], ["evan", 860, 500, 185]],
+ "fact_size": 25,
+ "try_size": 27
+}
