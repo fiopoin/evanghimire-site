@@ -216,5 +216,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18034185212879727; Instagram story 17972864901333435; Facebook post 1548922474963489_122114266047561487; LinkedIn urn:li:share:7539374065300647936 (first call returned 'Could not find entity' but posted; the retry failed with the same error and did not post); X https://twitter.com/evanaama/status/2133608402878169570"
+ },
+ {
+  "date": "2026-12-18",
+  "q": "What game does a sled love to play?",
+  "a": "Slide and seek!",
+  "ep": "Sled-Bot, Low and Strong",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17890729215504248; Instagram story 18203465671403531; Facebook post 1548922474963489_122114605089561487; LinkedIn urn:li:share:7539736396509597696 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2133970742253437047"
  }
 ]
