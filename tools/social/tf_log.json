@@ -186,5 +186,25 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-19",
+  "world": "UNESCO World Heritage",
+  "title": "The Sydney Opera House sails",
+  "year": "1973",
+  "picture": "fallback",
+  "sources": [
+   "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html",
+   "https://sydneyoperahouse.com/our-story/the-spherical-solution",
+   "https://nma.gov.au/defining-moments/resources/sydney-opera-house",
+   "https://www.arup.com/projects/sydney-opera-house"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17962117518275479; Instagram story 17918165235604231; Facebook post 1548922474963489_122114986491561487; LinkedIn urn:li:share:7540174322657607681 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2134408656208679251",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
