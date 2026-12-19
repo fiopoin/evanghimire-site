@@ -1,0 +1,38 @@
+{
+ "day": "2026-12-19",
+ "bg": "#E3F1FA",
+ "accent": "#1F6FB2",
+ "world": "UNESCO World Heritage",
+ "year": "1973",
+ "title": "The Sydney Opera House <span>sails</span>",
+ "facts": [
+  "Its roof looks like giant white sails by the sea.",
+  "Over one million shiny tiles cover the roof.",
+  "Every curve was cut from the shape of one big ball!"
+ ],
+ "tryit": "Can you make a curvy roof from pieces of a ball?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html",
+  "https://sydneyoperahouse.com/our-story/the-spherical-solution",
+  "https://nma.gov.au/defining-moments/resources/sydney-opera-house",
+  "https://www.arup.com/projects/sydney-opera-house"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#BFE3F2' stroke='#1F2A44' stroke-width='8'/><circle cx='80' cy='70' r='36' fill='#FFC93C' stroke='#1F2A44' stroke-width='6'/><g fill='#fff' opacity='.9'><ellipse cx='300' cy='55' rx='60' ry='18'/><ellipse cx='500' cy='42' rx='46' ry='14'/></g><path d='M6 300 H614 V396 Q614 424 586 424 H34 Q6 424 6 396 Z' fill='#2B7BB9'/><g stroke='#fff' stroke-width='4' stroke-linecap='round' opacity='.6' fill='none'><path d='M40 340 q15 -8 30 0 M140 370 q15 -8 30 0 M470 350 q15 -8 30 0 M540 390 q15 -8 30 0 M300 395 q15 -8 30 0'/></g><path d='M70 300 L560 300 L540 270 L90 270 Z' fill='#E8C9A0' stroke='#1F2A44' stroke-width='5'/><g stroke='#1F2A44' stroke-width='5' stroke-linejoin='round'><path d='M120 270 Q150 160 250 120 Q215 200 230 270 Z' fill='#FFFDF6'/><path d='M200 270 Q240 150 350 100 Q305 190 320 270 Z' fill='#FFFDF6'/><path d='M300 270 Q330 190 410 160 Q385 220 395 270 Z' fill='#F5F1E6'/><path d='M370 270 Q410 170 500 140 Q465 210 475 270 Z' fill='#FFFDF6'/><path d='M450 270 Q475 215 530 200 Q510 240 515 270 Z' fill='#F5F1E6'/></g><g stroke='#C9C2B0' stroke-width='2' fill='none'><path d='M150 262 Q175 180 245 130 M230 262 Q265 170 345 110 M400 262 Q430 185 495 148'/></g><g fill='#9A7B5A'><rect x='130' y='278' width='12' height='18'/><rect x='300' y='278' width='12' height='18'/><rect x='480' y='278' width='12' height='18'/></g><g fill='#FFC93C' opacity='.85'><circle cx='560' cy='120' r='5'/><circle cx='590' cy='160' r='4'/><circle cx='40' cy='160' r='4'/><circle cx='60' cy='220' r='5'/></g></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
