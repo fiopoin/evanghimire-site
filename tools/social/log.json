@@ -229,5 +229,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17890729215504248; Instagram story 18203465671403531; Facebook post 1548922474963489_122114605089561487; LinkedIn urn:li:share:7539736396509597696 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2133970742253437047"
+ },
+ {
+  "date": "2026-12-19",
+  "q": "What kind of music does popcorn like?",
+  "a": "Pop music!",
+  "ep": "Popcorn Party",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18119518448153016; Instagram story 18118607702135247; Facebook post 1548922474963489_122114919993561487; LinkedIn urn:li:share:7540098811478847489 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2134333169801339309"
  }
 ]
