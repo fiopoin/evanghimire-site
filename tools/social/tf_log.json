@@ -206,5 +206,26 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-20",
+  "world": "Geography and Nature",
+  "title": "Sagarmatha, the top of the world",
+  "year": "1953",
+  "picture": "fallback",
+  "sources": [
+   "https://whc.unesco.org/en/list/120",
+   "https://worldheritageoutlook.iucn.org/node/962",
+   "https://phys.org/news/2020-12-china-nepal-everest-bit-higher.html",
+   "https://nzhistory.govt.nz/edmund-hillary-and-tensing-norgay-reach-summit-of-everest",
+   "https://www.history.com/this-day-in-history/may-29/hillary-and-tenzing-reach-everest-summit"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17961108219289029; Instagram story 17925724851457151; Facebook post 1548922474963489_122115293955561487; LinkedIn urn:li:share:7540536727313092608; X https://twitter.com/evanaama/status/2134771103364980792",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
