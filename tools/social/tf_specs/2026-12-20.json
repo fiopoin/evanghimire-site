@@ -1,0 +1,39 @@
+{
+ "day": "2026-12-20",
+ "bg": "#E4EEF8",
+ "accent": "#2E6DB4",
+ "world": "Geography and Nature",
+ "year": "1953",
+ "title": "Sagarmatha, the <span>top of the world</span>",
+ "facts": [
+  "Sagarmatha is Nepal's name for Mount Everest.",
+  "It is the tallest mountain on Earth: 8,848.86 meters!",
+  "In 1953, Tenzing Norgay and Edmund Hillary reached the top."
+ ],
+ "tryit": "Can you build the tallest block mountain?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://whc.unesco.org/en/list/120",
+  "https://worldheritageoutlook.iucn.org/node/962",
+  "https://phys.org/news/2020-12-china-nepal-everest-bit-higher.html",
+  "https://nzhistory.govt.nz/edmund-hillary-and-tensing-norgay-reach-summit-of-everest",
+  "https://www.history.com/this-day-in-history/may-29/hillary-and-tenzing-reach-everest-summit"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#BFDDF2' stroke='#1F2A44' stroke-width='8'/><circle cx='540' cy='70' r='34' fill='#FFC93C' stroke='#1F2A44' stroke-width='6'/><g fill='#fff' opacity='.9'><ellipse cx='120' cy='80' rx='70' ry='18'/><ellipse cx='420' cy='120' rx='60' ry='16'/></g><path d='M10 330 L150 190 L220 240 L330 70 L440 220 L500 180 L610 330 Z' fill='#7A8CA8' stroke='#1F2A44' stroke-width='8' stroke-linejoin='round'/><path d='M290 130 L330 70 L372 132 L350 120 L332 145 L312 118 Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='5' stroke-linejoin='round'/><path d='M130 210 L150 190 L172 206 L152 214 Z' fill='#fff' stroke='#1F2A44' stroke-width='4'/><path d='M482 196 L500 180 L520 198 L500 204 Z' fill='#fff' stroke='#1F2A44' stroke-width='4'/><rect x='6' y='326' width='608' height='98' rx='10' fill='#8DBF6A' stroke='#1F2A44' stroke-width='6'/><path d='M40 300 Q310 380 580 300' fill='none' stroke='#1F2A44' stroke-width='3'/><g stroke='#1F2A44' stroke-width='2'><path d='M70 312 l18 0 l-9 22 Z' fill='#2E6DB4'/><path d='M130 326 l18 0 l-9 22 Z' fill='#FFFFFF'/><path d='M190 337 l18 0 l-9 22 Z' fill='#D62828'/><path d='M250 343 l18 0 l-9 22 Z' fill='#4E8B4A'/><path d='M310 345 l18 0 l-9 22 Z' fill='#FFC93C'/><path d='M370 343 l18 0 l-9 22 Z' fill='#2E6DB4'/><path d='M430 337 l18 0 l-9 22 Z' fill='#FFFFFF'/><path d='M490 326 l18 0 l-9 22 Z' fill='#D62828'/><path d='M545 312 l18 0 l-9 22 Z' fill='#4E8B4A'/></g><g fill='#fff'><circle cx='600' cy='140' r='7'/><circle cx='30' cy='150' r='6'/><circle cx='250' cy='40' r='6'/></g></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
