@@ -1,0 +1,36 @@
+{
+ "day": "2026-12-21",
+ "bg": "#FCE8D8",
+ "accent": "#C8743A",
+ "world": "Inventors",
+ "year": "1886",
+ "title": "Josephine Cochrane's <span>dish washing machine</span>",
+ "facts": [
+  "Josephine Cochrane got a patent for her dishwasher in 1886.",
+  "Wire racks held the plates, cups and saucers in a wheel.",
+  "The wheel turned while hot soapy water sprayed the dishes."
+ ],
+ "tryit": "Can you sort cups and plates into a rack?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://lemelson.mit.edu/resources/josephine-cochrane",
+  "https://www.invent.org/inductees/josephine-garis-cochran"
+ ],
+ "art": "<g transform='translate(70 290)'><rect x='0' y='380' width='600' height='40' rx='10' fill='#C99A5B' stroke='#1F2A44' stroke-width='8'/><g stroke='#1F2A44' stroke-width='8' stroke-linejoin='round'><rect x='120' y='190' width='360' height='190' rx='26' fill='#C8743A'/><rect x='100' y='170' width='400' height='40' rx='16' fill='#E09257'/><rect x='150' y='240' width='300' height='20' rx='8' fill='#A85E2C' stroke-width='4'/><rect x='480' y='250' width='70' height='26' rx='10' fill='#9AA3AE'/><circle cx='575' cy='263' r='26' fill='#FFC93C'/></g><path d='M575 263 L590 248' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><g transform='translate(300 120)'><ellipse cx='0' cy='0' rx='190' ry='48' fill='none' stroke='#5B6573' stroke-width='10'/><g stroke='#1F2A44' stroke-width='5'><ellipse cx='-130' cy='-6' rx='30' ry='36' fill='#FFFFFF'/><ellipse cx='-130' cy='-6' rx='15' ry='18' fill='#BFDDF2'/><ellipse cx='-55' cy='-14' rx='30' ry='36' fill='#FFFFFF'/><ellipse cx='-55' cy='-14' rx='15' ry='18' fill='#F7C8D0'/><path d='M5 -40 h44 v40 q-22 16 -44 0 Z' fill='#FFFFFF'/><path d='M49 -30 q16 4 0 20' fill='none'/><ellipse cx='110' cy='-12' rx='30' ry='36' fill='#FFFFFF'/><ellipse cx='110' cy='-12' rx='15' ry='18' fill='#BFDDF2'/><ellipse cx='165' cy='0' rx='22' ry='28' fill='#FFFFFF'/></g><g stroke='#5B6573' stroke-width='4'><path d='M-160 10 V-40 M-95 14 V-50 M-20 16 V-52 M70 14 V-50 M140 10 V-40'/></g><circle cx='0' cy='0' r='12' fill='#FFC93C' stroke='#1F2A44' stroke-width='5'/></g><g fill='none' stroke='#4FA3E0' stroke-width='6' stroke-linecap='round'><path d='M180 200 q-10 -40 0 -70'/><path d='M260 200 q-8 -50 4 -80'/><path d='M340 200 q8 -50 -4 -80'/><path d='M420 200 q10 -40 0 -70'/></g><g fill='#FFFFFF' stroke='#4FA3E0' stroke-width='4'><circle cx='60' cy='60' r='16'/><circle cx='110' cy='20' r='10'/><circle cx='520' cy='40' r='18'/><circle cx='470' cy='0' r='10'/><circle cx='300' cy='10' r='12'/><circle cx='40' cy='150' r='9'/><circle cx='560' cy='130' r='11'/></g><g fill='#fff' stroke='#1F2A44' stroke-width='4'><circle cx='260' cy='300' r='16'/><circle cx='340' cy='300' r='16'/></g><circle cx='264' cy='302' r='7' fill='#1F2A44'/><circle cx='336' cy='302' r='7' fill='#1F2A44'/><path d='M270 335 q30 22 60 0' fill='none' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
