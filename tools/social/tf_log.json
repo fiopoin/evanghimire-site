@@ -227,5 +227,23 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-21",
+  "world": "Inventors",
+  "title": "Josephine Cochrane's dish washing machine",
+  "year": "1886",
+  "picture": "fallback",
+  "sources": [
+   "https://lemelson.mit.edu/resources/josephine-cochrane",
+   "https://www.invent.org/inductees/josephine-garis-cochran"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Not posted at 4:00 PM: Zapier MCP daily cap of 250 calls was already used up; retry scheduled after the midnight UTC reset.",
+  "ig": false,
+  "fb": false,
+  "li": false,
+  "x": false,
+  "ig_story": false,
+  "fb_story": false
  }
 ]
