@@ -238,12 +238,12 @@
    "https://lemelson.mit.edu/resources/josephine-cochrane",
    "https://www.invent.org/inductees/josephine-garis-cochran"
   ],
-  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Not posted at 4:00 PM: Zapier MCP daily cap of 250 calls was already used up; retry scheduled after the midnight UTC reset.",
-  "ig": false,
-  "fb": false,
-  "li": false,
-  "x": false,
-  "ig_story": false,
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Not posted at 4:00 PM: Zapier MCP daily cap of 250 calls was already used up; posted late at about 6:05 PM Central after the midnight UTC reset. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17963406540294190; Instagram story 18123571328467917; Facebook post 1548922474963489_122115603735561487; LinkedIn urn:li:share:7540930415172263936 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2135165170661867530",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
   "fb_story": false
  }
 ]
