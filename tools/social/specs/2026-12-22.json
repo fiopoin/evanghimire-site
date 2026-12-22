@@ -1,0 +1,27 @@
+{
+ "day": "2026-12-22",
+ "bg": "#D8F5A2",
+ "accent": "#7048E8",
+ "dark": false,
+ "season": "Season 18 \u00b7 Big Feelings at Play",
+ "ep": "Kes\u2019s Soccer Game",
+ "q": "Why did the <span>soccer player</span><br>bring string to the game?",
+ "a": "To tie the score!",
+ "art": "\n<ellipse cx=\"540\" cy=\"965\" rx=\"230\" ry=\"20\" fill=\"#1F2A44\" opacity=\".12\"/>\n<!-- scoreboard with the numbers tied together -->\n<g transform=\"translate(0 -40) rotate(-4 540 500)\">\n <rect x=\"400\" y=\"430\" width=\"280\" height=\"130\" rx=\"20\" fill=\"#24324A\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n <text x=\"540\" y=\"462\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"24\" fill=\"#FFD43B\" text-anchor=\"middle\">SCORE</text>\n <text x=\"465\" y=\"540\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"66\" fill=\"#fff\" text-anchor=\"middle\">1</text>\n <text x=\"615\" y=\"540\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"66\" fill=\"#fff\" text-anchor=\"middle\">1</text>\n <path d=\"M490 515 Q540 490 590 515\" stroke=\"#F783AC\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/>\n <path d=\"M540 505 q-26 -26 -34 2 q8 18 34 -2 q26 -26 34 2 q-8 18 -34 -2 Z\" fill=\"#F783AC\" stroke=\"#1F2A44\" stroke-width=\"4\"/>\n <path d=\"M538 506 l-12 30 M542 506 l12 30\" stroke=\"#F783AC\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n</g>\n<!-- motion lines -->\n<g stroke=\"#1F2A44\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\">\n <path d=\"M300 700 h-50\"/><path d=\"M290 760 h-70\"/><path d=\"M300 820 h-50\"/>\n</g>\n<!-- string trailing from the ball -->\n<path d=\"M676 782 Q760 790 770 860 Q775 930 700 935\" stroke=\"#F783AC\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/>\n<!-- soccer ball body -->\n<circle cx=\"510\" cy=\"770\" r=\"175\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"9\"/>\n<clipPath id=\"ballclip\"><circle cx=\"510\" cy=\"770\" r=\"171\"/></clipPath>\n<g fill=\"#1F2A44\" clip-path=\"url(#ballclip)\">\n <path d=\"M384 630 L423 668 L400 717 L346 709 L337 656 Z\"/>\n <path d=\"M636 630 L683 656 L674 709 L620 717 L597 668 Z\"/>\n <path d=\"M425 868 L467 898 L451 948 L399 948 L383 898 Z\"/>\n <path d=\"M595 868 L637 898 L621 948 L569 948 L553 898 Z\"/>\n <path d=\"M369 789 L380 825 L350 847 L320 825 L331 789 Z\"/>\n <path d=\"M651 789 L689 789 L700 825 L670 847 L640 825 Z\"/>\n</g>\n<!-- string wrapped around the ball like a present -->\n<path d=\"M340 780 Q510 820 680 780\" stroke=\"#F783AC\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M500 598 Q470 770 500 944\" stroke=\"#F783AC\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n<!-- big bow on top -->\n<path d=\"M505 600 q-80 -70 -100 -10 q10 50 100 10 Z\" fill=\"#F783AC\" stroke=\"#1F2A44\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<path d=\"M505 600 q80 -70 100 -10 q-10 50 -100 10 Z\" fill=\"#F783AC\" stroke=\"#1F2A44\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<circle cx=\"505\" cy=\"600\" r=\"18\" fill=\"#E64980\" stroke=\"#1F2A44\" stroke-width=\"5\"/>\n<!-- googly eyes -->\n<circle cx=\"450\" cy=\"745\" r=\"46\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n<circle cx=\"565\" cy=\"745\" r=\"46\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n<circle cx=\"466\" cy=\"732\" r=\"20\" fill=\"#1F2A44\"/><circle cx=\"548\" cy=\"760\" r=\"20\" fill=\"#1F2A44\"/>\n<circle cx=\"472\" cy=\"726\" r=\"6\" fill=\"#fff\"/><circle cx=\"554\" cy=\"754\" r=\"6\" fill=\"#fff\"/>\n<!-- cheeks -->\n<ellipse cx=\"400\" cy=\"830\" rx=\"24\" ry=\"14\" fill=\"#FF8787\" opacity=\".85\"/>\n<ellipse cx=\"625\" cy=\"830\" rx=\"24\" ry=\"14\" fill=\"#FF8787\" opacity=\".85\"/>\n<!-- silly grin with tongue -->\n<path d=\"M440 840 Q510 905 585 840 Z\" fill=\"#7A1F1F\" stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n<path d=\"M480 870 Q512 852 548 870 Q530 896 512 896 Q494 896 480 870 Z\" fill=\"#FF6B6B\"/>\n<!-- sweat drop -->\n<path d=\"M650 640 q12 20 0 30 q-12 -10 0 -30 Z\" fill=\"#74C0FC\" stroke=\"#1F2A44\" stroke-width=\"4\"/>\n<text x=\"690\" y=\"700\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"50\" fill=\"#7048E8\" stroke=\"#1F2A44\" stroke-width=\"2\" transform=\"rotate(8 690 700)\">GOAL?</text>\n",
+ "imgs": [
+  [
+   "kestrel",
+   870,
+   585,
+   180
+  ],
+  [
+   "evan",
+   22,
+   600,
+   155
+  ]
+ ],
+ "cap": "Why did the soccer player bring string to the game?\n\nTo tie the score! \u26bd\n\nIn \"Kes\u2019s Soccer Game\", Kes misses the goal and her team loses. Evan sees that she looks sad, uses Aama's feelings meter to name it, and tells her \"You tried hard!\" so she feels better. Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #KidsJokes #GoodSport",
+ "x": "Why did the soccer player bring string to the game?\n\nTo tie the score! \u26bd\n\nPlay it free at evanaama.com\n\n#EvanAndAama #KidsJokes"
+}
