@@ -1,0 +1,38 @@
+{
+ "day": "2026-12-22",
+ "bg": "#DCE4FF",
+ "accent": "#3B4FC4",
+ "world": "Space and the Universe",
+ "year": "1428",
+ "title": "Ulugh Beg's <span>star observatory</span>",
+ "facts": [
+  "At 34, Ulugh Beg began a huge star watching building.",
+  "A giant curved track inside helped measure the sky.",
+  "His team mapped 1,018 stars in a big star book."
+ ],
+ "tryit": "Look up tonight. How many stars can you count?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://mathshistory.st-andrews.ac.uk/SH/ulugh_beg_sh.pdf",
+  "https://mathshistory.st-andrews.ac.uk/Biographies/Ulugh_Beg/",
+  "https://www.britannica.com/biography/Ulugh-Beg",
+  "https://spacetrc.com/en/research-library/place-samarkand/"
+ ],
+ "art": "<g transform='translate(70 290)'><rect x='0' y='10' width='600' height='410' rx='30' fill='#1F2A6B'/><g fill='#FFE38A'><circle cx='60' cy='45' r='6'/><circle cx='150' cy='35' r='4'/><circle cx='240' cy='60' r='5'/><circle cx='380' cy='40' r='6'/><circle cx='470' cy='40' r='4'/><circle cx='550' cy='40' r='7'/><circle cx='110' cy='80' r='4'/><circle cx='520' cy='110' r='5'/><circle cx='40' cy='150' r='5'/><circle cx='330' cy='60' r='4'/></g><circle cx='500' cy='90' r='30' fill='#FFF4C2'/><circle cx='514' cy='81' r='26' fill='#1F2A6B'/><g stroke='#1F2A44' stroke-width='8' stroke-linejoin='round'><rect x='0' y='380' width='600' height='40' rx='10' fill='#C99A5B'/><path d='M120 380 V200 Q300 130 480 200 V380 Z' fill='#E7C9A0'/><path d='M120 200 Q300 130 480 200' fill='none'/><rect x='150' y='230' width='300' height='24' fill='#2E7DBF' stroke-width='5'/><rect x='150' y='310' width='300' height='24' fill='#2E7DBF' stroke-width='5'/><path d='M270 380 V300 Q300 270 330 300 V380 Z' fill='#6B4A2B'/></g><g fill='#FFC93C' stroke='#1F2A44' stroke-width='3'><circle cx='175' cy='242' r='6'/><circle cx='225' cy='242' r='6'/><circle cx='275' cy='242' r='6'/><circle cx='325' cy='242' r='6'/><circle cx='375' cy='242' r='6'/><circle cx='425' cy='242' r='6'/></g><path d='M300 175 Q300 260 380 300' fill='none' stroke='#FFC93C' stroke-width='10' stroke-linecap='round' stroke-dasharray='4 14'/></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
