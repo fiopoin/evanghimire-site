@@ -245,5 +245,25 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-22",
+  "world": "Space and the Universe",
+  "title": "Ulugh Beg's star observatory",
+  "year": "1428",
+  "picture": "fallback",
+  "sources": [
+   "https://mathshistory.st-andrews.ac.uk/SH/ulugh_beg_sh.pdf",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Ulugh_Beg/",
+   "https://www.britannica.com/biography/Ulugh-Beg",
+   "https://spacetrc.com/en/research-library/place-samarkand/"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18396464554224485; Instagram story 18113040242355307; Facebook post 1548922474963489_122115923565561487; LinkedIn urn:li:share:7541261458727206912; X https://twitter.com/evanaama/status/2135495794681667829",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
