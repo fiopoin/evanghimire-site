@@ -265,5 +265,25 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-23",
+  "world": "Wonders of the World",
+  "title": "Building the Eiffel Tower",
+  "year": "1889",
+  "picture": "fallback",
+  "sources": [
+   "https://www.toureiffel.paris/en/news/history-and-culture/15-essential-things-to-know-about-eiffel-tower",
+   "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/eiffel-tower",
+   "https://www.history.com/articles/eiffel-tower",
+   "https://kids.nationalgeographic.com/history/article/eiffel-tower"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18122764297802271; Instagram story 18157895791543938; Facebook post 1548922474963489_122116236741561487; LinkedIn urn:li:share:7541623890104639488; X https://twitter.com/evanaama/status/2135858235085033666",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
