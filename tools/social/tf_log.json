@@ -285,5 +285,24 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-24",
+  "world": "How It Works",
+  "title": "Karl Drais and the running machine",
+  "year": "1817",
+  "picture": "fallback",
+  "sources": [
+   "https://www.dpma.de/english/our_office/publications/news/milestones/200jahrepatentfuerdasur-fahrrad/index.html",
+   "https://www.irishtimes.com/culture/heritage/world-s-first-bicycle-ride-took-place-200-years-ago-1.3112354",
+   "https://deutschland.de/en/topic/life/sports-leisure/the-bicycle-is-200-years-old"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18119957069115111; Instagram story 18178356640419804; Facebook post 1548922474963489_122116547715561487; LinkedIn urn:li:share:7541986258286280704 (Zapier returned Could not find entity, posts finder confirmed it); X https://twitter.com/evanaama/status/2136220595889086620",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
