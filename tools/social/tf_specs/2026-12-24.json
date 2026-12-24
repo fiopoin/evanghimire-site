@@ -1,0 +1,27 @@
+{
+ "day": "2026-12-24",
+ "bg": "#E3F4D9",
+ "accent": "#2F7D4F",
+ "world": "How It Works",
+ "year": "1817",
+ "title": "Karl Drais and the <span>running machine</span>",
+ "facts": [
+  "Karl's two wheeler had no pedals. He pushed with his feet!",
+  "It was made of wood, with a seat and a handle to steer.",
+  "On his first ride he went 14 km in about one hour."
+ ],
+ "tryit": "Can you glide on a scooter with one foot?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://www.dpma.de/english/our_office/publications/news/milestones/200jahrepatentfuerdasur-fahrrad/index.html",
+  "https://www.irishtimes.com/culture/heritage/world-s-first-bicycle-ride-took-place-200-years-ago-1.3112354",
+  "https://deutschland.de/en/topic/life/sports-leisure/the-bicycle-is-200-years-old"
+ ],
+ "art": "<g transform='translate(70 290)'><rect x='0' y='10' width='600' height='410' rx='30' fill='#9ED6F2'/><g fill='#FFFFFF' opacity='0.9'><ellipse cx='120' cy='80' rx='55' ry='20'/><ellipse cx='160' cy='68' rx='40' ry='22'/><ellipse cx='470' cy='105' rx='60' ry='20'/><ellipse cx='510' cy='93' rx='38' ry='20'/></g><circle cx='545' cy='55' r='28' fill='#FFD25A'/><g fill='#3F8F4A'><circle cx='60' cy='300' r='50'/><circle cx='110' cy='280' r='40'/><circle cx='520' cy='290' r='55'/></g><rect x='0' y='310' width='600' height='80' fill='#D9B877'/><path d='M0 340 Q300 325 600 340' stroke='#BF9A5A' stroke-width='5' fill='none'/><g stroke='#1F2A44' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'><circle cx='170' cy='300' r='75' fill='none'/><circle cx='430' cy='300' r='75' fill='none'/><g stroke-width='5'><path d='M170 225 V375 M95 300 H245 M117 247 L223 353 M223 247 L117 353'/><path d='M430 225 V375 M355 300 H505 M377 247 L483 353 M483 247 L377 353'/></g><circle cx='170' cy='300' r='12' fill='#C9A15A'/><circle cx='430' cy='300' r='12' fill='#C9A15A'/><path d='M170 300 L200 205 H420 L430 300' fill='none' stroke='#8A5A2B' stroke-width='16'/><path d='M200 205 H420' stroke='#8A5A2B' stroke-width='22'/><rect x='250' y='182' width='110' height='22' rx='10' fill='#B23A2E'/><path d='M420 205 L425 150' stroke='#8A5A2B' stroke-width='12'/><path d='M395 150 H455' stroke='#1F2A44' stroke-width='12'/><rect x='300' y='212' width='60' height='14' rx='6' fill='#C9A15A' stroke-width='4'/></g><g fill='#fff'><circle cx='420' cy='60' r='7'/><circle cx='40' cy='140' r='8'/><circle cx='580' cy='190' r='9'/></g><rect x='0' y='380' width='600' height='40' rx='10' fill='#C99A5B' stroke='#1F2A44' stroke-width='8'/></g>",
+ "imgs": [
+  ["aama", 690, 820, 185],
+  ["evan", 860, 500, 185]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
