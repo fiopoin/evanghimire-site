@@ -294,5 +294,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17945524464404665; Instagram story 18119844476597910; Facebook post 1548922474963489_122116174635561487; LinkedIn urn:li:share:7541548388782166016; X https://twitter.com/evanaama/status/2135782797608362346"
+ },
+ {
+  "date": "2026-12-24",
+  "q": "What did the mammoth want for Christmas?",
+  "a": "A TRUNK full of presents!",
+  "ep": "The Woolly Mammoth",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18138385585824648; Instagram story 18115812938204840; Facebook post 1548922474963489_122116485681561487; LinkedIn urn:li:share:7541910774131101696; X https://twitter.com/evanaama/status/2136145113885634862"
  }
 ]
