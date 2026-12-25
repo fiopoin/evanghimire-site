@@ -1,0 +1,28 @@
+{
+ "day": "2026-12-25",
+ "bg": "#E5DBFF",
+ "accent": "#2B8A3E",
+ "dark": false,
+ "badge": "MERRY CHRISTMAS!",
+ "season": "Season 3 \u00b7 Mission to the Planets",
+ "ep": "Red Planet Rover",
+ "q": "What is <span>Santa's</span><br>favorite planet?",
+ "a": "Christ-MARS!",
+ "art": "\n<ellipse cx=\"545\" cy=\"975\" rx=\"290\" ry=\"20\" fill=\"#1F2A44\" opacity=\".13\"/>\n<!-- Mars -->\n<circle cx=\"560\" cy=\"660\" r=\"215\" fill=\"#E8590C\" stroke=\"#1F2A44\" stroke-width=\"11\"/>\n<path d=\"M380 560 q90 40 170 10 q90 -30 190 20\" stroke=\"#C2410C\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/>\n<path d=\"M370 760 q110 30 210 0 q80 -22 160 10\" stroke=\"#C2410C\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/>\n<circle cx=\"680\" cy=\"790\" r=\"26\" fill=\"#D9480F\" stroke=\"#1F2A44\" stroke-width=\"6\"/>\n<circle cx=\"440\" cy=\"790\" r=\"18\" fill=\"#D9480F\" stroke=\"#1F2A44\" stroke-width=\"5\"/>\n<circle cx=\"720\" cy=\"560\" r=\"16\" fill=\"#D9480F\" stroke=\"#1F2A44\" stroke-width=\"5\"/>\n<!-- googly eyes -->\n<circle cx=\"490\" cy=\"640\" r=\"52\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n<circle cx=\"625\" cy=\"632\" r=\"58\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"8\"/>\n<circle cx=\"508\" cy=\"660\" r=\"22\" fill=\"#1F2A44\"/><circle cx=\"604\" cy=\"612\" r=\"24\" fill=\"#1F2A44\"/>\n<circle cx=\"502\" cy=\"653\" r=\"7\" fill=\"#fff\"/><circle cx=\"597\" cy=\"605\" r=\"7\" fill=\"#fff\"/>\n<ellipse cx=\"440\" cy=\"715\" rx=\"26\" ry=\"14\" fill=\"#FF8787\"/>\n<ellipse cx=\"690\" cy=\"708\" rx=\"26\" ry=\"14\" fill=\"#FF8787\"/>\n<path d=\"M500 725 q60 60 125 0 q-62 22 -125 0 Z\" fill=\"#C92A2A\" stroke=\"#1F2A44\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<!-- Santa hat -->\n<path d=\"M420 530 Q450 410 600 418 Q700 424 770 380 Q775 470 720 515 Z\" fill=\"#E03131\" stroke=\"#1F2A44\" stroke-width=\"9\" stroke-linejoin=\"round\"/>\n<rect x=\"395\" y=\"500\" width=\"340\" height=\"50\" rx=\"25\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"9\" transform=\"rotate(-6 565 525)\"/>\n<circle cx=\"776\" cy=\"376\" r=\"30\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"9\"/>\n<!-- little rover with green eye -->\n<g transform=\"translate(232 850)\">\n <rect x=\"-10\" y=\"-70\" width=\"120\" height=\"16\" rx=\"4\" fill=\"#4DABF7\" stroke=\"#1F2A44\" stroke-width=\"6\"/>\n <rect x=\"0\" y=\"-52\" width=\"100\" height=\"56\" rx=\"10\" fill=\"#F1F3F5\" stroke=\"#1F2A44\" stroke-width=\"7\"/>\n <rect x=\"42\" y=\"-110\" width=\"10\" height=\"42\" fill=\"#1F2A44\"/>\n <circle cx=\"47\" cy=\"-122\" r=\"20\" fill=\"#F1F3F5\" stroke=\"#1F2A44\" stroke-width=\"6\"/>\n <circle cx=\"47\" cy=\"-122\" r=\"9\" fill=\"#2FBF71\"/>\n <path d=\"M30 -140 Q40 -185 70 -170 Q82 -164 92 -176 Q92 -150 72 -138 Z\" fill=\"#E03131\" stroke=\"#1F2A44\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n <rect x=\"24\" y=\"-146\" width=\"50\" height=\"14\" rx=\"7\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"5\"/>\n <circle cx=\"94\" cy=\"-178\" r=\"9\" fill=\"#fff\" stroke=\"#1F2A44\" stroke-width=\"5\"/>\n <g fill=\"#495057\" stroke=\"#1F2A44\" stroke-width=\"6\"><circle cx=\"12\" cy=\"20\" r=\"20\"/><circle cx=\"50\" cy=\"20\" r=\"20\"/><circle cx=\"88\" cy=\"20\" r=\"20\"/></g>\n</g>\n<!-- present -->\n<g stroke=\"#1F2A44\" stroke-width=\"7\" stroke-linejoin=\"round\">\n <rect x=\"745\" y=\"860\" width=\"105\" height=\"90\" rx=\"8\" fill=\"#2B8A3E\"/>\n <rect x=\"786\" y=\"860\" width=\"22\" height=\"90\" fill=\"#FFD43B\"/>\n <path d=\"M797 860 q-34 -40 -40 -8 q4 16 40 8 Z M797 860 q34 -40 40 -8 q-4 16 -40 8 Z\" fill=\"#FFD43B\"/>\n</g>\n<!-- snowflakes and sparkles -->\n<g stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\">\n <g transform=\"translate(300 470)\"><path d=\"M-24 0 h48 M0 -24 v48 M-17 -17 l34 34 M17 -17 l-34 34\"/></g>\n <g transform=\"translate(860 470) scale(.8)\"><path d=\"M-24 0 h48 M0 -24 v48 M-17 -17 l34 34 M17 -17 l-34 34\"/></g>\n <g transform=\"translate(250 600) scale(.6)\"><path d=\"M-24 0 h48 M0 -24 v48 M-17 -17 l34 34 M17 -17 l-34 34\"/></g>\n</g>\n<g stroke=\"#4C6EF5\" stroke-width=\"5\" stroke-linecap=\"round\">\n <g transform=\"translate(300 470)\"><path d=\"M-24 0 h48 M0 -24 v48 M-17 -17 l34 34 M17 -17 l-34 34\"/></g>\n <g transform=\"translate(860 470) scale(.8)\"><path d=\"M-24 0 h48 M0 -24 v48 M-17 -17 l34 34 M17 -17 l-34 34\"/></g>\n <g transform=\"translate(250 600) scale(.6)\"><path d=\"M-24 0 h48 M0 -24 v48 M-17 -17 l34 34 M17 -17 l-34 34\"/></g>\n</g>\n<path d=\"M850 640 l10 26 l26 10 l-26 10 l-10 26 l-10 -26 l-26 -10 l26 -10 Z\" fill=\"#FFD43B\" stroke=\"#1F2A44\" stroke-width=\"5\"/>\n<text x=\"235\" y=\"410\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"46\" fill=\"#2B8A3E\" stroke=\"#1F2A44\" stroke-width=\"2\" transform=\"rotate(-10 235 410)\">HO HO HO!</text>\n",
+ "imgs": [
+  [
+   "shivu_space",
+   18,
+   556,
+   170
+  ],
+  [
+   "evan_space",
+   905,
+   640,
+   150
+  ]
+ ],
+ "cap": "What is Santa's favorite planet?\n\nChrist-MARS! \ud83c\udf85\n\nIn \"Red Planet Rover\", Evan, Shivu and Aama land on Mars, where the dust is red because it has rust in it. They find a sleepy rover, wipe the dust off its solar panels, and its lights blink back on. Play it free at evanaama.com. No ads, no sign up.\n\n#EvanAndAama #ChristmasJokes #KidsJokes",
+ "x": "What is Santa's favorite planet?\n\nChrist-MARS! \ud83c\udf85\n\nPlay it free at evanaama.com\n\n#EvanAndAama #KidsJokes"
+}
