@@ -1,0 +1,37 @@
+{
+ "day": "2026-12-25",
+ "bg": "#FCEFD9",
+ "accent": "#1E5AA8",
+ "world": "Big History",
+ "year": "1443",
+ "title": "King Sejong's <span>new alphabet</span>",
+ "facts": [
+  "King Sejong made new letters so everyone could read.",
+  "Some letters show the shape of your mouth or tongue.",
+  "South Korea celebrates its alphabet each October 9."
+ ],
+ "tryit": "Can you make a letter with your fingers?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://languages.mit.edu/happy-hangeul-day-2",
+  "https://www.monash.edu/arts/languages-literatures-cultures-linguistics/korean-studies-research-hub/research/on-this-day-in-korean-history/15-10.9-hangul-day",
+  "https://www.futura-sciences.com/en/in-1443-king-sejong-of-korea-created-an-alphabet-called-hangul-it-is-the-only-major-writing-system-in-history-with-a-known-inventor-and-a-written-record-of-why-it-was-designed-that-way_904301/"
+ ],
+ "art": "<g transform='translate(70 290)'><rect x='0' y='10' width='600' height='410' rx='30' fill='#BFE3F5'/><g fill='#FFFFFF' opacity='0.9'><ellipse cx='110' cy='70' rx='50' ry='18'/><ellipse cx='150' cy='60' rx='36' ry='18'/><ellipse cx='490' cy='80' rx='52' ry='18'/></g><path d='M20 150 Q300 95 580 150 L555 175 Q300 130 45 175 Z' fill='#3E4A5C' stroke='#1F2A44' stroke-width='6'/><rect x='70' y='175' width='460' height='160' fill='#F3E3C3' stroke='#1F2A44' stroke-width='6'/><g stroke='#A3352B' stroke-width='12'><path d='M95 175 V335 M505 175 V335'/></g><g stroke='#2F7D4F' stroke-width='6' fill='none'><path d='M75 186 H525'/></g><rect x='130' y='200' width='340' height='120' rx='8' fill='#FFF9EC' stroke='#1F2A44' stroke-width='6'/><rect x='116' y='194' width='22' height='132' rx='10' fill='#B07A3C' stroke='#1F2A44' stroke-width='5'/><rect x='462' y='194' width='22' height='132' rx='10' fill='#B07A3C' stroke='#1F2A44' stroke-width='5'/><g stroke='#1F2A44' stroke-width='11' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M158 238 H196 V288'/><path d='M218 234 V284 H256'/><rect x='276' y='240' width='42' height='42'/><path d='M340 286 L360 236 L380 286'/><circle cx='420' cy='262' r='21'/></g><rect x='0' y='335' width='600' height='55' fill='#C99A5B'/><rect x='170' y='325' width='260' height='22' rx='8' fill='#8A5A2B' stroke='#1F2A44' stroke-width='5'/><path d='M450 362 L535 362' stroke='#8A5A2B' stroke-width='10' stroke-linecap='round'/><path d='M535 362 L558 362' stroke='#1F2A44' stroke-width='14' stroke-linecap='round'/><g fill='#fff'><circle cx='420' cy='40' r='7'/><circle cx='40' cy='120' r='8'/><circle cx='580' cy='200' r='9'/></g><rect x='0' y='380' width='600' height='40' rx='10' fill='#C99A5B' stroke='#1F2A44' stroke-width='8'/></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
