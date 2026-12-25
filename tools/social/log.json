@@ -273,7 +273,7 @@
   "date": "2026-12-22",
   "q": "Why did the soccer player bring string to the game?",
   "a": "To tie the score!",
-  "ep": "Kes’s Soccer Game",
+  "ep": "Kes\u2019s Soccer Game",
   "ig": true,
   "fb": true,
   "li": true,
@@ -307,5 +307,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18138385585824648; Instagram story 18115812938204840; Facebook post 1548922474963489_122116485681561487; LinkedIn urn:li:share:7541910774131101696; X https://twitter.com/evanaama/status/2136145113885634862"
+ },
+ {
+  "date": "2026-12-25",
+  "q": "What is Santa's favorite planet?",
+  "a": "Christ-MARS!",
+  "ep": "Red Planet Rover",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17979274218190036; Instagram story 18083210570438667; Facebook post 1548922474963489_122116772571561487; LinkedIn urn:li:share:7542273156128989186; X https://twitter.com/evanaama/status/2136507498387403167"
  }
 ]
