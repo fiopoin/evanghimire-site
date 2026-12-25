@@ -304,5 +304,24 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-25",
+  "world": "Big History",
+  "title": "King Sejong's new alphabet",
+  "year": "1443",
+  "picture": "fallback",
+  "sources": [
+   "https://languages.mit.edu/happy-hangeul-day-2",
+   "https://www.monash.edu/arts/languages-literatures-cultures-linguistics/korean-studies-research-hub/research/on-this-day-in-korean-history/15-10.9-hangul-day",
+   "https://www.futura-sciences.com/en/in-1443-king-sejong-of-korea-created-an-alphabet-called-hangul-it-is-the-only-major-writing-system-in-history-with-a-known-inventor-and-a-written-record-of-why-it-was-designed-that-way_904301/"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18131806177903630; Instagram story 18039616124909029; Facebook post 1548922474963489_122116832043561487; LinkedIn urn:li:share:7542348683317608448; X Buffer update 6b2ee7c1e4a4db23eb0c0564",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
