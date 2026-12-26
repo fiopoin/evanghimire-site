@@ -323,5 +323,25 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-26",
+  "world": "UNESCO World Heritage",
+  "title": "Angkor Wat's giant moat",
+  "year": "1150",
+  "picture": "fallback",
+  "sources": [
+   "https://www.history.com/articles/angkor-wat",
+   "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths",
+   "https://worldhistory.org/Angkor_Wat",
+   "https://en.wikipedia.org/wiki/Angkor_Wat"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach; art plus real cutouts fallback. Facebook story failed: Buffer has lost authorization for the Evan & Aama Facebook Page channel (not retried, needs a channel refresh). Instagram feed 18168288388447163; Instagram story 18104700950429013; Facebook post 1548922474963489_122117109471561487; LinkedIn urn:li:share:7542710926970499074; X https://twitter.com/evanaama/status/2136945555334897809",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
