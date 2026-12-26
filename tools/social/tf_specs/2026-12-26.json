@@ -1,0 +1,25 @@
+{
+ "day": "2026-12-26",
+ "bg": "#FCEBD2",
+ "accent": "#B5651D",
+ "world": "UNESCO World Heritage",
+ "year": "1150",
+ "title": "Angkor Wat's <span>giant moat</span>",
+ "facts": [
+  "King Suryavarman II built this huge temple in Cambodia.",
+  "A wide moat full of water goes all the way around it.",
+  "You can see Angkor Wat on Cambodia's flag!"
+ ],
+ "tryit": "Can you build a castle with a moat in the sand?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://www.history.com/articles/angkor-wat",
+  "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths",
+  "https://worldhistory.org/Angkor_Wat",
+  "https://en.wikipedia.org/wiki/Angkor_Wat"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#FFD9A8' stroke='#1F2A44' stroke-width='8'/><circle cx='540' cy='70' r='38' fill='#FFC93C' stroke='#1F2A44' stroke-width='6'/><g fill='#fff' opacity='.85'><ellipse cx='120' cy='60' rx='58' ry='16'/><ellipse cx='330' cy='44' rx='44' ry='13'/></g><g fill='#3F8F4E' stroke='#1F2A44' stroke-width='4'><circle cx='40' cy='250' r='30'/><circle cx='580' cy='250' r='30'/><rect x='34' y='250' width='12' height='40' fill='#7A5230'/><rect x='574' y='250' width='12' height='40' fill='#7A5230'/></g><g stroke='#1F2A44' stroke-width='5' stroke-linejoin='round' fill='#C9A26B'><path d='M90 290 V230 H530 V290 Z'/><path d='M130 230 V200 H490 V230 Z' fill='#D6B37E'/><path d='M150 200 Q160 140 175 120 Q190 140 200 200 Z'/><path d='M420 200 Q430 140 445 120 Q460 140 470 200 Z'/><path d='M230 200 Q240 150 255 130 Q270 150 280 200 Z'/><path d='M340 200 Q350 150 365 130 Q380 150 390 200 Z'/><path d='M280 200 Q292 110 310 80 Q328 110 340 200 Z' fill='#D6B37E'/></g><g stroke='#8A6A3C' stroke-width='3' fill='none'><path d='M175 135 V195 M445 135 V195 M310 95 V195 M255 145 V195 M365 145 V195'/><path d='M100 260 H520 M140 215 H480'/></g><g fill='#5A3E1E'><rect x='295' y='255' width='30' height='35' rx='12'/><rect x='170' y='255' width='22' height='30' rx='9'/><rect x='428' y='255' width='22' height='30' rx='9'/></g><path d='M6 300 H614 V396 Q614 424 586 424 H34 Q6 424 6 396 Z' fill='#3C8DBF'/><path d='M90 300 L530 300 L560 330 L60 330 Z' fill='#5EA9D6' opacity='.7'/><g stroke='#fff' stroke-width='4' stroke-linecap='round' opacity='.6' fill='none'><path d='M40 360 q15 -8 30 0 M150 385 q15 -8 30 0 M460 360 q15 -8 30 0 M540 395 q15 -8 30 0 M300 400 q15 -8 30 0'/></g><rect x='280' y='300' width='60' height='124' fill='#B89160' stroke='#1F2A44' stroke-width='4'/><g fill='#F4A6C8' stroke='#1F2A44' stroke-width='3'><circle cx='110' cy='405' r='9'/><circle cx='500' cy='408' r='9'/></g><g fill='#FFC93C' opacity='.85'><circle cx='40' cy='150' r='5'/><circle cx='70' cy='190' r='4'/><circle cx='590' cy='160' r='4'/><circle cx='560' cy='200' r='5'/></g></g>",
+ "imgs": [["aama", 690, 820, 185], ["evan", 860, 500, 185]],
+ "fact_size": 25,
+ "try_size": 27
+}
