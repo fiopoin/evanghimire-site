@@ -320,5 +320,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17979274218190036; Instagram story 18083210570438667; Facebook post 1548922474963489_122116772571561487; LinkedIn urn:li:share:7542273156128989186; X https://twitter.com/evanaama/status/2136507498387403167"
+ },
+ {
+  "date": "2026-12-26",
+  "q": "What do you call a snowman in the summer?",
+  "a": "A puddle!",
+  "ep": "Four Seasons",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18148006792740487; Instagram story container 17887929291588322 published as 17874698472662284; Facebook post 1548922474963489_122117048241561487; LinkedIn urn:li:share:7542635526592397312 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2136869865109463314"
  }
 ]
