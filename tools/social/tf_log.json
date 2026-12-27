@@ -343,5 +343,24 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-27",
+  "world": "Geography and Nature",
+  "title": "Angel Falls, the tallest waterfall",
+  "year": "1949",
+  "picture": "fallback",
+  "sources": [
+   "https://www.guinnessworldrecords.com/world-records/highest-waterfall",
+   "https://geology.com/records/highest-waterfall.shtml",
+   "https://en.wikipedia.org/wiki/Angel_Falls"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI in the browser were out of reach. A Canva connector scene was generated but only a 160px preview could be downloaded (canva.com blocked from the workspace), so art plus real cutouts fallback. Facebook story failed: Buffer has lost authorization for the Evan & Aama Facebook Page channel (not retried, needs a channel refresh). Instagram feed 18036705077687364; Instagram story 18420076636091581; Facebook post 1548922474963489_122117429199561487; LinkedIn urn:li:share:7543073429470482432; X https://twitter.com/evanaama/status/2137307764682530969",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
