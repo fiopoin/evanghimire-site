@@ -273,7 +273,7 @@
   "date": "2026-12-22",
   "q": "Why did the soccer player bring string to the game?",
   "a": "To tie the score!",
-  "ep": "Kes’s Soccer Game",
+  "ep": "Kes\u2019s Soccer Game",
   "ig": true,
   "fb": true,
   "li": true,
@@ -333,5 +333,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18148006792740487; Instagram story container 17887929291588322 published as 17874698472662284; Facebook post 1548922474963489_122117048241561487; LinkedIn urn:li:share:7542635526592397312 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2136869865109463314"
+ },
+ {
+  "date": "2026-12-27",
+  "q": "What do sea turtles do on their birthday?",
+  "a": "They shell-ebrate!",
+  "ep": "Under the Sea",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18122807345015658; Instagram story container 17888212611588322 published as 17960761593314121; Facebook post 1548922474963489_122117334531561487; LinkedIn urn:li:share:7542997923534458880; X https://twitter.com/evanaama/status/2137232255957278833"
  }
 ]
