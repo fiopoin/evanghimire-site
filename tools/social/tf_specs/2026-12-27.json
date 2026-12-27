@@ -1,0 +1,24 @@
+{
+ "day": "2026-12-27",
+ "bg": "#DDF1E4",
+ "accent": "#2E8B57",
+ "world": "Geography and Nature",
+ "year": "1949",
+ "title": "Angel Falls, the <span>tallest waterfall</span>",
+ "facts": [
+  "Angel Falls in Venezuela is the tallest waterfall on Earth.",
+  "Its water drops 979 meters off a flat topped mountain.",
+  "In 1949, Ruth Robertson's team measured how tall it is."
+ ],
+ "tryit": "Can you pour a tiny waterfall from a cup?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://www.guinnessworldrecords.com/world-records/highest-waterfall",
+  "https://geology.com/records/highest-waterfall.shtml",
+  "https://en.wikipedia.org/wiki/Angel_Falls"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#BFE6F5' stroke='#1F2A44' stroke-width='8'/><circle cx='545' cy='66' r='36' fill='#FFC93C' stroke='#1F2A44' stroke-width='6'/><g fill='#fff' opacity='.9'><ellipse cx='110' cy='56' rx='60' ry='16'/><ellipse cx='360' cy='40' rx='46' ry='13'/></g><path d='M60 330 L80 140 Q90 120 120 118 L470 112 Q505 114 512 140 L540 330 Z' fill='#B5653A' stroke='#1F2A44' stroke-width='6' stroke-linejoin='round'/><path d='M82 140 Q90 122 120 120 L470 114 Q505 116 512 140 Q300 150 82 140 Z' fill='#4E9A4A' stroke='#1F2A44' stroke-width='4'/><g stroke='#8A4A28' stroke-width='4' fill='none' opacity='.7'><path d='M110 170 L100 320 M170 160 L165 320 M420 160 L430 320 M480 170 L500 320'/></g><path d='M280 140 Q284 230 276 330 L318 330 Q310 230 306 140 Z' fill='#F4FBFF' stroke='#7FB8D8' stroke-width='3'/><g stroke='#BFE3F5' stroke-width='3' fill='none'><path d='M288 160 Q290 240 284 320 M298 160 Q300 240 296 320'/></g><g fill='#fff' opacity='.85'><ellipse cx='297' cy='335' rx='70' ry='24'/><ellipse cx='250' cy='345' rx='40' ry='16'/><ellipse cx='345' cy='345' rx='40' ry='16'/></g><path d='M6 340 Q150 320 310 345 Q470 320 614 340 V396 Q614 424 586 424 H34 Q6 424 6 396 Z' fill='#3F8F4E' stroke='#1F2A44' stroke-width='5'/><g fill='#2F7A3E' stroke='#1F2A44' stroke-width='4'><circle cx='60' cy='350' r='34'/><circle cx='130' cy='365' r='28'/><circle cx='480' cy='360' r='30'/><circle cx='560' cy='350' r='34'/></g><path d='M240 424 Q270 380 297 360 Q324 380 354 424 Z' fill='#5EA9D6' stroke='#1F2A44' stroke-width='4'/><g fill='none' stroke-width='7' opacity='.55'><path d='M190 300 A120 120 0 0 1 410 300' stroke='#FF6B6B'/><path d='M200 300 A110 110 0 0 1 400 300' stroke='#FFC93C'/><path d='M210 300 A100 100 0 0 1 390 300' stroke='#5EA9D6'/></g><g fill='#FFC93C' opacity='.85'><circle cx='40' cy='150' r='5'/><circle cx='70' cy='200' r='4'/><circle cx='590' cy='170' r='4'/><circle cx='570' cy='220' r='5'/></g></g>",
+ "imgs": [["aama", 690, 820, 185], ["evan", 860, 500, 185]],
+ "fact_size": 25,
+ "try_size": 27
+}
