@@ -1,0 +1,24 @@
+{
+ "day": "2026-12-28",
+ "bg": "#FBEBD3",
+ "accent": "#B5622A",
+ "world": "Inventors and Inventions",
+ "year": "1871",
+ "title": "Margaret Knight's <span>paper bag machine</span>",
+ "facts": [
+  "Margaret built a machine that cut, folded and glued bags.",
+  "Her paper bags had flat bottoms, so they could stand up.",
+  "A man tried to take her idea. Her drawings proved it was hers."
+ ],
+ "tryit": "Can you fold a paper bag that stands up?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://lemelson.mit.edu/resources/margaret-knight",
+  "https://womenshistory.si.edu/blog/margaret-knight-invented-machine-shapes-way-we-shop",
+  "https://www.si.edu/object/patent-model-paper-bag-machine:nmah_214303"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#F3D9B1' stroke='#1F2A44' stroke-width='8'/><rect x='40' y='30' width='150' height='120' rx='10' fill='#BFE6F5' stroke='#1F2A44' stroke-width='6'/><path d='M115 30 V150 M40 90 H190' stroke='#1F2A44' stroke-width='5'/><rect x='420' y='30' width='150' height='120' rx='10' fill='#BFE6F5' stroke='#1F2A44' stroke-width='6'/><path d='M495 30 V150 M420 90 H570' stroke='#1F2A44' stroke-width='5'/><path d='M4 330 H616 V396 Q616 426 586 426 H34 Q4 426 4 396 Z' fill='#A9743F'/><g stroke='#8A5A2B' stroke-width='4'><path d='M4 360 H616 M4 395 H616'/></g><g stroke='#1F2A44' stroke-width='6' stroke-linejoin='round'><circle cx='120' cy='240' r='62' fill='#F7EEDC'/><circle cx='120' cy='240' r='18' fill='#7A5A3A'/><path d='M120 178 L330 214' fill='none' stroke='#F7EEDC' stroke-width='22'/><path d='M120 178 L330 214' fill='none'/><rect x='300' y='170' width='200' height='130' rx='14' fill='#4F6D7A'/><circle cx='345' cy='200' r='20' fill='#C9A15A'/><circle cx='395' cy='200' r='20' fill='#C9A15A'/><circle cx='445' cy='200' r='20' fill='#C9A15A'/><g stroke-width='4'><path d='M345 186 V214 M331 200 H359 M395 186 V214 M381 200 H409 M445 186 V214 M431 200 H459'/></g><rect x='330' y='240' width='140' height='38' rx='8' fill='#2F4550'/><path d='M310 300 L330 340 M490 300 L470 340' stroke-width='10'/><rect x='500' y='262' width='90' height='16' rx='6' fill='#C9A15A'/></g><g stroke='#1F2A44' stroke-width='5' stroke-linejoin='round'><path d='M515 262 L520 200 L560 200 L565 262 Z' fill='#D9A866'/><path d='M520 200 L528 186 L552 186 L560 200' fill='#C48F4E'/><path d='M200 340 L206 268 L254 268 L260 340 Z' fill='#D9A866'/><path d='M206 268 L216 252 L244 252 L254 268' fill='#C48F4E'/><path d='M262 340 L266 290 L300 290 L304 340 Z' fill='#E2B87A'/></g><path d='M200 340 H260' stroke='#8A5A2B' stroke-width='6'/><g fill='#FFC93C' opacity='.85'><circle cx='30' cy='190' r='5'/><circle cx='60' cy='320' r='4'/><circle cx='600' cy='170' r='5'/><circle cx='580' cy='320' r='4'/><circle cx='300' cy='60' r='5'/></g><g fill='none' stroke-width='7' opacity='.5'><path d='M220 120 A90 90 0 0 1 400 120' stroke='#FF6B6B'/><path d='M230 120 A80 80 0 0 1 390 120' stroke='#FFC93C'/><path d='M240 120 A70 70 0 0 1 380 120' stroke='#5EA9D6'/></g></g>",
+ "imgs": [["aama", 690, 820, 185], ["evan", 860, 500, 185]],
+ "fact_size": 25,
+ "try_size": 27
+}
