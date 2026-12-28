@@ -26,10 +26,24 @@ def url_for(p):
         return SITE + p[: -len("index.html")]
     return SITE + p
 
+# One description per page (Dec 28, 2026): these pages all shared the home page's line, and search engines
+# treat repeated descriptions as a sign of duplicate pages. Only the shared line is replaced, so a page
+# that is given its own description keeps it.
+SHARED = "Fix-it adventures for kids 3 and up with Evan and his robot friend Aama."
+DESCRIPTIONS = {
+    "watch.html": "Watch every Evan &amp; Aama episode by season. Each fix-it adventure for children 3 and up runs about a minute.",
+    "episodes/index.html": "All Evan &amp; Aama episodes, season by season, from a dripping tap to a trip to Nepal. Pick one to watch it or play along.",
+    "crew.html": "Meet Evan, his robot grandma Aama with her x-ray scanner and tummy toolbox, and the family, cousins and friends who help them fix things.",
+    "grown-ups.html": "How Evan &amp; Aama works for parents: one everyday fix per episode, a safety tip to repeat at home, no ads, no cookies and no sign ups.",
+    "shop.html": "The Evan &amp; Aama shop, coming soon: the Fixer Overshirt, Little Fixer Tool Bag, Aama Plush Robot and Sky Blue Sneakers.",
+}
+
 START, END = "<!-- seo:start -->", "<!-- seo:end -->"
 for p in pages:
     s = open(p, encoding="utf-8").read()
     s = re.sub(re.escape(START) + ".*?" + re.escape(END), "", s, flags=re.S)
+    if p in DESCRIPTIONS:
+        s = s.replace(f'content="{SHARED}"', f'content="{DESCRIPTIONS[p]}"')
     tags = [f'<link rel="canonical" href="{url_for(p)}">']
     if CFG.get("google_site_verification"):
         tags.append(f'<meta name="google-site-verification" content="{CFG["google_site_verification"]}">')
