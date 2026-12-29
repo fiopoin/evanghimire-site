@@ -362,5 +362,24 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-28",
+  "world": "Inventors and Inventions",
+  "title": "Margaret Knight's paper bag machine",
+  "year": "1871",
+  "picture": "fallback",
+  "sources": [
+   "https://lemelson.mit.edu/resources/margaret-knight",
+   "https://womenshistory.si.edu/blog/margaret-knight-invented-machine-shapes-way-we-shop",
+   "https://www.si.edu/object/patent-model-paper-bag-machine:nmah_214303"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach: art plus real cutouts fallback. Posted about 6:20 PM Central instead of 4:00 PM because the Zapier MCP daily cap (250 calls) was reached; retried after the midnight UTC reset. Facebook story failed: Buffer has lost authorization for the Evan & Aama Facebook Page channel (one try, needs a channel refresh). Instagram feed 17919175620595110; Instagram story container 17888610852588322 published as 18425900767087936; Facebook post 1548922474963489_122117735607561487; LinkedIn urn:li:share:7543471320337113088 (call returned 'Could not find entity' but posted; confirmed with posts finder, no retry); X https://twitter.com/evanaama/status/2137705872713285672",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
