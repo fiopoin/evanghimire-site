@@ -273,7 +273,7 @@
   "date": "2026-12-22",
   "q": "Why did the soccer player bring string to the game?",
   "a": "To tie the score!",
-  "ep": "Kes’s Soccer Game",
+  "ep": "Kes\u2019s Soccer Game",
   "ig": true,
   "fb": true,
   "li": true,
@@ -372,5 +372,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18140172670775357; Instagram story container 17888844423588322 published as 18142838701658723; Facebook post 1548922474963489_122117944647561487; LinkedIn urn:li:share:7543722690617171969 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2137957024960860512"
+ },
+ {
+  "date": "2026-12-30",
+  "q": "What does a knight wear to bed?",
+  "a": "A KNIGHT-gown!",
+  "ep": "The Shield Code",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18098810354369488; Instagram story container 17889146742588322 published as 18666148723045046; Facebook post 1548922474963489_122118232041561487; LinkedIn urn:li:share:7544085088385413121; X https://twitter.com/evanaama/status/2138319438495547521"
  }
 ]
