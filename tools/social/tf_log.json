@@ -393,12 +393,12 @@
    "https://mathshistory.st-andrews.ac.uk/Biographies/Herschel_Caroline/",
    "https://www.history.com/this-day-in-history/august-1/caroline-herschel-astronomer-first-woman-discover-comet"
   ],
-  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach: art plus real cutouts fallback. Feed posts went out at 4:00 PM Central. Instagram feed 18623620612065636; Facebook post 1548922474963489_122118005793561487; LinkedIn urn:li:share:7543798193285795840 (call returned 'Could not find entity' but posted; confirmed with posts finder, no retry); X https://twitter.com/evanaama/status/2138032527805710455. Instagram story container 17888905041588322 is FINISHED but media_publish was refused because the Zapier MCP daily cap (250 calls) was reached; stories scheduled to retry after the midnight UTC reset.",
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach: art plus real cutouts fallback. Feed posts went out at 4:00 PM Central. Instagram feed 18623620612065636; Facebook post 1548922474963489_122118005793561487; LinkedIn urn:li:share:7543798193285795840 (call returned 'Could not find entity' but posted; confirmed with posts finder, no retry); X https://twitter.com/evanaama/status/2138032527805710455. Instagram story container 17888905041588322 was refused at 4:00 PM by the Zapier MCP daily cap (250 calls) and published after the midnight UTC reset as 17986156659170881 (about 6:05 PM Central). Facebook story failed: Buffer has lost authorization for the Evan & Aama Facebook Page channel (one try, needs a channel refresh).",
   "ig": true,
   "fb": true,
   "li": true,
   "x": true,
-  "ig_story": false,
+  "ig_story": true,
   "fb_story": false
  }
 ]
