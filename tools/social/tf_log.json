@@ -400,5 +400,23 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-30",
+  "world": "Wonders of the World",
+  "title": "Building the Taj Mahal",
+  "year": "1632",
+  "picture": "fallback",
+  "sources": [
+   "https://whc.unesco.org/en/list/252/",
+   "https://www.britannica.com/topic/Taj-Mahal"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach: art plus real cutouts fallback. Feed posts went out at 4:00 PM Central. Instagram feed 18121856291144021; Instagram story 18011701956032421 (container 17889222483588322); Facebook post 1548922474963489_122118296151561487; LinkedIn urn:li:share:7544160637178806272; X https://twitter.com/evanaama/status/2138394982092255334. Facebook story failed: Buffer has lost authorization for the Evan & Aama Facebook Page channel (one try, needs a channel refresh).",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
