@@ -418,5 +418,25 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2026-12-31",
+  "world": "How It Works",
+  "title": "Elijah McCoy's oil drip cup",
+  "year": "1872",
+  "picture": "fallback",
+  "sources": [
+   "https://www.nps.gov/articles/000/elijah-mccoy-inventor-of-the-real-mccoy.htm",
+   "https://lemelson.mit.edu/resources/elijah-mccoy",
+   "https://www.thecanadianencyclopedia.ca/article/elijah-mccoy",
+   "https://patents.google.com/patent/US129843"
+  ],
+  "note": "Cloud run with no Chrome, so Flow and Canva AI were out of reach: art plus real cutouts fallback. Feed posts went out at 4:00 PM Central. Instagram feed 18172929301493029; Instagram story 18135959887845352 (container 17889588621588322); Facebook post 1548922474963489_122118618411561487; LinkedIn urn:li:share:7544523032912916481 (Zapier returned Could not find entity, posts finder confirmed it posted with media); X https://twitter.com/evanaama/status/2138757371845308798. Facebook story failed: Buffer has lost authorization for the Evan & Aama Facebook Page channel (one try, needs a channel refresh).",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
