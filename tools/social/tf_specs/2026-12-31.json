@@ -1,0 +1,38 @@
+{
+ "day": "2026-12-31",
+ "bg": "#E6EEF7",
+ "accent": "#2C5F8A",
+ "world": "How It Works",
+ "year": "1872",
+ "title": "Elijah McCoy's <span>oil drip cup</span>",
+ "facts": [
+  "Trains once had to stop so workers could oil the wheels.",
+  "Elijah McCoy made a little cup that dripped oil by itself.",
+  "Now trains could keep rolling while the oil did its job!"
+ ],
+ "tryit": "Rub your hands fast. Do they feel warm?",
+ "story_line": "Time travel every day!",
+ "sources": [
+  "https://www.nps.gov/articles/000/elijah-mccoy-inventor-of-the-real-mccoy.htm",
+  "https://lemelson.mit.edu/resources/elijah-mccoy",
+  "https://www.thecanadianencyclopedia.ca/article/elijah-mccoy",
+  "https://patents.google.com/patent/US129843"
+ ],
+ "art": "<g transform='translate(60 300)'><rect x='0' y='0' width='620' height='430' rx='34' fill='#BFD7EC' stroke='#1F2A44' stroke-width='8'/><rect x='4' y='4' width='612' height='250' rx='30' fill='#D7E8F6'/><circle cx='530' cy='70' r='32' fill='#FFF2C6'/><g fill='#FFFFFF' opacity='.9'><circle cx='150' cy='70' r='26'/><circle cx='185' cy='52' r='32'/><circle cx='225' cy='66' r='24'/><circle cx='118' cy='96' r='18'/></g><rect x='4' y='330' width='612' height='96' fill='#9C8B6E'/><path d='M4 396 Q4 426 34 426 H586 Q616 426 616 396 V330 H4 Z' fill='#9C8B6E'/><g stroke='#5B4A35' stroke-width='6'><path d='M4 352 H616'/></g><g fill='#7A5B3A'><rect x='40' y='352' width='26' height='14'/><rect x='130' y='352' width='26' height='14'/><rect x='220' y='352' width='26' height='14'/><rect x='310' y='352' width='26' height='14'/><rect x='400' y='352' width='26' height='14'/><rect x='490' y='352' width='26' height='14'/><rect x='580' y='352' width='26' height='14'/></g><g stroke='#1F2A44' stroke-width='5' stroke-linejoin='round'><rect x='120' y='200' width='300' height='110' rx='20' fill='#2E3B55'/><rect x='400' y='140' width='120' height='170' rx='10' fill='#B33A3A'/><rect x='420' y='160' width='80' height='60' rx='8' fill='#FFE7A3'/><rect x='390' y='128' width='140' height='20' rx='6' fill='#2E3B55'/><rect x='150' y='130' width='44' height='70' fill='#2E3B55'/><path d='M138 130 H206 L198 112 H146 Z' fill='#2E3B55'/><circle cx='345' cy='196' r='22' fill='#E8B84A'/><rect x='88' y='270' width='40' height='40' fill='#2E3B55'/><path d='M60 310 L88 270 V310 Z' fill='#B33A3A'/></g><g fill='#FFFFFF' opacity='.85' stroke='#1F2A44' stroke-width='3'><circle cx='172' cy='92' r='16'/><circle cx='190' cy='66' r='20'/></g><g stroke='#1F2A44' stroke-width='5'><circle cx='180' cy='318' r='34' fill='#B33A3A'/><circle cx='280' cy='318' r='34' fill='#B33A3A'/><circle cx='380' cy='318' r='34' fill='#B33A3A'/><circle cx='470' cy='326' r='24' fill='#B33A3A'/><path d='M180 318 H380' stroke-width='8'/></g><g fill='#1F2A44'><circle cx='180' cy='318' r='7'/><circle cx='280' cy='318' r='7'/><circle cx='380' cy='318' r='7'/><circle cx='470' cy='326' r='6'/></g><g transform='translate(260 250) scale(1.8) translate(-260 -250)'><g stroke='#1F2A44' stroke-width='4' stroke-linejoin='round'><path d='M246 232 H274 L268 262 H252 Z' fill='#E8B84A'/><rect x='244' y='222' width='32' height='12' rx='4' fill='#C9962E'/><rect x='256' y='262' width='8' height='16' fill='#C9962E'/></g><g fill='#3B2A12'><path d='M260 284 q-6 9 0 13 q6 -4 0 -13 Z'/><path d='M260 302 q-5 8 0 11 q5 -3 0 -11 Z'/></g><circle cx='254' cy='244' r='4' fill='#FFFFFF'/><circle cx='266' cy='244' r='4' fill='#FFFFFF'/><circle cx='255' cy='245' r='2' fill='#1F2A44'/><circle cx='267' cy='245' r='2' fill='#1F2A44'/><path d='M254 253 Q260 258 266 253' stroke='#1F2A44' stroke-width='2' fill='none'/></g><g fill='#FFC93C' opacity='.85'><circle cx='40' cy='60' r='5'/><circle cx='590' cy='230' r='4'/><circle cx='90' cy='200' r='4'/></g></g>",
+ "imgs": [
+  [
+   "aama",
+   690,
+   820,
+   185
+  ],
+  [
+   "evan",
+   860,
+   500,
+   185
+  ]
+ ],
+ "fact_size": 25,
+ "try_size": 27
+}
