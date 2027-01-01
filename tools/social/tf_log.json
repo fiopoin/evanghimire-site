@@ -438,5 +438,27 @@
   "x": true,
   "ig_story": true,
   "fb_story": false
+ },
+ {
+  "date": "2027-01-01",
+  "world": "Big History",
+  "title": "Nepal Sambat, the kind calendar",
+  "year": "879",
+  "picture": "fallback",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nepal_Sambat",
+   "https://nepalsambat.com/history-nepal-sambat",
+   "https://nepalsambat.com/sankhadhar-sakhwa",
+   "https://amarnepal.com/topics/nepal-sambat-and-mha-puja-the-newar-new-year",
+   "https://cmatnepal.com/learn/nepal-culture-festivals/newari-new-year-nepal-sambat",
+   "https://digitalcommons.macalester.edu/cgi/viewcontent.cgi?article=2116&context=himalaya"
+  ],
+  "note": "Nepal stop. Cloud run with no Chrome, so Flow and Canva AI were out of reach: art plus real cutouts fallback. Feed posts went out at about 3:50 PM Central, roughly 10 minutes early (the wait step timed out). Instagram feed 18123748679099535; Instagram story 17943444189125348 (container 17889954243588322); Facebook post 1548922474963489_122118937305561487; LinkedIn urn:li:share:7544882803423760384 (Zapier returned Could not find entity, posts finder confirmed it posted with media); X https://twitter.com/evanaama/status/2139117140460335322. Facebook story failed: Buffer has lost authorization for the Evan & Aama Facebook Page channel (one try, needs a channel refresh).",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false
  }
 ]
