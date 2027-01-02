@@ -411,5 +411,18 @@
   "ig_story": true,
   "fb_story": false,
   "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 17931414165205916; Instagram story container 17889889779588322 published as 17961740589312735; Facebook post 1548922474963489_122118875067561487; LinkedIn urn:li:share:7544809823721234432 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2139044381902475503"
+ },
+ {
+  "date": "2027-01-02",
+  "q": "How do trees get on the computer?",
+  "a": "They LOG in!",
+  "ep": "The Redwood Riddle",
+  "ig": true,
+  "fb": true,
+  "li": true,
+  "x": true,
+  "ig_story": true,
+  "fb_story": false,
+  "note": "Facebook story failed twice: Buffer lost authorization for the Evan & Aama Facebook Page channel. Instagram feed 18496516915113562; Instagram story container 17890177764588322 published as 18113337367957696; Facebook post 1548922474963489_122119152621561487; LinkedIn urn:li:share:7545172263470538752 (call returned 'Could not find entity' but posted; no retry); X https://twitter.com/evanaama/status/2139406598573330589"
  }
 ]
